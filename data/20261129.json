@@ -1,0 +1,200 @@
+{
+  "date": "2026-11-29",
+  "weekday": "星期日",
+  "lunar": "",
+  "sections": {
+    "china": [
+      {
+        "title": "全国社会物流总额前10个月超310万亿元",
+        "summary": "据央视，今年前10个月全国社会物流总额超过310万亿元。",
+        "url": "https://tv.cctv.com/2026/11/29/VIDE9KoNAXCTDikK3lkHPSbg261129.shtml"
+      },
+      {
+        "title": "央视盘点：能源、民生、金融数据显示经济稳中有进",
+        "summary": "央视文章梳理本周能源、民生和金融数据，称中国经济市场活力稳步生长。",
+        "url": "https://news.cctv.com/2026/11/29/ARTI3VB2JPZDwjl2lHgQSkLI261129.shtml"
+      },
+      {
+        "title": "农村养老服务短板怎么补？“一老一小”方案提出13项措施",
+        "summary": "据央视，新发布的全国“一老一小”服务方案设定13项措施，其中包含两项农村养老目标，报道指农村养老服务体系“底子薄、欠账多”。",
+        "url": "https://news.cctv.com/2026/11/29/ARTITCM4AA2jk8F4tlMQ9IHo261129.shtml"
+      },
+      {
+        "title": "全国应急通信比武在合肥举行",
+        "summary": "央视报道，比武检验各地队伍在灾害中快速响应、抢修通信网络的能力。",
+        "url": "https://news.cctv.com/2026/11/28/ARTILXYK8WODVkoxt600sKo5261128.shtml"
+      },
+      {
+        "title": "人民日报周末连发两文谈资本市场",
+        "summary": "据网易报道，人民日报周末连续刊发两篇谈资本市场的文章。我们只读到标题级信息，具体观点以原文为准。",
+        "url": "https://www.163.com/dy/article/LCU9SVOU05199NPP.html"
+      },
+      {
+        "title": "救护车被小区大门挡了6分钟，患者抢救无效死亡",
+        "summary": "据网易报道，一辆救护车被小区大门阻挡约6分钟，患者最终抢救无效死亡。仅见标题级信息，责任认定等细节未取到。",
+        "url": "https://www.163.com/dy/article/LCUCC6MO0514R9OJ.html"
+      }
+    ],
+    "us_ca": [
+      {
+        "title": "美拟对14个贸易伙伴加征关税，最高35%",
+        "summary": "据CNBC，USTR提出的方案以“产能过剩”为由：欧盟、韩国、瑞士、台湾起步15%，越南最高35%；中国在现有25%之上另有20%上限，若休战到1月后未延长可升至40%。半导体和电子产品可能获豁免，最早1月生效。北京称“产能过剩”不成立。",
+        "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
+      },
+      {
+        "title": "明尼阿波利斯：遭袭索马里裔网约车司机昏迷两周多后去世",
+        "summary": "据半岛电视台，51岁的穆罕默德·优素福在遭袭后昏迷两周多，不治身亡。",
+        "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries"
+      },
+      {
+        "title": "特朗普称GDP数据是“假的”，要求调查",
+        "summary": "据半岛电视台，特朗普指控数据被安排在中期选举前发布。此前三季度GDP年化增速上修至4.3%。",
+        "url": "https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation"
+      },
+      {
+        "title": "特朗普系World Liberty Financial代币暴跌逾50%，公司怪币安",
+        "summary": "据CNBC，该公司把代币大跌归咎于币安。细节仅见标题级信息。",
+        "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
+      },
+      {
+        "title": "马斯克SpaceX股份捐赠计划引关注",
+        "summary": "CNBC有相关报道，我们只取到标题级信息；上周报道称其计划每年向美国每名儿童各赠一股SpaceX，具体条件以原文为准。",
+        "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html"
+      }
+    ],
+    "global": [
+      {
+        "title": "西班牙提前大选投票：住房与移民压倒一切",
+        "summary": "据半岛电视台，民调显示人民党或居第一但可能需要极右翼Vox才能凑够176席；投票率或高达74%。大选起因是桑切斯政府的租金和驱逐法案未能通过。",
+        "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues"
+      },
+      {
+        "title": "沙特牵头联军空袭也门首都；霍尔木兹油轮触雷起火",
+        "summary": "据半岛电视台直播，也门战事持续，海峡又有油轮着火，伊朗战事外溢不止。",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
+      },
+      {
+        "title": "联军呼吁胡塞加入联合国方案：“战争明天就能结束”",
+        "summary": "据半岛电视台，联军发言人称胡塞应接受联合国和平计划。",
+        "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
+      },
+      {
+        "title": "巴基斯坦向沙特派兵，增强对胡塞的防御",
+        "summary": "据半岛电视台，巴基斯坦正向沙特部署士兵。",
+        "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+      },
+      {
+        "title": "俄袭乌克兰致3死，莫斯科称夺下一村庄",
+        "summary": "据半岛电视台，莫斯科称已控制一个村庄，该说法未获独立核实。",
+        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+      },
+      {
+        "title": "孟加拉国：哈西娜返国计划引发冲突，2人死亡",
+        "summary": "据半岛电视台，围绕前总理哈西娜返国计划的紧张局势引发暴力。",
+        "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan"
+      },
+      {
+        "title": "瑞士公投：是否放宽武器出口规则",
+        "summary": "据半岛电视台，选民投票决定是否放宽军火出口限制，批评者称这会让瑞士武器流入冲突地区，并涉及中立争论。",
+        "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
+      }
+    ],
+    "economy": [
+      {
+        "title": "美股：感恩节后半日市收高，道指本周涨逾5%创2022年以来最佳周",
+        "summary": "据CNBC，11月27日道指50,774.94点（+1.18%），标普500 7,297.49点（+1.6%），纳指24,129.50点（+2.31%）。纳指周涨逾6%。VIX由35.89回落到约25；布油约94美元、WTI约82美元。投资影响：反弹由超跌与科技回暖驱动，但加息预期和中东油价仍是变量。",
+        "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "美国联合诚信银行被接管：2024年以来最大银行倒闭",
+        "summary": "据CNBC，印第安纳州United Fidelity Bank总资产约59亿美元，FDIC估计损失18.3亿美元，由First Citizens接管全部存款与资产，存款保险上限25万美元。投资影响：区域银行信用风险在加息预期下再受关注。",
+        "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+      },
+      {
+        "title": "CNBC：标普500处于回调区间，熊市与衰退未必随之而来",
+        "summary": "CNBC文章讨论回调与熊市、衰退的关系；另有美联储官员暗示利率“随时间”走高。仅取到标题级信息，具体论据以原文为准。",
+        "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
+      },
+      {
+        "title": "伊朗里亚尔跌至300万兑1美元",
+        "summary": "据半岛电视台，伊朗货币再创新低，反映战事与制裁下的经济压力。",
+        "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
+      }
+    ],
+    "local_fun": [
+      {
+        "title": "【中国大陆】新分到的房子刚装修，楼板敲一下出现三四平方米大洞",
+        "summary": "据网易，业主称“现在我都不敢进去”。仅见标题级信息。",
+        "url": "https://www.163.com/news/article/LCU02GDS0001899O.html"
+      },
+      {
+        "title": "【中国大陆】大蛇钻出洞趴路边晒太阳，女子守在旁边不让人抓",
+        "summary": "据网易视频报道，该女子称不让人抓蛇。",
+        "url": "https://www.163.com/v/video/VEC0B35I8.html"
+      },
+      {
+        "title": "【中国大陆·武汉】29岁男子做AI音乐，月入3万版权费、年成本仅2000元",
+        "summary": "据网易报道，标题级信息，收入数据为当事人说法，未经核实。",
+        "url": "https://www.163.com/dy/article/LCUDILNB055040N3.html"
+      }
+    ],
+    "jokes": [
+      {
+        "title": "周日版",
+        "summary": "程序员的老婆说：“去超市买一个西瓜，如果看到卖鸡蛋的，就买六个。”他回来带了六个西瓜——因为超市有卖鸡蛋的。",
+        "fictional": true
+      },
+      {
+        "title": "理财课",
+        "summary": "朋友说他的投资组合很多元：一半亏在美股，一半亏在A股，还有一点亏在自己的耐心上。",
+        "fictional": true
+      }
+    ]
+  },
+  "poem": {
+    "title": "观沧海",
+    "author": "曹操",
+    "dynasty": "汉末",
+    "lines": [
+      "东临碣石，以观沧海。",
+      "水何澹澹，山岛竦峙。",
+      "树木丛生，百草丰茂。",
+      "秋风萧瑟，洪波涌起。",
+      "日月之行，若出其中；",
+      "星汉灿烂，若出其里。",
+      "幸甚至哉，歌以咏志。"
+    ],
+    "note": "建安十二年（207年），曹操北征乌桓得胜，班师途经碣石山，登高望海，写下这首《步出夏门行》中的第一章。这是现存最早的完整文人山水诗之一。前八句写实：先立足碣石，再依次写海水、山岛、草木、秋风与巨浪，笔力沉雄。“秋风萧瑟”本是悲秋的典型意象，到他笔下却成为“洪波涌起”的背景，只见壮阔，不见衰飒。“日月之行”四句转为想象，把日月星辰都收入大海胸中，既写海，也写诗人吞吐宇宙的气魄。结尾“幸甚至哉，歌以咏志”是乐府套语，却恰好为全篇作结。读它的理由有二：一是在连日的战事与市场动荡之中，换一种眼界；二是它说明，同样的秋景，可以因心胸而写出完全不同的气象。"
+  },
+  "special": {
+    "title": "本周回顾与下周展望",
+    "html": "<p>覆盖区间：11 月 23 日至 11 月 28 日（本刊过去六期）。本期主要从已发布的条目中提炼，链接均取自本刊数据文件。<b>说明：</b>展望部分本次检索未能取得可确认日期的新日程来源（搜索只返回标题链接，未读到正文），因此只列本周报道中已出现的日期，不补充任何凭印象的日程。</p>\n\n<h4>一、本周主线</h4>\n<p><b>1. 伊朗战事从海峡蔓延到海湾与欧洲。</b>周二，伊朗称三艘油轮在霍尔木兹触雷，美国财政部同日扩大制裁<a href=\"https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html\" target=\"_blank\">（CNBC）</a>；周三又有一艘油轮触雷起火，胡塞武装第二次袭击利雅得沙特主权基金大楼，11 人受伤<a href=\"https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html\" target=\"_blank\">（CNBC）</a>；周四沙特阿美贾赞炼油厂遇袭，一名工人死亡<a href=\"https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations\" target=\"_blank\">（Al Jazeera）</a>，科威特称两名意大利人被无人机拦截碎片致死<a href=\"https://www.aljazeera.com/news/liveblog/2026/11/26/iran-war-live-explosion-rocks-sanaa-missiles-intercepted-over-riyadh\" target=\"_blank\">（Al Jazeera）</a>。周六，意大利称所用无人机为伊朗制造，伊朗则称欧洲在战争中有角色<a href=\"https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike\" target=\"_blank\">（Al Jazeera）</a>。到周末，冲突已有欧洲人死亡，且双方对责任各执一词。经济层面，挪威廉航 Norse Atlantic 破产停飞，CEO 把原因归于战争推高的燃油成本<a href=\"https://www.aljazeera.com/economy/2026/11/27/norse-atlantic-files-for-bankruptcy-halts-flights-and-ticket-sales\" target=\"_blank\">（Al Jazeera）</a>。</p>\n\n<p><b>2. 通胀偏高、增长偏强，加息预期被“定价”。</b>周三公布的 10 月 PCE 同比 3.8%、核心 3.3%，市场完全计入 12 月 8–9 日加息 25 个基点；三季度 GDP 年化 4.3%<a href=\"https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html\" target=\"_blank\">（CNBC）</a>。特朗普随后称该数据有误并要求调查<a href=\"https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation\" target=\"_blank\">（Al Jazeera）</a>。别处也在收紧：韩国央行加息 25 个基点至 3.25%<a href=\"https://www.aljazeera.com/economy/2026/11/26/south-koreas-central-bank-hikes-interest-rates-raises-gdp-growth-forecast\" target=\"_blank\">（Al Jazeera）</a>，经济学家预计加拿大央行 12 月加息<a href=\"https://globalnews.ca/news/12165888/bank-of-canada-interest-rate-december-prediction/\" target=\"_blank\">（Global News）</a>。</p>\n\n<p><b>3. AI 股：周二暴跌、周五创最佳周。</b>周二至周三 AI 股抛售，韩国 KOSPI 周三跌 6.16%<a href=\"https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html\" target=\"_blank\">（CNBC）</a>；背景之一是 AI 巨头举债与资本开支超过现金流的担忧<a href=\"https://www.cnbc.com/2026/11/25/ai-debt-big-tech-spending-nvidia.html\" target=\"_blank\">（CNBC）</a>。随后反弹，周五半日市道指收 50,774.94 点，本周道指与标普均涨超 5%<a href=\"https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html\" target=\"_blank\">（CNBC）</a>。同一周里，黄仁勋在特朗普介入下复任英伟达 CEO，引发对科技巨头权力的担忧<a href=\"https://www.cnbc.com/2026/11/25/huang-reinstatement-reignites-voter-angst-over-techs-outsized-power.html\" target=\"_blank\">（CNBC）</a>。本刊观察：同一周内先有债务忧虑的急跌，又有快速反弹，说明市场对 AI 的看法分歧很大。</p>\n\n<p><b>4. 美国关税与科技管制并行加码。</b>美方拟对 14 个贸易伙伴加征“产能过剩”关税，欧盟、韩国、瑞士、台湾起征 15%，越南最高 35%；中国在现有 25% 之上设 20% 上限，若休战不延至 1 月可升至 40%，最早 1 月生效<a href=\"https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html\" target=\"_blank\">（CNBC）</a>。此外，商务部将新加坡 Megaspeed 等 7 家东南亚企业列入限制清单<a href=\"https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html\" target=\"_blank\">（CNBC）</a>；纽约陪审团认定华为多项罪名成立，量刑定于 2027 年 9 月 14 日<a href=\"https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html\" target=\"_blank\">（CNBC）</a>。</p>\n\n<h4>二、被低估的一条</h4>\n<p><b>刚果（金）埃博拉病例已超 1.2 万，东部战事干扰防控。</b>Al Jazeera 周四的报道还提到，肯尼亚法院裁定政府设立埃博拉隔离点违宪<a href=\"https://www.aljazeera.com/news/2026/11/26/dr-congo-ebola-cases-surpass-12000-as-fighting-disrupts-response-in-east\" target=\"_blank\">（Al Jazeera）</a>。它在本周被中东战事与股市行情盖住，但值得留意：病例规模已大，防控受阻来自战事而非医疗本身，而邻国的隔离安排又出现法律争议。本刊手头只有这篇标题级以外的摘要，更细的数据需要后续跟踪。</p>\n\n<h4>三、下周展望</h4>\n<p>以下只列本周报道中已出现的日期或节点，<b>未经独立检索核实</b>：</p>\n<ul>\n<li><b>12 月 6 日前后：</b>以色列总统授权埃森科特组阁的期限（可延期 14 天），见本刊 11 月 28 日特刊<a href=\"https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now\" target=\"_blank\">（Al Jazeera）</a>。谈判是否在期限前突破是看点。</li>\n<li><b>12 月 8–9 日：</b>美联储会议，市场已完全计入加息 25 个基点（CNBC，见上）。该日期虽在下下周，下周的数据与官员讲话会影响预期。</li>\n<li><b>12 月 12 日：</b>加泰罗尼亚分离主义领袖普伊格蒙特预计返回西班牙<a href=\"https://www.aljazeera.com/news/2026/11/25/catalan-separatist-puigdemont-to-return-to-spain-on-december\" target=\"_blank\">（Al Jazeera）</a>。</li>\n<li><b>12 月欧盟峰会：</b>预计正式任命埃尔南德斯·德科斯为欧央行行长<a href=\"https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief\" target=\"_blank\">（Al Jazeera）</a>；欧盟领导人同时在 2028–2034 预算与对乌贷款上未能一致<a href=\"https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine\" target=\"_blank\">（Al Jazeera）</a>。</li>\n<li><b>1 月：</b>美国 14 国关税最早生效，中国休战安排是否延长是关键（CNBC，见上）。</li>\n</ul>\n<p><b>本周留下的悬念：</b>霍尔木兹与海湾袭击是否继续；欧洲在伊朗战争中的角色；12 月加息前的通胀与就业数据；AI 股的震荡是否延续。具体发布日程本刊未能核实，不在此列出。</p>\n",
+    "status": "ready"
+  },
+  "holidays": [
+    {
+      "region": "cn",
+      "label": "中国",
+      "name": "元旦",
+      "date": "2027-01-01",
+      "days": 33
+    },
+    {
+      "region": "ca",
+      "label": "加拿大",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 26,
+      "scope": "BC · ON"
+    },
+    {
+      "region": "us",
+      "label": "美国",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 26,
+      "scope": "Federal"
+    }
+  ],
+  "issue_no": 97
+}
