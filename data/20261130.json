@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-30",
+  "weekday": "星期一",
+  "lunar": "",
+  "sections": {
+    "china": [
+      {
+        "title": "神舟二十三号载人飞船返回舱在东风着陆场成功着陆",
+        "summary": "据新浪汇总的当日要闻，神舟二十三号飞船返回舱已安全着陆东风着陆场；另有报道提到航天员出舱活动顺利。",
+        "url": "https://k.sina.cn/article_2656274875_9e5389bb01902yly1.html"
+      },
+      {
+        "title": "习近平就法治宣传教育作出重要指示",
+        "summary": "据《新闻联播》要闻汇总，习近平强调弘扬社会主义法治精神、推动全社会形成守法用法的良好风气；全国法治宣传教育大会同日召开。",
+        "url": "https://shishixinwen.news/news/2548626"
+      },
+      {
+        "title": "联合国教科文组织非遗大会在厦门举行",
+        "summary": "大会审议“中餐”等64项非遗申报，为该大会首次在中国举办；习近平向大会致贺信。",
+        "url": "https://shishixinwen.news/news/2548626"
+      },
+      {
+        "title": "金正恩应邀访华",
+        "summary": "据《新闻联播》要闻汇总，应习近平邀请，朝鲜劳动党总书记、国务委员长金正恩将访华。我们只取到标题级信息，具体安排以官方发布为准。",
+        "url": "https://shishixinwen.news/news/2548626"
+      },
+      {
+        "title": "融资保证金比例下限降至80%，11月30日起实施",
+        "summary": "沪深北交易所将融资保证金比例下限从100%下调至80%，市场测算理论上可释放约4000亿元资金空间。",
+        "url": "https://www.21jingji.com/article/20261130/herald/70c2880379bf36cd2732b111310bdcff.html"
+      },
+      {
+        "title": "泰国拟对缅甸稀土开采所需化学品“断供”",
+        "summary": "泰国称因跨境河流污染，将禁止向缅甸出口相关化学品，预计可使上游矿业放缓3至4个月；中方表示高度关注。",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908weez.html"
+      }
+    ],
+    "us_ca": [
+      {
+        "title": "伊朗战事外溢：霍尔木兹海峡一油轮触雷/遇袭",
+        "summary": "据CNBC相关报道标题及英国海上贸易行动办公室通报，一艘油轮在驶离霍尔木兹海峡途中于阿曼附近海域被不明抛射物击中，无人员伤亡报告。CNBC正文我们未取到。",
+        "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+      },
+      {
+        "title": "特朗普称以色列组建新政府前不应再打击伊朗",
+        "summary": "据美媒转述（新浪国际热点小时报），特朗普还称英伟达将推出两款大幅领先Blackwell的新芯片，并称泽连斯基愿按当前接触线停火是进展。",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908weez.html"
+      },
+      {
+        "title": "CNBC：美国芯片限制与中美AI差距",
+        "summary": "CNBC当日报道关注美方芯片管制下的中国AI模型进展。我们只取到标题级信息，具体观点以原文为准。",
+        "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+      },
+      {
+        "title": "特朗普与莫迪：印度增长与贸易协议",
+        "summary": "CNBC当日报道称特朗普是“莫迪的大粉丝”，涉及印度经济增长与贸易协议。仅见标题级信息。",
+        "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html"
+      },
+      {
+        "title": "卡尼：自由党将“以政府身份”整体投票支持重大项目法案",
+        "summary": "据The Hub，卡尼称《建设强大加拿大法》是政府提出的最重要经济立法；该法案同时改写《加拿大劳工法》中的罢工规则，一批团体要求撤回。",
+        "url": "https://thehub.ca/2026/11/29/carney-says-liberals-will-vote-as-a-government-on-major-projects-bill-that-rewrites-strike-rules"
+      },
+      {
+        "title": "多伦多市中心一场活动被警方叫停，有人被捕",
+        "summary": "据CTV，警方称活动与近期被列名的恐怖实体有关，现场有人被捕。细节仅取到摘要。",
+        "url": "https://www.ctvnews.ca/toronto/article/police-shut-down-event-in-downtown-toronto-allegedly-organized-by-recently-listed-terrorist-entity-arrests-made/"
+      }
+    ],
+    "global": [
+      {
+        "title": "西班牙大选：人民党获胜，极右翼或首次入阁",
+        "summary": "初步计票显示人民党132席、极右翼呼声党52席，合计184席，超过组阁所需多数；若成功，将是1975年以来极右翼首次进入中央政府。",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908weez.html"
+      },
+      {
+        "title": "杜特尔特在国际刑事法院受审，否认三项反人类罪指控",
+        "summary": "其女、菲律宾副总统莎拉的弹劾审判也将恢复，她计划12月4日出庭作证。",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908weez.html"
+      },
+      {
+        "title": "拉夫罗夫：谈判期间不会暂停军事行动",
+        "summary": "俄外长称愿通过谈判实现和平，但批评欧盟和北约推动的停火只会拖延问题解决；另俄副外长称将在军事规划中考虑爱沙尼亚的“敌对行为”。",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908weez.html"
+      },
+      {
+        "title": "前韩国总理韩德洙一审被判3年",
+        "summary": "据新浪当日要闻搜索摘要，韩德洙因渎职罪一审被判有期徒刑3年。",
+        "url": "https://k.sina.cn/article_2656274875_9e5389bb01902yly1.html"
+      },
+      {
+        "title": "以军总参谋长：定居者暴力反映“国家治理失能”",
+        "summary": "扎米尔指示军方可开除参与暴力的士兵。",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908weez.html"
+      },
+      {
+        "title": "巴基斯坦俾路支省警察局遭35名以上武装分子袭击",
+        "summary": "交火导致两名警察死亡。",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908weez.html"
+      }
+    ],
+    "economy": [
+      {
+        "title": "A股11月收官日大涨：沪指收3674.49点涨1.89%",
+        "summary": "深成指涨3.14%，创业板指涨4.02%，科创50涨5.63%，两市成交约2.3万亿元，近5000只个股上涨；11月沪指累计涨2.10%。11月27日国常会部署资本市场投融资改革，加上融资保证金下限下调，被视为催化。对投资者：杠杆资金空间放大有助情绪，但也意味着波动加大，追高需控制仓位。",
+        "url": "https://cn.investing.com/news/stock-market-news/article-3690738"
+      },
+      {
+        "title": "美股：上周五道指收50,774.94，纳指单周涨6.7%",
+        "summary": "上周五标普500涨1.6%至7,297.49，纳指涨2.3%至24,129.50；周一盘中三大指数小幅走高（我们未取到周一收盘价）。CNBC称纳指由特斯拉与Anthropic领涨，延续上周科技股反弹。科技权重已大幅反弹后，短线追涨性价比下降。",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+      },
+      {
+        "title": "CNBC：纳指在特斯拉与Anthropic带动下上涨",
+        "summary": "CNBC实时行情页标题显示科技股反弹延续（页面为11月29日，仅标题级信息）。",
+        "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "美拟对14个贸易伙伴加征关税，最高35%",
+        "summary": "据CNBC，USTR方案以“产能过剩”为由，欧盟、韩国、瑞士、台湾起步15%，越南最高35%，半导体和电子产品可能获豁免，最早1月生效。对出口导向型市场及供应链公司偏利空，加拿大、中国后续谈判走向值得关注。",
+        "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
+      },
+      {
+        "title": "加拿大：卡尼称美方不谈判则转向他处，可考虑中国车企",
+        "summary": "CBC报道称，卡尼表示若美加贸易谈判失败，加拿大可能转向中国汽车制造商；加方正推进与中国的延长贸易安排。对加元和汽车产业链是不确定因素。",
+        "url": "https://www.cbc.ca/news/politics/canada-china-carney-auto-9.7423156"
+      }
+    ],
+    "local_fun": [
+      {
+        "title": "西雅图：乘客临危接管失控公交",
+        "summary": "据Seattle Met的奇闻汇总，Greenwood一辆公交因司机突发健康问题冲撞停放车辆，乘客Ernie Makinson接过方向盘把车停下，自己受伤。",
+        "url": "https://www.seattlemet.com/odd-funny-weird-interesting-seattle-news/"
+      },
+      {
+        "title": "西雅图：两只白头海雕一只“掐”着另一只的头躺在地上",
+        "summary": "西雅图西区Lincoln Park有路人撞见两只受伤的白头海雕倒地，其中一只爪子抓着另一只的头。",
+        "url": "https://www.seattlemet.com/odd-funny-weird-interesting-seattle-news/"
+      },
+      {
+        "title": "西雅图：男子被控打碎价值24万美元的奇胡利玻璃艺术品",
+        "summary": "据Seattle Met汇总，一名男子被控闯入Chihuly Garden and Glass，砸碎展品并向保安投掷碎玻璃。",
+        "url": "https://www.seattlemet.com/odd-funny-weird-interesting-seattle-news/"
+      }
+    ],
+    "jokes": [
+      {
+        "title": "程序员的午饭",
+        "summary": "老婆说：“去超市买一个面包，如果有鸡蛋，就买六个。”程序员带回六个面包。老婆：“你买面包干嘛？”他说：“因为有鸡蛋。”",
+        "fictional": true
+      },
+      {
+        "title": "股民的冷静",
+        "summary": "朋友问我今天A股大涨心情如何。我说：“很平静，就像一个已经把手机删了的人。”",
+        "fictional": true
+      }
+    ]
+  },
+  "poem": {
+    "title": "青玉案·元夕",
+    "author": "辛弃疾",
+    "dynasty": "宋",
+    "lines": [
+      "东风夜放花千树，更吹落、星如雨。",
+      "宝马雕车香满路。凤箫声动，玉壶光转，一夜鱼龙舞。",
+      "蛾儿雪柳黄金缕，笑语盈盈暗香去。",
+      "众里寻他千百度，蓦然回首，那人却在，灯火阑珊处。"
+    ],
+    "note": "这首词作于南宋，辛弃疾南渡后长期壮志难酬，被闲置、被调任，词中既有元宵夜的繁华热闹，也藏着他一生的寂寞。上阕极写灯火：烟花如“花千树”，坠落如“星如雨”，车马、箫声、玉壶般的明月、鱼龙形的彩灯层层铺开，是一幅流动的盛世画卷。下阕笔锋一转，写盛装女子笑语远去，而词人在人群中苦苦寻觅的那一个人，不在喧闹之中，却独立在灯火冷落处。后人，包括王国维在《人间词话》里，常把“众里寻他千百度”比作治学或人生的第三重境界。这首词值得一读，在于它把热闹与孤高放在同一画面里对照，写法极具技巧，又让每个读者都能代入自己的“寻找”。在11月的最后一天读它，正适合在一年将尽时问问自己：喧嚣之外，真正想找的是什么？"
+  },
+  "special": {
+    "title": "本周财经展望",
+    "html": "<p><b>说明：</b>本期未能读取任何一篇本周日程文章的正文（页面抓取失败），因此<b>没有财报日历，也没有逐日的数据发布时间表</b>。下面只写检索结果标题和本刊已发条目里能确认的内容，不补充任何凭印象的日程。</p>\n\n<h4>一、本周财报日历</h4>\n<p>本次未取得可确认日期的财报名单，不列公司和日期。请以公司投资者关系页或财经媒体日历为准。</p>\n\n<h4>二、本周关键事件</h4>\n<ul>\n<li><b>非农就业数据临近：</b>CNBC 周五的报道标题称，美债收益率走高，投资者在等待就业（payroll）数据<a href=\"https://www.cnbc.com/amp/2026/11/27/treasury-yields-bonds-fed.html\" target=\"_blank\">（CNBC）</a>。具体发布日和预期值未取得。</li>\n<li><b>美联储 12 月 8–9 日会议：</b>据本刊此前引用的 CNBC 报道，市场已完全计入加息 25 个基点<a href=\"https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html\" target=\"_blank\">（CNBC）</a>。会议在下周，本周的数据会左右预期。</li>\n</ul>\n\n<h4>三、看点</h4>\n<p>CNBC 周日的下周展望（11 月 30 日至 12 月 4 日）标题称，黄仁勋所说的“下周”对 AI 交易至关重要<a href=\"https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html\" target=\"_blank\">（CNBC）</a>。我们只读到标题，没读到正文，具体指什么事件无法确认。结合上周 AI 股剧烈震荡，AI 交易是本周最值得盯的线索；另一条线索是就业数据如何影响 12 月加息预期。</p>\n",
+    "status": "ready"
+  },
+  "holidays": [
+    {
+      "region": "cn",
+      "label": "中国",
+      "name": "元旦",
+      "date": "2027-01-01",
+      "days": 32
+    },
+    {
+      "region": "ca",
+      "label": "加拿大",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 25,
+      "scope": "BC · ON"
+    },
+    {
+      "region": "us",
+      "label": "美国",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 25,
+      "scope": "Federal"
+    }
+  ],
+  "issue_no": 98
+}
