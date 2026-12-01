@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-01",
+  "weekday": "星期二",
+  "lunar": "",
+  "sections": {
+    "china": [
+      {
+        "title": "习近平同金正恩在人民大会堂会谈",
+        "summary": "据网易转载的新华社报道，12月1日习近平在北京同朝鲜劳动党总书记、国务委员长金正恩会谈，双方称2026年是中朝关系的重要年份，将深化高层交往、党际合作及经贸和跨境基础设施合作；当晚举行欢迎仪式和国宴。半岛局势分析人士认为，此访既是金正恩拓宽战略选项，也是北京重申自身中心作用。",
+        "url": "https://www.163.com/news/article/LD3IPJ9P000189FH.html"
+      },
+      {
+        "title": "金正恩首次国事访华，预计停留至周四",
+        "summary": "据半岛电视台，金正恩周一抵达中国，预计停留到周四；此前特朗普和普京出席深圳APEC，特朗普曾希望与金正恩会面但对方未现身。分析认为，除非美方接受不以“弃核”为前提的会谈，否则美朝对话空间有限。",
+        "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
+      },
+      {
+        "title": "“中餐”申遗成功",
+        "summary": "网易首页要闻标题显示，“中餐”已列入联合国教科文组织非物质文化遗产名录相关项目；本次大会在厦门举行。我们只取到标题，细节以官方发布为准。",
+        "url": "https://www.163.com/news/article/LD3EH24P000189FH.html"
+      },
+      {
+        "title": "中共中央举行纪念朱德诞辰140周年座谈会",
+        "summary": "据网易首页要闻标题，习近平在座谈会上发表重要讲话。我们只取到标题，未读到讲话内容。",
+        "url": "https://www.163.com/news/article/LD3DI7I9000189FH.html"
+      },
+      {
+        "title": "小鹏11月交付60,041台，创单月历史纪录",
+        "summary": "据网易汽车频道标题，小鹏集团11月交付新车60,041台，刷新单月交付纪录。我们只取到标题级信息。",
+        "url": "https://www.163.com/auto/article/LD3562H50008856R.html"
+      },
+      {
+        "title": "娃哈哈陷停工风波",
+        "summary": "据网易财经栏目标题，娃哈哈陷入停工风波，并称其参保人数九年间骤降99%。仅取到标题，真实情况以企业和官方通报为准。",
+        "url": "https://www.163.com/dy/article/LD31LDO00519APGA.html"
+      }
+    ],
+    "us_ca": [
+      {
+        "title": "黄仁勋就“华为/Megaspeed”风波赴众议院闭门作证",
+        "summary": "据CNBC，黄仁勋在书面声明中称不认为Megaspeed高管Alice Huang是中国情报人员，英伟达遵守出口管制，并为“affairs”给家人和公司带来的伤害道歉。他曾因承认婚外情短暂辞职，11天后被董事会复职；民主党批评众议院情报委员会被排除在外。",
+        "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+      },
+      {
+        "title": "胡塞武装袭击沙特：气体设施起火，导弹被拦截",
+        "summary": "据CNBC，胡塞武装向利雅得发射两枚巡航导弹和数架无人机，沙特主导联军称已拦截；周一一座沙特西南部民用天然气设施遭无人机袭击起火。布伦特原油涨约1%至91.30美元/桶。",
+        "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
+      },
+      {
+        "title": "Anthropic称其未发布模型发现后量子密码标准理论弱点",
+        "summary": "据CNBC，Anthropic称未发布的Claude模型帮助发现ML-KEM与ML-DSA的理论弱点，但计算成本过高，在现有参数下不构成威胁；成果已提前通报外部密码学家和美国政府。路透调查另称，多家企业10月遭黑客入侵增加30%至100%。",
+        "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+      },
+      {
+        "title": "加拿大：卡尼政府继续推销预算案中的十年终结无家可归计划",
+        "summary": "据Castanet转载加拿大媒体，联邦预算案提出十年内终结无家可归现象，政府称投入300亿加元，并从温尼伯起步，在当地投入超10亿加元建设逾2000套过渡/支持性住房。该报道发布于11月上旬，非今日新闻，仅作背景。",
+        "url": "https://www.castanet.net/news/Canada/636982/Carney-heads-to-Winnipeg-to-tout-budget-plan-to-end-homelessness-in-10-years"
+      }
+    ],
+    "global": [
+      {
+        "title": "卡塔尔、巴基斯坦设法重启美伊谈判，霍尔木兹局势紧张",
+        "summary": "据半岛电视台直播，卡塔尔与巴基斯坦正努力重启美伊会谈；同一直播还报道沙特一处天然气设施被击中，胡塞武装宣称负责。",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+      },
+      {
+        "title": "以色列：艾森科特与贝内特、拉皮德达成联盟协议",
+        "summary": "据半岛电视台，艾森科特的Yashar党与贝内特、拉皮德及另外三党达成联盟协议，但其阵营仍缺议会多数；他须在周日前组阁，可申请延长14天。",
+        "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+      },
+      {
+        "title": "毛里塔尼亚海域移民船倾覆，逾百人遇难",
+        "summary": "据半岛电视台标题报道，一艘载移民船只在毛里塔尼亚外海倾覆，造成100多人死亡。仅取到标题。",
+        "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania"
+      },
+      {
+        "title": "联合国调查：以色列自3月以来在黎巴嫩或犯战争罪",
+        "summary": "据半岛电视台，联合国调查称以色列自2026年3月以来在黎巴嫩可能犯有战争罪。仅取到标题。",
+        "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026"
+      },
+      {
+        "title": "以色列定居者袭击约旦河西岸村庄，教堂被烧",
+        "summary": "据半岛电视台，定居者在Taybeh和Abood村焚烧教堂和一名神父的车辆，美国大使称其为恐怖主义行为。",
+        "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages"
+      },
+      {
+        "title": "两名女性角逐联合国秘书长",
+        "summary": "据半岛电视台，两位女候选人正竞争联合国最高职位，报道梳理了她们在女性权利上的记录。仅取到标题。",
+        "url": "https://www.aljazeera.com/news/2026/12/1/two-women-race-for-top-un-job-whats-their-track-record-on-womens-rights"
+      }
+    ],
+    "economy": [
+      {
+        "title": "美股：12月开局，AI交易回暖，纳指周一涨逾1%",
+        "summary": "据CNBC，周一纳指涨超1%，但主要指数11月仍录得月度下跌（纳指连续两月下跌）；英伟达11月累计跌约25%。网络安全股大涨：CrowdStrike +8.3%、Palo Alto +10%、Cloudflare近+12%。我们未取到三大指数周一收盘点位，故不写具体数值。对投资者：AI龙头波动加大，资金正向安全等“防御型科技”切换。",
+        "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "油价：布伦特约91美元，中东风险溢价仍在",
+        "summary": "据CNBC，周二布伦特期货涨约1%至91.30美元，WTI升0.85%至83.10美元；Eurasia Group分析师预计持续袭击将令布伦特维持在80-100美元区间上沿。对投资：能源股受支撑，航空与运输成本承压。",
+        "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
+      },
+      {
+        "title": "A股11月最后一天大涨：沪指收3674.49点（前一日数据）",
+        "summary": "上一期已报道：沪指涨1.89%，创业板指涨4.02%，两市成交约2.3万亿元；融资保证金下限降至80%自11月30日起实施。12月1日收盘数据我们未取到。",
+        "url": "https://cn.investing.com/news/stock-market-news/article-3690738"
+      }
+    ],
+    "local_fun": [
+      {
+        "title": "温哥华：一只海鸥在Granville桥长椅前“占座”三小时（虚构）",
+        "summary": "本期未能检索到可核实的当日本地趣闻，此条为编写的虚构小品：据说一只海鸥守着大桥上评分极高的长椅，路过的人全都绕行拍照，没人敢叫它让座。",
+        "fictional": true
+      },
+      {
+        "title": "多伦多：地铁里一位乘客坚持给空座位“买票”（虚构）",
+        "summary": "虚构小品：一名乘客在TTC车厢里把背包放到邻座，坚称“它也要通勤”，并认真刷了第二次Presto。",
+        "fictional": true
+      },
+      {
+        "title": "洛杉矶：自动驾驶出租车在路口礼让一只松鼠二十分钟（虚构）",
+        "summary": "虚构小品：一辆无人驾驶出租车在日落大道路口等一只松鼠过街，后车喇叭声此起彼伏，松鼠全程没抬头。",
+        "fictional": true
+      }
+    ],
+    "jokes": [
+      {
+        "title": "冷笑话一",
+        "summary": "问：为什么程序员总分不清万圣节和圣诞节？答：因为 Oct 31 == Dec 25。",
+        "fictional": true
+      },
+      {
+        "title": "冷笑话二",
+        "summary": "股民对老婆说：我这周亏了不少。老婆说：那你准备怎么办？股民：把K线倒过来看，就赚了。",
+        "fictional": true
+      }
+    ]
+  },
+  "poem": {
+    "title": "雨霖铃·寒蝉凄切",
+    "author": "柳永",
+    "dynasty": "宋",
+    "lines": [
+      "寒蝉凄切，对长亭晚，骤雨初歇。",
+      "都门帐饮无绪，留恋处，兰舟催发。",
+      "执手相看泪眼，竟无语凝噎。",
+      "念去去，千里烟波，暮霭沉沉楚天阔。",
+      "多情自古伤离别，更那堪，冷落清秋节。",
+      "今宵酒醒何处？杨柳岸，晓风残月。",
+      "此去经年，应是良辰好景虚设。",
+      "便纵有千种风情，更与何人说。"
+    ],
+    "note": "柳永是北宋最重要的婉约词人之一，仕途多舛，长期混迹于汴京和江南的市井与歌楼，这首词一般认为写于他离开汴京南下之际，是与恋人在长亭话别的场景。上阕写别时：蝉声凄切、骤雨刚停、帐饮无心，船夫催发，“执手相看泪眼，竟无语凝噎”八个字不写一句台词，却把说不出话的哽咽写足。下阕想别后：“今宵酒醒何处？杨柳岸，晓风残月”，以一幅清冷的画面代替千言万语，被历代词家推为写离愁的绝唱。这首词值得一读，是因为它证明了“白描”的力量：不堆辞藻，用日常的场景和停顿，让每个经历过告别的人都能对上自己的那一刻。与上期的辛弃疾豪放沉郁相比，它是另一种宋词的气质：细腻、低回，也最贴近市井人间。"
+  },
+  "special": {
+    "title": "创投观察",
+    "html": "<p><b>说明：</b>覆盖区间为 11 月 27 日之后至 12 月 1 日。本期检索到并读完全文的只有 3 笔区间内交易，信源仅 TechCrunch；CNBC 未检索到区间内的符合条件的融资报道，因此不设“其他交易”清单，也不凑数。文中估值、金额均来自原文。</p>\n\n<h4>一、Astrobase：印度版“可回收火箭”拿下 7500 万美元 A 轮</h4>\n<p><b>公司做什么：</b>总部在班加罗尔，2024 年由 CoinDCX 联合创始人 Neeraj Khandelwal 和前 ISRO 火箭推进科学家 Devakumar Thammisetty 创办，研发把卫星和其他载荷送入轨道的中型可回收火箭。</p>\n<p><b>行业位置：</b>走的是 SpaceX 路线：自研 800 千牛的液氧甲烷全流量分级燃烧发动机 Everest，据公司称约 80% 为 3D 打印；箭体用不锈钢。首款火箭一级 4 台发动机、二级 1 台，一次性使用可送 8 吨到近地轨道，回收一级则为 3 吨，目标单箭飞行 60 次以上。对照：文中称猎鹰 9 号一次性使用最多 22.8 吨。</p>\n<p><b>交易：</b>全股权 A 轮，新增 7500 万美元，累计股权融资 8400 万美元；Peak XV Partners 领投，阿布扎比投资局的一家子公司、Stargazer Fund、All In Capital 跟投。公司未披露估值，TechCrunch 援引知情人士称投后“接近 5 亿美元”（非公司口径）<a href=\"https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\" target=\"_blank\">（TechCrunch）</a>。</p>\n<p><b>竞争对手：</b>美国的 Stoke Space、New Frontier Aerospace；印度本土的 EtherealX，目标类似但设计与推进方案不同。</p>\n<p><b>前景判断（本刊观点）：</b>谨慎。报道显示公司尚未完成全尺寸发动机整机热试车，没有签下任何发射客户，首次入轨目标在 2029 年初；发动机年产约 5–7 台，要做到 2029 年约 50 台。钱会烧在发动机量产和试车场、制造厂建设上（文中提到班加罗尔 10 英亩厂址和安得拉邦 360 英亩试车场）。要迈的坎是整机热试车和发射场使用权，公司自己说这两项完成后才开放订单。Peak XV 合伙人称印度的开发成本“至少是别处的一半甚至更低”，但文章也指出公司尚未证明这一点。证伪信号：整机热试车失败或长期推迟，或 2029 前拿不到发射场。</p>\n\n<h4>二、Aries Global：通用催化（General Catalyst）出 5 亿美元，买软件公司的“AI 并购整合”</h4>\n<p><b>公司做什么：</b>英国创业公司，收购成熟的 B2B 软件企业（客户主要是公共部门、金融和医疗），再用 AI 改造产品。已收购 10 多家，包括有 26 年历史的法国安全与访问管理软件公司 IS Decisions；计划长期持有，并向被收购公司派驻“前线部署工程师”嵌入 AI 能力。</p>\n<p><b>行业位置：</b>属于“类私募股权”的 AI 整合（rollup）路线。创始人称与 Bending Spoons 这类“买入、修复、长期持有”的投资者的区别是：后者靠削减成本，Aries 靠增长。</p>\n<p><b>交易：</b>5 亿美元“非稀释性增长融资”，来自 General Catalyst 的 Customer Value Fund：该基金通常为公司的销售营销出资，换取新增客户带来收入的一部分，这次模式移植到并购上，即出资买公司、分享被收购业务的收入。估值未披露，文中未提及其他投资方。目前收购标的年经常性收入（ARR）为 1500 万–2000 万美元，创始人 Michael Mitterlehner 称正在洽谈收购一家 ARR 2.5 亿美元的公司<a href=\"https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/\" target=\"_blank\">（TechCrunch）</a>。</p>\n<p><b>竞争对手：</b>Bending Spoons（文中称其 7 月上市，收购过 AOL、Airtable、Eventbrite、Miro）；Beacon Software（6 月由 General Catalyst 与 HarbourVest 领投 2.25 亿美元 C 轮）。</p>\n<p><b>前景判断（本刊观点）：</b>这笔钱的风险在于“收入分成”式融资的成本取决于被收购业务能否真的增长。从单笔 1500 万–2000 万美元 ARR 跳到 2.5 亿美元，是体量的一次大跃迁，整合能力、定价和现金流承压都会被放大。证伪信号：被收购公司的收入增速没有高于收购前，或大额交易谈不成、只能继续买小标的。</p>\n\n<h4>三、Soket AI：印度政府领投 2700 万美元种子轮，做“主权大模型”</h4>\n<p><b>公司做什么：</b>班加罗尔的 20 人团队，创办于 2019 年，CEO Abhishek Upperwal。已发布 Eka-1：263 亿参数、混合架构、每个 token 激活约 30 亿参数，权重以 Apache 2.0 许可发布在 Hugging Face。目标客户是国防、银行、网络安全，已在与相关机构合作，但尚无付费客户。</p>\n<p><b>行业位置：</b>走“主权 AI”而不是与前沿实验室正面对抗：文中说 OpenAI、Anthropic 是 Soket 现阶段不直接竞争的对象；Upperwal 的原话是“我们确实想和他们竞争，但也理解其中的约束”。</p>\n<p><b>交易：</b>2700 万美元种子轮，由印度政府领投：约 2100 万美元政府支持，主要是 IndiaAI Mission 提供的算力和存储（约 1760 万美元算力、180 万美元存储、约 160 万美元现金），其中 60% 为可转股投资（按下一轮定价轮估值打七折转股），40% 为补助；另有 600 万美元私人资金，来自 Bajaj Finserv、Pennant Technologies 和 Finvolve。估值未披露。公司正与投资人洽谈超过 2 亿美元的新融资，预计 4–6 个月内完成<a href=\"https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/\" target=\"_blank\">（TechCrunch）</a>。</p>\n<p><b>竞争对手：</b>同量级模型有阿里 Qwen3.8-27B、PrismML 的 Bonsai、Thinking Machines Lab 的 Inkling 2 Mini；印度本土有 Sarvam、Krutrim（已转向 AI 云服务）和 BharatGen。</p>\n<p><b>前景判断（本刊观点）：</b>这笔融资里大头是算力和存储而非现金，真正的资金压力在后面：公司计划 2027 年一季度推出 1200 亿参数模型、下半年推出万亿参数以上模型，后者需要新钱。要迈的坎是拿到第一批付费的国防或银行客户，并在 4–6 个月内真的融到 2 亿美元以上。证伪信号：大额融资谈不拢，或迟迟无付费客户。</p>\n",
+    "status": "ready"
+  },
+  "holidays": [
+    {
+      "region": "cn",
+      "label": "中国",
+      "name": "元旦",
+      "date": "2027-01-01",
+      "days": 31
+    },
+    {
+      "region": "ca",
+      "label": "加拿大",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 24,
+      "scope": "BC · ON"
+    },
+    {
+      "region": "us",
+      "label": "美国",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 24,
+      "scope": "Federal"
+    }
+  ],
+  "issue_no": 99
+}
