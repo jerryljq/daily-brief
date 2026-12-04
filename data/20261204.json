@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-04",
+  "weekday": "星期五",
+  "lunar": "",
+  "sections": {
+    "china": [
+      {
+        "title": "中老铁路开通运营五周年",
+        "summary": "央视报道，中老铁路自开通以来客货运量稳步增长，沿线“黄金通道”效应持续扩大。",
+        "url": "https://news.cctv.com/2026/12/04/ARTIyW88euNpjI5M5oFBlcfc261203.shtml"
+      },
+      {
+        "title": "我国氢燃料电池汽车规模化发展",
+        "summary": "据央视，已有22个省市把氢能列为2026年重点方向，政策支持覆盖面持续扩大，氢燃料电池汽车进入规模化发展阶段。",
+        "url": "https://news.cctv.com/2026/12/04/ARTIGARda3rUNEKtIRhd9gyh261204.shtml"
+      },
+      {
+        "title": "1—11月全国二手房交易同比增长11.7%",
+        "summary": "央视报道，今年1至11月全国二手房交易量同比增长11.7%，存量房市场交易保持活跃。",
+        "url": "https://tv.cctv.com/2026/12/04/VIDEfcv4WjhYzYHr4LI8BPjT261204.shtml"
+      },
+      {
+        "title": "中国气象局：4日至8日中东部有大范围雨雪",
+        "summary": "中国气象局预报，12月4日至8日我国中东部将出现大范围雨雪天气，出行请留意预警。",
+        "url": "https://tv.cctv.com/2026/12/04/VIDERfubwlhZ1jRXNA9Yaf38261204.shtml"
+      },
+      {
+        "title": "12月13日南京举行国家公祭仪式",
+        "summary": "据新浪新闻，12月13日10时南京将举行南京大屠杀死难者国家公祭仪式。",
+        "url": "https://news.sina.com.cn/c/2026-12-04/doc-inkayizm5740144.shtml"
+      },
+      {
+        "title": "何立峰会见美国欧亚集团总裁布雷默",
+        "summary": "据新浪财经，国务院副总理何立峰12月4日会见美国欧亚集团总裁伊恩·布雷默。",
+        "url": "https://finance.sina.com.cn/china/2026-12-04/doc-inkayqis5493826.shtml"
+      },
+      {
+        "title": "1—10月规模以上工业企业利润同比增长16.0%",
+        "summary": "新浪新闻报道，1至10月规模以上工业企业利润同比增长16.0%；另据报道，前10月服务贸易保持较快增长。",
+        "url": "https://news.sina.com.cn/zx/gj/2026-11-28/doc-inkahkve7354896.shtml"
+      }
+    ],
+    "us_ca": [
+      {
+        "title": "黄仁勋出席参议院听证：三小时被两党追问",
+        "summary": "据CNBC，英伟达CEO黄仁勋在参议院银行委员会听证会上承诺做“更好的CEO”，并称芯片流入中国源于复杂的供应链；议员表示这只是调查的开始，商务部长卢特尼克将于12月17日作证，不排除传唤英伟达董事会。",
+        "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+      },
+      {
+        "title": "美国11月非农意外减少6000人",
+        "summary": "据CNBC，11月非农就业人数减少6000人，市场预期增加8.6万人；失业率降至4%。",
+        "url": "https://news.sina.com.cn/zx/2026-12-04/doc-inkayurq5395630.shtml"
+      },
+      {
+        "title": "参议院民主党拟限制对伊朗动武经费",
+        "summary": "据CNBC，三名民主党参议员拟在12月11日截止的临时拨款案中加入修正案，要求对伊朗用兵须经国会授权，并将执行海上封锁视为动武；特朗普称美方“不寻求任何形式的协议”。",
+        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+      },
+      {
+        "title": "沃伦·巴菲特去世，享年96岁",
+        "summary": "据CNBC，巴菲特周二去世，各界致哀；他带领伯克希尔数十年年化回报近20%，并计划捐出约1600亿美元财富中的绝大部分。",
+        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html"
+      },
+      {
+        "title": "加拿大11月失业率降至6.4%，新增就业2.4万",
+        "summary": "据加拿大统计局，11月失业率降至6.4%，新增约2.4万个岗位。",
+        "url": "https://www.ctvnews.ca/business/article/unemployment-falls-to-64-amid-gain-of-24000-jobs-in-november-statcan/"
+      },
+      {
+        "title": "卡尼发布新气候计划，承认无法达成原定减排目标",
+        "summary": "据CTV，总理卡尼发布新气候计划，称加拿大排放在下降，但不会达到此前的2030年目标。",
+        "url": "https://www.ctvnews.ca/politics/article/pm-carneys-climate-plan-released-via-video-address/"
+      },
+      {
+        "title": "加拿大驻美大使：对加美关系“相当乐观”",
+        "summary": "据CTV，加拿大驻美大使称，尽管贸易战仍在继续，双边关系前景“相当乐观”。",
+        "url": "https://www.ctvnews.ca/politics/article/canadas-us-ambassador-actually-quite-positive-about-state-of-the-relationship-amid-ongoing-trade-war/"
+      }
+    ],
+    "global": [
+      {
+        "title": "伊朗总统：希望和平结束战争",
+        "summary": "半岛电视台报道，佩泽希齐扬在德黑兰举行的经合组织（ECO）峰会上称，伊朗希望和平结束战争，同时保留自卫权，并批评制裁被当作武器。",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+      },
+      {
+        "title": "霍尔木兹海峡：伊方称三艘油轮触雷起火",
+        "summary": "据半岛电视台，伊朗革命卫队海军称，自周四夜间以来三艘油轮在霍尔木兹海峡触水雷发生爆炸和火灾，另有两艘折返。",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+      },
+      {
+        "title": "俄罗斯核研究中心起火致5人死亡",
+        "summary": "半岛电视台与Global News报道，俄罗斯一核研究中心发生火灾/爆炸，5名工作人员死亡，暂无更大范围风险报告。",
+        "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+      },
+      {
+        "title": "基辅一购物中心遭俄军打击，4人死亡",
+        "summary": "据Global News，俄军打击击中基辅一处购物中心，造成4人死亡。",
+        "url": "https://globalnews.ca/news/12176990/russia-ukraine-kyiv-mall-strike/"
+      },
+      {
+        "title": "韩国法院减轻前总统尹锡悦无人机越境案刑期",
+        "summary": "据半岛电视台，韩国上诉法院就无人机越境案减轻了前总统尹锡悦的刑期。",
+        "url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions"
+      },
+      {
+        "title": "印尼警方：巴布亚骚乱至少62人死亡",
+        "summary": "据半岛电视台，印尼警方称巴布亚骚乱已造成至少62人死亡。",
+        "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+      },
+      {
+        "title": "香港蔡天凤案宣判：前夫及家翁等三人谋杀罪成",
+        "summary": "据半岛电视台与网易，香港法院裁定蔡天凤的前夫、前家翁等人谋杀罪成立，三人被判终身监禁。",
+        "url": "https://www.163.com/news/article/LDA9SQF30001899O.html"
+      }
+    ],
+    "economy": [
+      {
+        "title": "美股早盘走低：纳指跌1.6%，英伟达跌约7%",
+        "summary": "据CNBC周五美东9:46盘中数据（非收盘）：标普500约-0.8%，纳指约-1.6%，道指约+67点（+0.1%）。WSJ报道OpenAI第四季度营收目标承压，Semafor称英伟达或推迟10-Q提交，英伟达跌约7%，CoreWeave等同步走弱。对投资的含义：AI高估值链条对负面消息高度敏感，科技仓位宜控制集中度，道指相对抗跌显示资金有轮动迹象。",
+        "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "非农意外为负，美联储下周加息预期仍约95%",
+        "summary": "据CNBC，11月非农减少6000人，失业率4%；CME FedWatch显示下周三美联储加息25个基点（自3.75%–4%区间）的概率约95%。对投资的含义：就业转弱与加息并存，滞胀担忧上升，短端利率与成长股估值承压，需关注会议措辞。",
+        "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "黄金站上3700美元，比特币单日重挫",
+        "summary": "据CNBC，黄金周四升破3700美元；比特币周四跌约10–12%，周五早间再跌约1.7%至约5.15万美元，起因是美国安全机构就AI与量子对加密体系的风险发出警告。油价方面布伦特约92.7美元、WTI约84.2美元。对投资的含义：避险资产走强、加密资产波动剧烈。",
+        "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "A股：创业板指跌逾2%，近5000只个股下跌",
+        "summary": "据新浪新闻，周五A股走弱，创业板指跌超2%，下跌个股近5000只。对投资的含义：成长板块情绪受外盘科技股拖累，短线宜谨慎。",
+        "url": "https://news.sina.com.cn/c/2026-12-04/doc-inkaxtcq9707640.shtml"
+      },
+      {
+        "title": "加拿大就业市场：失业率6.4%",
+        "summary": "据CTV，加拿大11月失业率降至6.4%，新增就业2.4万，好于美国同月的负增长；另据Global News，阿尔伯塔省政府反对魁北克传媒（Quebecor）收购Telus的提议。对投资的含义：加元资产相对稳健，通信板块并购存在政策不确定性。",
+        "url": "https://www.ctvnews.ca/business/article/unemployment-falls-to-64-amid-gain-of-24000-jobs-in-november-statcan/"
+      },
+      {
+        "title": "瑞银报告：全球亿万富翁首次超过3000人",
+        "summary": "据半岛电视台引述瑞银年度财富报告，全球亿万富翁人数首次突破3000，合计持有近20万亿美元。",
+        "url": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says"
+      }
+    ],
+    "local_fun": [
+      {
+        "title": "多伦多：唱歌的TTC公交司机想和后街男孩同台",
+        "summary": "据CTV，一位爱在车上唱歌的TTC司机，盼着在后街男孩即将开始的多伦多驻场演出中登台。",
+        "url": "https://www.ctvnews.ca/toronto/article/singing-ttc-bus-driver-dreams-of-performing-with-the-backstreet-boys-during-their-upcoming-toronto-residency/"
+      },
+      {
+        "title": "多伦多：60多年来首艘渡轮靠岸港口",
+        "summary": "据CTV，多伦多时隔六十多年再次迎来渡轮靠泊海港。",
+        "url": "https://www.ctvnews.ca/toronto/article/torontos-first-ferry-in-more-than-six-decades-just-docked-in-the-harbour/"
+      },
+      {
+        "title": "曼尼托巴：37年老议员一票险保市长位",
+        "summary": "据CTV，一位有37年议龄的市长经司法重新点票，以一票优势保住职位，称“我还是市长”。",
+        "url": "https://www.ctvnews.ca/winnipeg/article/its-a-relief-manitoba-mayor-keeps-job-by-a-single-vote-after-judicial-recount/"
+      },
+      {
+        "title": "深圳水贝天桥两侧加装“隐形”防护网",
+        "summary": "据网易视频，深圳水贝天桥两侧被加装隐形防护网，目击者称“懂的都懂”。",
+        "url": "https://www.163.com/v/video/VOCC19BHK.html"
+      }
+    ],
+    "jokes": [
+      {
+        "title": "冷笑话一",
+        "summary": "问：为什么AI股一跌，投资人就开始念经？答：因为“算力”没了，只剩“佛力”。",
+        "fictional": true
+      },
+      {
+        "title": "冷笑话二",
+        "summary": "问：非农为什么是负数？答：因为农民都去看天气预报了，说周末中东部有雨雪，不下地。",
+        "fictional": true
+      }
+    ]
+  },
+  "poem": {
+    "title": "临江仙·滚滚长江东逝水",
+    "author": "杨慎",
+    "dynasty": "明",
+    "lines": [
+      "滚滚长江东逝水，浪花淘尽英雄。",
+      "是非成败转头空。",
+      "青山依旧在，几度夕阳红。",
+      "白发渔樵江渚上，惯看秋月春风。",
+      "一壶浊酒喜相逢。",
+      "古今多少事，都付笑谈中。"
+    ],
+    "note": "这首词作者杨慎，明代正德六年状元，因嘉靖年间“大礼议”事件触怒世宗，被廷杖后谪戍云南永昌，终生未能返乡。词原是他所作的弹词《廿一史弹词》第三段的开场词，写的是秦汉之间的历史。后来清初毛宗岗评点《三国演义》时，把它移作卷首词，才变得家喻户晓，今人多以为它出自罗贯中之手，其实不然。上阕以长江东逝起兴，浪花淘尽英雄，一句“是非成败转头空”把历史的喧嚣收归虚无；青山与夕阳一静一动，青山依旧而夕阳几度，对照出人事无常。下阕笔锋一转，写白发渔樵坐看秋月春风，一壶浊酒相逢，把千古兴亡都化作闲谈。这种旷达并非天生淡泊，而是历经廷杖与流放后的一种自我安放：既然改变不了世事，便把它看成可以下酒的故事。放在今天这样市场震荡、新闻不断的一天来读，格外有一种“退一步看”的清醒。值得一读的原因，是它用最短的篇幅，把历史观与人生观合在了一起。"
+  },
+  "special": {
+    "title": "创投观察",
+    "html": "<p><b>说明：</b>覆盖区间为 12 月 1 日之后至 12 月 4 日。本期只读到 TechCrunch 的原文（CNBC 的检索结果均为区间之前的报道，未采用）。四篇原文都没有点名竞争对手，我不凭印象补，因此“竞争对手”一项从略；“前景判断”为本刊观点。</p>\n\n<h4>一、Cognition：三个月内估值从 480 亿到 780 亿美元</h4>\n<p><b>公司做什么：</b>旧金山 AI 编程公司，2023 年成立，产品是编程智能体 Devin。原文未点名客户。</p>\n<p><b>交易：</b>周四宣布融资超过 30 亿美元，估值 780 亿美元（原文未说明是否投后）；投资方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures、Avenir，原文未点名领投。9 月为 20 亿美元、估值 480 亿美元，由 a16z 和 Accel 领投。公司称年化收入从 9 月的“近 9 亿美元”增至“超过 14 亿美元”（公司口径）。TechCrunch 称半年左右累计融资超过 60 亿美元<a href=\"https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/\" target=\"_blank\">（TechCrunch）</a>。</p>\n<p><b>前景判断（本刊观点）：</b>收入增长是真的快，但估值约为年化收入的 55 倍（780 亿 ÷ 14 亿），已把未来几年的增长大部分提前定价。钱大概率烧在算力和抢人上（这是推断，原文未披露用途）。要迈的坎是增速能否维持——若年化收入增速在下一轮前明显放缓，或下一轮估值不再上行，就证伪了“继续翻倍”的判断。</p>\n\n<h4>二、Baseten：30 亿美元 G 轮，估值 300 亿美元</h4>\n<p><b>公司做什么：</b>AI 推理基础设施，提供管理多个模型（闭源前沿模型和开源权重模型）的工具：AI 网关、护栏、智能体沙箱，另有用自有数据对开源模型做后训练的产品 Loops。原文列出的客户包括 Canva、Cognition、Coinbase、Datadog、HubSpot。</p>\n<p><b>交易：</b>G 轮 30 亿美元，估值 300 亿美元（原文未说明投前投后），Sands Capital 与 Altimeter Capital 领投；Battery、BOND、CapitalG、Conviction、D. E. Shaw、General Atlantic、Greylock、IVP、Nvidia 等跟投。6 月曾以 110 亿和 130 亿美元估值分两笔融资共 15 亿美元。公司称年化收入“翻了三倍”，未给绝对数<a href=\"https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/\" target=\"_blank\">（TechCrunch）</a>。</p>\n<p><b>前景判断（本刊观点）：</b>它卖的是“铲子”，客户里就有上一条的 Cognition，需求与 AI 应用的增长高度绑定。风险是收入基数未披露，半年估值翻倍多而业绩只有“三倍”一句话，外界无法验证。证伪信号：头部客户转向自建推理，或公开的收入数字远低于市场预期。</p>\n\n<h4>三、Aikido：欧洲最贵的网络安全创业公司，估值 40 亿美元</h4>\n<p><b>公司做什么：</b>比利时公司，2022 年成立，AI 驱动的安全平台，帮开发者发现并修复代码、云基础设施和应用中的漏洞，目标是取代多个单点工具。原文称客户团队超过 20 万个（1 月为 10 万），点名 Toyota、Revolut、Deel、Lovable、Niantic。</p>\n<p><b>交易：</b>C 轮 3.7 亿美元，估值 40 亿美元（1 月为 10 亿）；老股东 PSG Equity 领投，新进者包括阿布扎比投资局的一家子公司、Teachers' Venture Growth、Headline、Macquarie Capital Venture Capital。累计融资 4.55 亿美元（来自公司官网）。收入“自 1 月增长 400%、接近 1 亿美元”这一数字原文注明来自《金融时报》报道，不是公司在文中的表态。计划员工从 400 多人增至 700 多人，并通过招聘和收购扩张<a href=\"https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/\" target=\"_blank\">（TechCrunch）</a>。</p>\n<p><b>前景判断（本刊观点）：</b>“平台整合多个工具”的路线顺风，估值约为传闻收入的 40 倍。钱会花在扩招和并购上，难点是并购整合与企业级产品（云、终端）的深度，原文提到这是其下一步方向。证伪信号：新增客户数增长而单客收入不涨，说明主要是小团队用户。</p>\n\n<h4>四、Eon：2.5 亿美元，估值 70 亿美元</h4>\n<p><b>公司做什么：</b>数据备份与恢复工具，并把数据转成可供 AI 使用的上下文；公司称已有 500 家企业使用，去年推出首个产品。</p>\n<p><b>交易：</b>融资 2.5 亿美元，估值 70 亿美元（原文未说明投前投后），Georgian 领投，Sequoia、Lightspeed、Greenoaks、Elad Gil 等老股东参与。一年前 D 轮 3 亿美元，估值 40 亿美元。CEO 在 X 上称年化收入增长 10 倍（未给绝对值，为公司自述）。创始团队此前的 CloudEndure 于 2019 年被亚马逊收购，“据报道”约 2 亿美元（原文用的是“据报道”）<a href=\"https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/\" target=\"_blank\">（TechCrunch）</a>。</p>\n<p><b>前景判断（本刊观点）：</b>备份是刚需、客户黏性强，这是优点；但 500 家客户对应 70 亿估值，每家客户要贡献很高的收入才撑得住，而收入绝对值没披露，我持谨慎态度。证伪信号：下一次披露的客户数或收入远低于估值所需。</p>\n\n<h4>其他值得一提</h4>\n<ul>\n<li><b>T. Rowe Price</b>——约 8.8 亿美元：关闭首只专注后期私募投资的 Private Opportunities Fund，聚焦距上市或出售 2–4 年的公司；原文提到其持仓包括 Anthropic、Databricks、Revolut、K2 Space。<a href=\"https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/\" target=\"_blank\">（TechCrunch）</a></li>\n<li><b>Pure</b>——约 1250 万美元（标题写 12.5 million）：做贵金属的现代化交易市场。仅据标题与摘要，未读全文。<a href=\"https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/\" target=\"_blank\">（TechCrunch）</a></li>\n</ul>\n",
+    "status": "ready"
+  },
+  "holidays": [
+    {
+      "region": "cn",
+      "label": "中国",
+      "name": "元旦",
+      "date": "2027-01-01",
+      "days": 28
+    },
+    {
+      "region": "ca",
+      "label": "加拿大",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 21,
+      "scope": "BC · ON"
+    },
+    {
+      "region": "us",
+      "label": "美国",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 21,
+      "scope": "Federal"
+    }
+  ],
+  "issue_no": 102
+}
