@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-11",
+  "weekday": "星期五",
+  "lunar": "",
+  "sections": {
+    "china": [
+      {
+        "title": "中国反对美国情报机构向AI企业共享涉华情报，称“严重关切”",
+        "summary": "据彭博与华盛顿邮报报道，美国中情局正向主要AI公司共享部分涉华绝密经济情报分析；中方表示“严重关切”，称此举破坏公平竞争。本刊仅据报道摘要，未读到全文。",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms"
+      },
+      {
+        "title": "南京开发区原副主任杨友林被执行死刑，受贿约2.21亿元",
+        "summary": "据美联社、路透社报道，杨友林三十年间受贿约2.21亿元人民币（约3.25亿美元），被判死刑后已执行，属罕见的贪腐死刑案。",
+        "url": "https://reuters.com/world/china/china-executes-former-nanjing-official-after-rare-death-sentence-over-graft-2026-12-09/"
+      },
+      {
+        "title": "中央经济工作会议闭幕，扩大内需与就业优先被放在突出位置",
+        "summary": "据新浪汇总，会议12月9日至10日在北京举行，强调破除卡点堵点，把内需潜力变为势能。",
+        "url": "https://news.sina.com.cn/roll/"
+      },
+      {
+        "title": "特朗普称将延长对华贸易休战，下周与习近平会面",
+        "summary": "据dailyletter.us报道，特朗普周四说美方将延长对华贸易休战，休战原定2027年1月10日到期；该报道为单一来源，未获第二信源证实，请谨慎看待。",
+        "url": "https://dailyletter.us/story/xi-jinping-comes-to-miami-for-trump-g20-and-delivers-speech-on-growth"
+      },
+      {
+        "title": "中美迈阿密会晤前，军事沟通机制难达共识",
+        "summary": "据南华早报援引消息人士，中美在迈阿密G20期间不太可能就军事沟通机制达成共识，谈判仍在进行。本刊仅据标题摘要。",
+        "url": "https://www.scmp.com/news/china"
+      },
+      {
+        "title": "卫星雷达显示：长城部分段落因地下采煤正缓慢沉降",
+        "summary": "据南华早报标题摘要，新的卫星雷达数据显示长城部分地段因地下煤矿开采而缓慢下沉。本刊仅据摘要，未读到全文。",
+        "url": "https://www.scmp.com/news/china"
+      },
+      {
+        "title": "监管部门整治“霸总”“亿万富翁”类低俗微短剧",
+        "summary": "据华尔街日报报道，中国监管部门针对竖屏微短剧展开整治，点名霸道总裁、富豪爱情等套路。单一信源，未获证实。",
+        "url": "https://www.wsj.com/world/china/chinas-censors-tackle-billionaire-romance-and-other-vulgar-microdrama-tropes-4c460036"
+      }
+    ],
+    "us_ca": [
+      {
+        "title": "政府停摆倒计时：参议院周五表决众议院通过的临时拨款案",
+        "summary": "据CNBC、NPR报道，众议院以344比74通过的方案将使多数联邦机构经费延至3月19日；参议院自己的年终大包裹方案此前以45比50未能通过。当晚午夜资金到期，若表决未过将是2026年第三次停摆。截至发稿未见最终表决结果。",
+        "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+      },
+      {
+        "title": "FBI遭黑客入侵余波：议员要求帕特尔出庭",
+        "summary": "据CNN报道，众议员拉斯金致信FBI局长帕特尔，指其要求员工不要记录调查过程，并要求他向国会作证。ShinyHunters组织9月窃取了逾10万人的背景调查档案。",
+        "url": "https://www.cnn.com/2026/12/10/politics/kash-patel-fbi-hack-raskin-letter"
+      },
+      {
+        "title": "美乌关系裂痕扩大：卢比奥称泽连斯基“忘恩负义”",
+        "summary": "据CNBC报道，泽连斯基对Politico称特朗普政府不希望乌克兰获胜后，国务卿卢比奥公开批评；卢比奥称战争远未结束，中情局长拉特克利夫称普京春季前不太可能考虑谈判。",
+        "url": "http://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html"
+      },
+      {
+        "title": "AI驱动的网络攻击令至少7个州的失业金系统下线",
+        "summary": "据福克斯新闻、华盛顿邮报报道，六天内的攻击浪潮以逝者名义提交虚假申请，美联储主席沃什警告先进技术带来的网络风险可能冲击金融体系。",
+        "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10"
+      },
+      {
+        "title": "加拿大成立海外情报机构，总理卡尼周四宣布",
+        "summary": "据CBC首页报道，卡尼宣布加拿大设立专门在境外运作的对外情报机构。本刊仅据首页标题，未读到全文。",
+        "url": "https://www.cbc.ca/news"
+      },
+      {
+        "title": "加拿大：南阿尔伯塔两名男童被校车撞击身亡；Interac称遭AI辅助数据安全事件",
+        "summary": "据CBC首页，6岁和10岁兄弟周四早晨在阿尔伯塔省南部被校车撞击不幸身亡；另据同一页面，Interac称检测到一起AI辅助的数据安全事件，已被控制。本刊仅据首页标题。",
+        "url": "https://www.cbc.ca/news"
+      }
+    ],
+    "global": [
+      {
+        "title": "以色列：艾森科特宣誓就任总理，内塔尼亚胡转入在野",
+        "summary": "据路透、PBS、德国之声报道，议会以58比50（11票弃权）通过艾森科特组阁，他即日就任。",
+        "url": "https://pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+      },
+      {
+        "title": "哥伦比亚总统称座驾直升机遭无人机袭击，致2人死亡",
+        "summary": "据BBC、德国之声报道，总统德拉埃斯皮内拉称无人机在帕斯托未击中其直升机，却击中民宅致两人死亡，他指责是FARC分支“雅各布·阿雷纳斯”派系所为。",
+        "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004"
+      },
+      {
+        "title": "联合国警告：苏丹无人机战争或占今年伤亡七成以上",
+        "summary": "据安纳多卢通讯社报道，联合国人权高专图尔克呼吁将达尔富尔武器禁运扩大至全国，禁运12月11日到期。",
+        "url": "http://www.aa.com.tr/en/europe/un-rights-chief-warns-sudan-could-face-ukraine-like-drone-warfare-as-arms-embargo-deadline-nears/4152982"
+      },
+      {
+        "title": "俄导弹袭击基辅，一处基础设施设施被击中",
+        "summary": "据基辅独立报报道，周四晚弹道导弹击中基辅一处基础设施设施，至少3人受伤，泽连斯基下令加强防御准备。",
+        "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit"
+      },
+      {
+        "title": "哥白尼：11月全球气温首次较工业化前高出2℃以上",
+        "summary": "据哥白尼气候变化服务局，2026年11月比工业化前高2.05℃，为有记录以来首个超2℃的月份，也是最暖的11月；2026年有逾70%概率追平或超越2024年成为最热年份。",
+        "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+      },
+      {
+        "title": "英国监管机构调查Meta：WhatsApp封堵第三方AI助手",
+        "summary": "据华尔街日报、欧洲新闻台报道，英国竞争与市场管理局调查Meta是否滥用市场支配地位，并称倾向实施临时措施。",
+        "url": "http://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
+      }
+    ],
+    "economy": [
+      {
+        "title": "美股周四暴跌：道指跌1587点，标普跌2.91%，纳指跌3.03%",
+        "summary": "据CNBC及行情汇总，道指收49,148.59点（-3.13%），为11月5日以来最差；标普500收7,046.57点，纳指收23,334.34点，11个板块全线下跌。11月CPI同比3.7%与预期一致，但无助于缓解美联储继续加息的担忧；英伟达关联的英国云厂商Nscale为融资暂停给Anthropic建的西弗吉尼亚数据中心，引发AI基建资金链担忧。卡特彼勒跌约7.8%，英伟达跌约5.5%，微软跌约3.6%，博通逆势涨约2%。",
+        "url": "https://gsmglobalnews.com/article/d20261210-mktclose1.html"
+      },
+      {
+        "title": "美股个股：英伟达、CoreWeave、Nebius领跌，Ciena财报后重挫",
+        "summary": "据NBC/AP报道，英伟达因其芯片流向中国受审视跌5.5%，Ciena因利润不及预期跌11.6%，住房建筑股Builders FirstSource、Lennar因房贷利率担忧下跌。布伦特原油跌3.6%至86.95美元，比特币跌3.5%至4.7万美元下方。",
+        "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033"
+      },
+      {
+        "title": "多伦多股指暴跌2.34%，黄金与材料股领跌",
+        "summary": "据CP24及行情汇总，S&P/TSX综合指数周四收34,845.65点，跌833.59点；12个子板块中11个下跌，金矿股跌5.1%、材料股跌4.7%；加元收约69.40美分。投资含义：加央行“偏鸽式加息”的利好被全球风险偏好逆转吞没。",
+        "url": "https://www.cp24.com/news/money/2026/12/10/sptsx-composite-down-nearly-600-points-us-stock-markets-also-sink/"
+      },
+      {
+        "title": "亚太股市周五普跌：日经-3.8%，韩国Kospi-5.4%，上证-0.7%，恒指-1%",
+        "summary": "据NBC/美联社报道，日经225收57,564.61点，Kospi收5,064.32点，Taiex跌5.3%，恒指收22,211.11点，上证综指收3,629.10点，澳洲ASX200跌2.4%至8,874.80。A股方面，据新浪，创业板指一度跌超2%，科创50跌超3%。投资含义：AI算力与高估值科技链首当其冲，A股相对抗跌；加息预期下现金与防御性资产吸引力上升。",
+        "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033"
+      }
+    ],
+    "local_fun": [
+      {
+        "title": "加州卡拉巴萨斯：女孩走过美洲狮身边，因满脑子想宝可梦没注意到",
+        "summary": "据UPI报道，洛杉矶西郊卡拉巴萨斯一名女孩走过一头美洲狮时，因正想着宝可梦卡牌而毫无察觉。本刊仅据标题。",
+        "url": "https://www.upi.com/Odd_News/2026/12/09/calabasas-mountain-lion-girl-pokemon-cards/8471796833417/"
+      },
+      {
+        "title": "加州圣安娜：郊狼从民宅门前偷走快递包裹",
+        "summary": "据UPI报道，圣安娜一户人家门前的包裹被郊狼叼走。本刊仅据标题。",
+        "url": "https://www.upi.com/Odd_News/2026/12/09/coyote-steals-package-santa-ana-california/6011796832655/"
+      },
+      {
+        "title": "纽约长岛：两只走失数周的家养白狐被救援人员捕获",
+        "summary": "据UPI报道，长岛动物救援人员成功捕获在外游荡数周的两只家养白狐。",
+        "url": "https://www.upi.com/Odd_News/2026/12/10/strong-island-animal-rescue-league-white-foxes/1581796917267/"
+      },
+      {
+        "title": "加拿大艾尔德里：松鼠被指偷走圣诞灯会的彩灯",
+        "summary": "据UPI报道，阿尔伯塔省艾尔德里一处圣诞灯会的灯饰被指为松鼠所偷。本刊仅据标题。",
+        "url": "https://www.upi.com/Odd_News/2026/12/09/canada-Airdrie-alberta-squirrels-christmas-lights/6211796839210/"
+      }
+    ],
+    "jokes": [
+      {
+        "title": "暴跌之后",
+        "summary": "朋友说：“昨天道指跌了1500多点，我的账户终于有了‘大盘股’的气势——一天瘦了三斤。”",
+        "fictional": true
+      },
+      {
+        "title": "停摆",
+        "summary": "同事问：“政府要是停摆了，咱们周一还上班吗？”我说：“你要是问‘非必要人员’，那你已经有答案了。”",
+        "fictional": true
+      }
+    ]
+  },
+  "poem": {
+    "title": "卜算子·咏梅",
+    "author": "陆游",
+    "dynasty": "南宋",
+    "lines": [
+      "驿外断桥边，寂寞开无主。",
+      "已是黄昏独自愁，更著风和雨。",
+      "无意苦争春，一任群芳妒。",
+      "零落成泥碾作尘，只有香如故。"
+    ],
+    "note": "这首词作于陆游晚年，一说作于被排挤、主战理想屡屡落空之时。南宋朝廷偏安，陆游一生力主北伐，却数度罢官，仕途坎坷，这首咏梅词正是他自我人格的写照。上片写梅的处境：驿站之外、断桥之边，无人欣赏，又逢黄昏风雨，把孤寂与摧折推到极致。下片笔锋一转：梅并不争春，任凭百花嫉妒；即便凋零成泥、被碾成尘，那缕清香仍然不变。“无意苦争春”与“只有香如故”两句，把一种不依附、不趋炎、不因处境而改变本色的气节写得干净而倔强。它值得一读，在于不是简单的“孤芳自赏”，而是在最不利的条件下仍保有自我的坚韧。今天市场剧烈震荡、消息纷至沓来，读一读这首词，也是提醒自己：外界的风雨可以改变价格，却改变不了你想成为什么样的人。"
+  },
+  "special": {
+    "title": "创投观察",
+    "status": "pending"
+  },
+  "holidays": [
+    {
+      "region": "cn",
+      "label": "中国",
+      "name": "元旦",
+      "date": "2027-01-01",
+      "days": 21
+    },
+    {
+      "region": "ca",
+      "label": "加拿大",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 14,
+      "scope": "BC · ON"
+    },
+    {
+      "region": "us",
+      "label": "美国",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 14,
+      "scope": "Federal"
+    }
+  ],
+  "issue_no": 109
+}
