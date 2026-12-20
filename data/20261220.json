@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-20",
+  "weekday": "星期日",
+  "lunar": "",
+  "sections": {
+    "china": [
+      {
+        "title": "中央经济工作会议总结全年：2027年“推动经济持续向新向优向好发展”",
+        "summary": "据国际在线文章（网易12月20日转载），习近平在中央经济工作会议上总结全年经济工作，称成绩“来之不易，值得倍加珍惜”。文章称2026年前三季度经济增速4.6%，经济增量约5.7万亿元，货物贸易进口额同比增长22.3%（数据以原文为准）。",
+        "url": "https://www.163.com/news/article/LEKAC5CS000189FH.html"
+      },
+      {
+        "title": "中国经济年会：2027年将提高城乡居民基础养老金和退休人员养老金",
+        "summary": "在第18届中国经济年会上，韩文秀表示明年国家将适当提高养老金水平，调整向待遇较低群体倾斜；报道未给出具体比例。他还提到落实老年护理服务能力提升行动、优化生育支持政策。",
+        "url": "https://www.163.com/news/article/LEJFB78G000189PS.html"
+      },
+      {
+        "title": "世界人工智能合作组织在沪召开理事会，进入实体化运行",
+        "summary": "12月19日该组织在上海召开理事会全体会议，正式实体化运行；中方公布面向成员国的技术支持、资金扶持和人才培养措施，并提出加强AI安全与治理建议。",
+        "url": "https://www.163.com/news/article/LEKDGDN8000189FH.html"
+      },
+      {
+        "title": "日本通过新版“安保三文件”，东京约5万人集会抗议",
+        "summary": "日本政府12月18日通过新版“安保三文件”，2027至2031财年防卫预算总额计划约66.3万亿日元。主办方称19日东京国会前集会约5万人参加，全国多地举行示威，担心增税扩军挤压民生。",
+        "url": "https://www.163.com/news/article/LEKDME41000189FH.html"
+      },
+      {
+        "title": "2026年电影贺岁档票房突破13亿元",
+        "summary": "截至12月19日晚，贺岁档票房超13亿元，观影人次超3000万，今年上映影片超70部；《复仇者联盟5》在内地优先上映，带动周边热销。",
+        "url": "https://www.163.com/news/article/LEK99VJR000189FH.html"
+      },
+      {
+        "title": "中国取消《沙丘》首映礼，称因服装争议；影片全国上映照常",
+        "summary": "据半岛电视台报道，《沙丘》在中国的首映预映被取消，起因是与达赖喇嘛相关的服装争议，影片的全国公映仍按计划进行。",
+        "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy"
+      }
+    ],
+    "us_ca": [
+      {
+        "title": "卢特尼克国会作证：英伟达芯片是否流向中国",
+        "summary": "据CNBC，商务部长卢特尼克周四在国会接受数小时质询，被问及商务部是否阻止先进AI芯片转运至中国。英伟达当天股价大涨近12%，为黄仁勋11月回归CEO以来最大单日涨幅；但SEC、司法部、商务部及多个州的调查仍在进行，议员在考虑收紧芯片出口法律。",
+        "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+      },
+      {
+        "title": "万斯在青年保守派大会上遭喝倒彩",
+        "summary": "据半岛电视台，副总统万斯12月19日在凤凰城Turning Point USA的AmericaFest上台时，年轻与会者高喊“Never Vance”“End the war”，抗议美以对伊朗的战争。万斯点名一名起哄者回应，随后发表约40分钟演讲，掌声与嘘声并存。",
+        "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention"
+      },
+      {
+        "title": "美军打击加勒比疑似毒品船，致4人死亡",
+        "summary": "据半岛电视台，美军对加勒比一艘疑似运毒船发动打击，造成4人死亡；此前一天太平洋类似打击中有3人获救。",
+        "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific"
+      },
+      {
+        "title": "古巴领导人：若遭攻击将让对方“人间地狱”",
+        "summary": "半岛电视台报道，迪亚斯-卡内尔表示哈瓦那不想与美国开战，但将自卫，美古紧张关系升温。",
+        "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
+      },
+      {
+        "title": "美国大公司增长强劲，小企业和家庭承压",
+        "summary": "CNBC分析称，美国大型企业在扩张，而小企业与普通家庭仍感到财务压力，经济呈现“K型”分化。",
+        "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html"
+      }
+    ],
+    "global": [
+      {
+        "title": "以色列新政府上任后最大规模抗议，43名警察受伤",
+        "summary": "据半岛电视台引述法新社，周六特拉维夫约7000至8000人集会反对总理艾森科特政府，封堵主干道并向警方扔石块；警方动用水炮和闪光弹，43名警察受伤、45人被捕。内塔尼亚胡通过视频喊话称将在议会和街头抗争。",
+        "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+      },
+      {
+        "title": "俄袭扎波罗热致4死65伤，乌军再袭克里米亚大桥",
+        "summary": "泽连斯基称俄军一夜袭击七个地区；乌克兰周日又以200多架无人机和导弹袭击克里米亚大桥，交通中断。年末年初假期停火在即，前线城市斯洛维扬斯克呼吁有儿童家庭撤离。",
+        "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+      },
+      {
+        "title": "胡塞武装无人机击中吉达燃气设施，沙特联军称",
+        "summary": "据半岛电视台，沙特领导的联军称胡塞无人机击中吉达一处燃气设施；胡塞媒体此前声称袭击沙特电站，并敦促港口疏散。",
+        "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+      },
+      {
+        "title": "孟加拉国哈西娜支持者与安全部队冲突，7人死亡",
+        "summary": "安全部队向封堵公路的抗议者开火，造成7人死亡、60多人受伤。",
+        "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+      },
+      {
+        "title": "印巴因边境事件互召外交官",
+        "summary": "巴基斯坦与印度因一起边境冲突事件互相召见对方外交官。",
+        "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
+      },
+      {
+        "title": "西班牙铁路运营商Renfe遭网络攻击，客户数据或泄露",
+        "summary": "Renfe提醒网站用户采取防范措施；同日澳大利亚内政部也遭网络攻击。",
+        "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data"
+      },
+      {
+        "title": "苏丹无人机袭击致13名平民死亡",
+        "summary": "据人权组织称，准军事部队的无人机袭击造成13名平民死亡。",
+        "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+      }
+    ],
+    "economy": [
+      {
+        "title": "美股周五大涨，三大指数周线收红",
+        "summary": "12月18日收盘：道指49,574.63点（+1.23%），标普500 7,301.33点（+1.46%），纳指24,888.18点（+1.92%）。全周标普涨3.3%、纳指涨5.5%、道指涨1.2%，纳指仍较纪录高点低约10%，处于回调区间。对投资的影响：科技股连续三日反弹后波动仍大，利率路径与油价是主要不确定因素。",
+        "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "美光业绩超预期仍跌逾6%，网络安全股走强",
+        "summary": "美光财报超预期但指引仅小幅高于预期，股价跌逾6%（今年累计涨约200%），富国银行下调至“中性”。同日CrowdStrike、Zscaler涨近6%，帕洛阿尔托涨超4%。启示：高涨幅个股“利好出尽”风险上升。",
+        "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "美联储、欧洲央行加息，英国央行意外按兵不动",
+        "summary": "据CNBC：美联储12月9日加息25bp（今年第二次），并暗示2027年可能继续加息；欧洲央行加息25bp至2.75%（今年第三次）；英国央行以5比4维持4%利率。日本央行也加息至31年来高位1.5%。影响：全球进入收紧周期，估值偏高的成长股和债券久期承压，美元与加息预期相关资产更敏感。",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      },
+      {
+        "title": "中国11月数据偏弱：固定资产投资前11月降8.9%",
+        "summary": "据CNBC：前11个月固定资产投资同比降8.9%，为2020年4月以来最大降幅；11月社零增0.5%、工业增加值增4.6%，均低于预期；房地产投资降22.1%，城镇失业率5.1%。出口前11个月增18.1%是亮点。对投资的影响：内需偏弱而出口与新兴产业相对强，政策托底预期升温。",
+        "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+      },
+      {
+        "title": "霍尔木兹海峡油轮遇袭推高油价，能源股上涨",
+        "summary": "CNBC称本周油价因油轮遭袭增多而飙升，周五能源股涨超2%。对加拿大能源板块偏利好，但对通胀与央行路径不利。",
+        "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+      }
+    ],
+    "local_fun": [
+      {
+        "title": "湾区“坏圣诞老人”卡烟囱两小时被吊出",
+        "summary": "据《夏威夷论坛报》新闻简报，圣克拉拉县警长办公室称，一名男子凌晨约2点翻门上屋、拆掉烟囱铁栅后滑入烟囱被卡，救援人员用绳索把他拉出。他称被动物追赶，结果被查出多项未到案的逮捕令，并因涉嫌入室盗窃被捕；烟囱未受损，屋内礼物原封未动。",
+        "url": "https://hawaiitribune-herald.com/2026/12/10/nation-world-news/news-in-brief-for-december-10-2/"
+      },
+      {
+        "title": "纽约：戴安娜“复仇礼服”以580万美元成交，创服装拍卖纪录",
+        "summary": "同一简报称，戴安娜王妃的“复仇礼服”在纽约苏富比以580万美元落槌（含佣金720万美元），成为拍卖史上最贵的服装，买家为一家机构。",
+        "url": "https://hawaiitribune-herald.com/2026/12/10/nation-world-news/news-in-brief-for-december-10-2/"
+      },
+      {
+        "title": "武汉“骑手门诊”增派医护，外卖小哥看病不用请假",
+        "summary": "网易报道，武汉的“骑手门诊”增派医护人员，为骑手提供及时、便捷的诊疗服务（页面细节以原文为准）。",
+        "url": "https://www.163.com/news/article/LEK9JBDC000189FH.html"
+      }
+    ],
+    "jokes": [
+      {
+        "title": "加息版",
+        "summary": "朋友问：央行又加息了，你房贷怎么办？我说：没事，我已经决定把“月供”改名叫“月度订阅服务”，心理上好接受多了。",
+        "fictional": true
+      },
+      {
+        "title": "冬至前夕",
+        "summary": "老师问：冬至为什么吃饺子？学生答：因为“交子”之时，天冷了，得先把钱包捂住。",
+        "fictional": true
+      }
+    ]
+  },
+  "poem": {
+    "title": "醉翁亭记（节选）",
+    "author": "欧阳修",
+    "dynasty": "宋",
+    "lines": [
+      "环滁皆山也。其西南诸峰，林壑尤美，望之蔚然而深秀者，琅琊也。",
+      "醉翁之意不在酒，在乎山水之间也。山水之乐，得之心而寓之酒也。"
+    ],
+    "note": "此文作于宋仁宗庆历六年（1046），时欧阳修因支持范仲淹“庆历新政”，新政失败后被贬知滁州。身处逆境，他没有写成牢骚，而是借琅琊山的山水、太守与宾客的宴游，写出一份“与民同乐”的从容。全文连用二十一个“也”字，句句收束，读来如行云流水，是散文节奏感的典范。“醉翁之意不在酒”的自嘲，既是对贬谪处境的一次舒展，也暗含他把个人荣辱放在山水与百姓之乐之后的胸怀。值得一读，是因为它提醒我们：人生失意之时，仍可以在日常的风景与人间烟火里找到安顿心灵的地方；而文末“太守之乐其乐”的落点，也让这篇山水小品有了政治家的格局。对照近日选过的苏轼、辛弃疾，欧阳修更显温厚平和，正是岁末读来让人心安的一篇。"
+  },
+  "special": {
+    "title": "本周回顾与下周展望",
+    "html": "<p>覆盖区间：12 月 14 日至 12 月 19 日。回顾部分取自本刊本周已发条目，链接为当时的原始报道；展望部分的日期来自本次新检索的周度日历，已注明出处。编者判断会标出。</p>\n\n<h4>一、本周主线</h4>\n\n<p><strong>1. 霍尔木兹：从“受挤压”到单日袭击 8 艘油轮</strong></p>\n<ul>\n<li>周一（14 日），特朗普称可能对伊朗“发动攻势，把这事彻底了结”，美军仍在封锁伊朗港口，和谈停滞。<a href=\"https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html\" target=\"_blank\">CNBC</a></li>\n<li>周二（15 日），伊朗军方称 8 艘油轮在海峡触雷，卡塔尔一艘 LNG 船被“不明物体”击中。<a href=\"https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz\" target=\"_blank\">半岛电视台</a></li>\n<li>周三至周四，伊朗威胁对海峡内美舰“先发制人”，又有油轮触雷。周四（17 日）伊朗单日袭击至少 8 艘油轮，为战争爆发以来最多。<a href=\"https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war\" target=\"_blank\">半岛电视台</a></li>\n<li>周五（18 日）卡塔尔称继续斡旋美伊；<a href=\"https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says\" target=\"_blank\">原文</a>周六伊朗总统称美国想以经济压力迫其“投降”。<a href=\"https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons\" target=\"_blank\">半岛电视台</a></li>\n</ul>\n<p>现在的位置：袭击在升级，封锁与谈判都没有松动的迹象。半岛电视台 18 日的解读称，伊朗军方人士说已接到“分阶段”打破封锁的命令，没有给出日期；该文还称美军封锁每月耗资约 10 亿美元，特朗普称不再寻求结束战争的协议。<a href=\"https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade\" target=\"_blank\">半岛电视台解读</a>本周多篇报道都没有给出油价数据，所以油价影响本刊无法下结论。</p>\n\n<p><strong>2. 英伟达：一场私人风波变成出口管制与监管案</strong></p>\n<ul>\n<li>周三（16 日），特朗普称已与习近平谈及对黄仁勋的指控，并为其复任 CEO 辩护；英伟达董事会正在调查。<a href=\"https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html\" target=\"_blank\">CNBC</a></li>\n<li>周四（17 日），商务部长卢特尼克在参院银行委员会听证会上被追问芯片走私案，称芯片多经整机厂和中间商流入走私者手中；纽约州总检察长同日被报道在调查董事会“知情多少”。<a href=\"https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html\" target=\"_blank\">CNBC</a>｜<a href=\"https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair\" target=\"_blank\">半岛电视台</a></li>\n<li>当天英伟达股价涨近 12%，为黄仁勋 11 月回任以来最大涨幅，但 SEC、司法部、商务部和多个州仍在调查，国会也在酝酿收紧出口监管。<a href=\"https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html\" target=\"_blank\">CNBC</a></li>\n</ul>\n<p>编者判断：本周的大涨更像是对听证会和超跌的反应，上述调查都没有结论，不应读成风险解除。</p>\n\n<p><strong>3. 高利率压着估值：先砸后弹</strong></p>\n<ul>\n<li>周一，美股收跌，AI 融资忧虑与加息预期压制科技股和银行股。<a href=\"https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html\" target=\"_blank\">CNBC</a>摩根大通把 2027 年标普 500 目标从 8200 降到 7700，杰富瑞从 9000 降到 8200。<a href=\"https://www.cnbc.com/2026/12/15/jpmorgan-jefferies-sp-500-target-cuts.html\" target=\"_blank\">CNBC</a></li>\n<li>周三（16 日），10 年期美债收益率约 4.85%，30 年期破 5.2%。<a href=\"https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html\" target=\"_blank\">CNBC</a></li>\n<li>周四，欧洲央行加息至 2.75%、英国央行意外按兵不动；<a href=\"https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html\" target=\"_blank\">CNBC</a>日本央行加息至 1.5%，为 31 年来最高。<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\">CNBC</a></li>\n<li>周末前，标普 500 本周涨约 3.3%，年内涨幅约 6.7%（此前一度不足 1%）；10 年期收益率约 4.98%。<a href=\"https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html\" target=\"_blank\">CNBC</a>｜<a href=\"https://www.cnbc.com/2026/12/18/stock-market-week-ahead-santa-claus-rally-christmas-2026.html\" target=\"_blank\">CNBC</a></li>\n</ul>\n<p>现在的位置：反弹含超跌修复成分，长端利率接近 5%，仍是估值的主要压制。</p>\n\n<p><strong>4. G20 迈阿密：中美元首会面、AI 入列、气候消失</strong></p>\n<ul>\n<li>峰会 14 日开幕，议程聚焦经济政策与贸易，气候议题被排除。<a href=\"https://www.163.com/news/article/LE4S290F000189FH.html\" target=\"_blank\">网易</a></li>\n<li>15 日，习近平出席并发表讲话，中美元首在晚宴上交流；外交部称愿共同构建“建设性战略稳定关系”。<a href=\"https://www.163.com/news/article/LE7I64U0000189FH.html\" target=\"_blank\">网易</a></li>\n<li>16 日，联合公报突出 AI（“超级智能”入列），删去气候表述。<a href=\"https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html\" target=\"_blank\">CNBC</a>另据新华社转述，特朗普向习近平表示愿向中国出口更多芯片。<a href=\"https://www.163.com/news/article/LE8N7AJR000189FH.html\" target=\"_blank\">网易</a></li>\n</ul>\n<p>悬念：本刊 14 日曾援引 CBS，称贸易休战将于 1 月 10 日到期，这是否被延长，本周报道没有结论。<a href=\"https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/\" target=\"_blank\">CBS</a></p>\n\n<h4>二、被低估的一条：英伟达要求云服务商上报可疑客户</h4>\n<p>12 月 18 日，CNBC 看到的文件显示，英伟达要求 AI 云服务商报告涉嫌违反出口管制的客户，并审查下游租用方；起因是 11 月 19 日美国限制中国远程访问先进 AI 芯片的新规。消息人士预计部分发货将延迟，一家经销商称小型集群交付周期从 8 个月拉长到 12 个月。<a href=\"https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\" target=\"_blank\">CNBC</a></p>\n<p>为什么值得盯：当天的热点是听证会和股价，这条没有那么显眼。但它说明合规成本正在从芯片商转移到云服务和经销环节。编者判断：若国会真的立法收紧，交付周期和收入确认节奏会先受影响，这是比单日股价更实在的信号。</p>\n\n<h4>三、下周展望</h4>\n<p>日期来自 Newsquawk 的周度日历（12 月 18 日发布）和路透经 Kitco 的周度展望；两处都没有给出具体发布时刻，故不写时间。财报方面，这两页都没有列出耐克、联邦快递等公司的日期，所以不写。</p>\n<ul>\n<li><strong>周一 12/21：</strong>中国 12 月 LPR。Newsquawk 称预计 1 年期、5 年期维持 3.00% 和 3.50%。<a href=\"https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc\" target=\"_blank\">Newsquawk</a></li>\n<li><strong>周二 12/22：</strong>澳洲联储、日本央行会议纪要；英国三季度 GDP 终值；美国里士满联储指数。</li>\n<li><strong>周三 12/23：</strong>美国 11 月 PCE、三季度 GDP 终值、耐用品订单；加拿大央行会议纪要、加拿大 10 月 GDP。路透调查预期核心 PCE 同比 3.3%（头条预期该文未给）。<a href=\"https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week\" target=\"_blank\">Kitco/路透</a></li>\n<li><strong>周四 12/24：</strong>平安夜，美国、英国市场提前收盘；东京 12 月 CPI。</li>\n<li><strong>周五 12/25：</strong>圣诞节，美、英及欧洲市场休市。</li>\n<li><strong>以色列总理访美：</strong>美国官员对美联社称，特朗普将在 12 月 20 日这一周于海湖庄园接待埃森科特，具体日期未给，预期谈加沙与伊朗战争。<a href=\"https://aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week\" target=\"_blank\">半岛电视台</a></li>\n</ul>\n<p><strong>本周留下的悬念：</strong></p>\n<ul>\n<li>霍尔木兹：伊朗称将分阶段打破封锁，无日期；半岛电视台解读提到 1 月 3 日美国国会易手、3 月 19 日临时拨款到期，均在下周之后。若下周出现新的袭击或美方反制，会直接影响上面的第 1 条。</li>\n<li>圣诞行情：路透称“圣诞行情”窗口从下周四延续到 1 月 5 日，历史均值为七天涨 1.2%，但这只是历史统计，不是预测。</li>\n<li>美联储本月已加息 0.25 个百分点，LSEG 数据显示市场定价明年约再加息两次；下周的 PCE 会影响这一预期。</li>\n</ul>\n",
+    "status": "ready"
+  },
+  "holidays": [
+    {
+      "region": "cn",
+      "label": "中国",
+      "name": "元旦",
+      "date": "2027-01-01",
+      "days": 12
+    },
+    {
+      "region": "ca",
+      "label": "加拿大",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 5,
+      "scope": "BC · ON"
+    },
+    {
+      "region": "us",
+      "label": "美国",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "days": 5,
+      "scope": "Federal"
+    }
+  ],
+  "issue_no": 118
+}
