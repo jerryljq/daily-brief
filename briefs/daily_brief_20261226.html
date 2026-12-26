@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>世界新闻摘要</title>
+<style>
+  :root{
+    --paper:#FBF9F4; --paper-edge:#F1EEE5; --ink:#20201D; --ink-soft:#55534C;
+    --ink-muted:#8C8A80; --rule:#D8D4C8; --rule-hair:#E8E5DB; --rule-heavy:#20201D;
+    --link:#1B4F8A; --mark:#FBF0C4; --red:#A81C16;
+    --hol-cn:#8F6200; --hol-ca:#B32820; --hol-us:#17539B;
+    --sp-tint:rgba(168,28,22,.045);
+    --cn:#9B2C24; --us:#1B4F8A; --gl:#1F6B54; --ec:#8A5A12; --lo:#8C3A63; --jk:#4A4590;
+    --shadow:0 1px 2px rgba(28,26,20,.05), 0 12px 32px -12px rgba(28,26,20,.18);
+    /* 报头：魏碑打头，退到隶书类，再退到宋体。Android 基本没有书法体，兜到 serif */
+    --display:"Weibei SC","STWeibeiSC","Baoli SC","STBaoliSC","STLiti","华文隶书",
+      "LiSu","隶书","Songti SC","SimSun",serif;
+    /* 楷体：只用在引文、特刊、副刊——报纸的惯例位置。整篇正文用楷体在屏幕上会发灰 */
+    --kai:"Kaiti SC","STKaiti","KaiTi","楷体","BiauKai","TW-Kai","Songti SC","SimSun",serif;
+    /* 标题：宋体，与楷体正文形成对比 */
+    --serif:"Songti SC","SimSun",Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+  }
+  :root[data-theme="night"]{
+    --paper:#191917; --paper-edge:#121211; --ink:#E9E6DD; --ink-soft:#B0ADA3;
+    --ink-muted:#7C7A72; --rule:#37362F; --rule-hair:#2A2925; --rule-heavy:#6E6B61;
+    --link:#7FB3E8; --mark:#3D3617; --red:#E4695C;
+      --hol-cn:#E0B341; --hol-ca:#E8887C; --hol-us:#7FB3E8;
+      --sp-tint:rgba(228,105,92,.075);
+    --cn:#E07268; --us:#7FB3E8; --gl:#5FC49F; --ec:#D9A340; --lo:#DE8AB4; --jk:#A29CE8;
+    --shadow:0 0 0 1px rgba(255,255,255,.04);
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="day"]){
+      --paper:#191917; --paper-edge:#121211; --ink:#E9E6DD; --ink-soft:#B0ADA3;
+      --ink-muted:#7C7A72; --rule:#37362F; --rule-hair:#2A2925; --rule-heavy:#6E6B61;
+      --link:#7FB3E8; --mark:#3D3617; --red:#E4695C;
+      --hol-cn:#E0B341; --hol-ca:#E8887C; --hol-us:#7FB3E8;
+      --sp-tint:rgba(228,105,92,.075);
+      --cn:#E07268; --us:#7FB3E8; --gl:#5FC49F; --ec:#D9A340; --lo:#DE8AB4; --jk:#A29CE8;
+      --shadow:0 0 0 1px rgba(255,255,255,.04);
+    }
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:var(--paper-edge); color:var(--ink);
+    font-family:var(--sans); line-height:1.6;
+    display:flex; justify-content:center; padding:28px 14px 56px;
+  }
+
+  /* ── 阅读进度：贴在窗口顶端的一条细线 ── */
+  #progress{position:fixed; top:0; left:0; height:2px; width:0;
+    background:var(--ink); opacity:.55; z-index:50; transition:width .1s linear;}
+
+  .paper{width:100%; max-width:760px; background:var(--paper);
+    box-shadow:var(--shadow); border:1px solid var(--rule);}
+
+  /* ── 报头 ── */
+  .masthead{padding:20px 26px 0; text-align:center;}
+  .folio{display:flex; justify-content:space-between; align-items:baseline;
+    font-size:10.5px; letter-spacing:.14em; color:var(--ink-muted);
+    font-variant-numeric:tabular-nums;
+    padding-bottom:11px; margin-bottom:17px; border-bottom:1px solid var(--rule-hair);}
+  .folio span{white-space:nowrap;}
+  .folio b{color:var(--ink-soft); font-weight:600;}
+  /* 报名两侧引出细红线，中文报头的老做法 */
+  .mast-line{display:flex; align-items:center; gap:clamp(10px,4vw,28px);}
+  .mast-rule{flex:1 1 0; min-width:14px; height:1px; background:var(--red); opacity:.45;}
+  .wordmark{font-family:var(--display); font-size:clamp(30px,9vw,54px); font-weight:700;
+    letter-spacing:.14em; margin:0; line-height:1.2; text-indent:.14em;
+    color:var(--red); white-space:nowrap;}
+  .mast-en{font-family:var(--sans); font-size:9.5px; letter-spacing:.4em;
+    color:var(--red); opacity:.7; margin:11px 0 0; text-indent:.4em;}
+  .subtitle{font-family:var(--serif); font-size:11.5px; letter-spacing:.3em;
+    color:var(--ink-soft); margin:8px 0 0; text-indent:.3em;}
+  .rule-double{margin:17px 0 0; border-top:3px solid var(--red);}
+  .rule-double::after{content:""; display:block; margin-top:2px;
+    border-top:1px solid var(--rule-heavy);}
+
+  /* ── 假期带 ── */
+  .holiday-bar{display:flex; flex-wrap:wrap; justify-content:center;
+    border-bottom:1px solid var(--rule); font-size:10.5px; letter-spacing:.06em;
+    color:var(--ink-muted);}
+  .hol{display:flex; align-items:baseline; gap:6px; padding:7px 15px;
+    border-right:1px solid var(--rule-hair);}
+  .hol:last-child{border-right:none;}
+  .hol-cn{--hol:var(--hol-cn);}
+  .hol-ca{--hol:var(--hol-ca);}
+  .hol-us{--hol:var(--hol-us);}
+  .hol b{color:var(--hol,var(--ink-soft)); font-weight:600; letter-spacing:.1em;}
+  .hol-name{color:var(--hol,inherit);}
+  .hol i{font-style:normal; font-variant-numeric:tabular-nums; color:var(--ink-soft);}
+  .hol em{font-style:normal; opacity:.72;}
+  .hol-scope{border:1px solid currentColor; color:var(--hol,var(--ink-muted)); opacity:.72;
+    padding:0 4px; font-size:9px; letter-spacing:.04em;}
+
+  /* ── 索引条 ── */
+  .indexbar{display:flex; flex-wrap:wrap; align-items:center; gap:2px;
+    padding:9px 26px; border-bottom:1px solid var(--rule); font-size:11px;
+    position:sticky; top:0; z-index:40; background:var(--paper);}
+  .indexbar.stuck{box-shadow:0 6px 14px -10px rgba(0,0,0,.45);}
+  .indexbar.stuck .lbl{display:none;}
+  .indexbar .lbl{font-family:var(--serif); letter-spacing:.2em;
+    color:var(--ink-muted); margin-right:8px;}
+  .jump{background:none; border:0; padding:3px 7px; cursor:pointer;
+    font:inherit; color:var(--ink-soft); border-bottom:2px solid transparent;}
+  .jump:hover{color:var(--ink); border-bottom-color:currentColor;}
+  .jump[hidden]{display:none;}
+  .tools{margin-left:auto; display:flex; gap:2px;}
+  .tool{background:none; border:1px solid var(--rule); padding:3px 9px;
+    cursor:pointer; font:inherit; font-size:10.5px; color:var(--ink-soft);}
+  .tool:hover{border-color:var(--ink-muted); color:var(--ink);}
+
+  /* ── 三栏 ── */
+  .cols{display:grid; grid-template-columns:repeat(3,1fr);}
+  .col{padding:16px 18px 18px; border-right:1px solid var(--rule-hair);}
+  .col:last-child{border-right:none;}
+  .sechead{font-family:var(--serif); font-size:16px; font-weight:700;
+    letter-spacing:.08em; color:var(--accent,var(--ink));
+    padding-bottom:7px; margin-bottom:2px;
+    border-bottom:2px solid currentColor;}
+  .sechead .en{font-family:var(--sans); font-size:9px; letter-spacing:.2em;
+    color:var(--ink-muted); display:block; margin-top:3px; font-weight:400;}
+
+  /* ── 条目 ── */
+  details.item{border-bottom:1px solid var(--rule-hair);}
+  details.item:last-child{border-bottom:none;}
+  details.item > summary{list-style:none; cursor:pointer; padding:9px 0 8px;
+    display:flex; gap:8px; align-items:flex-start;}
+  details.item > summary::-webkit-details-marker{display:none;}
+  details.item > summary:focus-visible{outline:2px solid var(--link); outline-offset:2px;}
+  .hl{font-family:var(--serif); font-size:14px; font-weight:600; line-height:1.45;
+    flex:1; letter-spacing:.01em;}
+  .hl a{color:inherit; text-decoration:none;}
+  .hl a:hover{text-decoration:underline; text-underline-offset:2px;}
+  .chev{flex-shrink:0; width:9px; height:9px; margin-top:6px; border-right:1.5px solid var(--ink-muted);
+    border-bottom:1.5px solid var(--ink-muted); transform:rotate(45deg);
+    transition:transform .2s ease;}
+  details.item[open] > summary .chev{transform:rotate(-135deg);}
+  .body{font-family:var(--serif); font-size:12.5px; color:var(--ink-soft); line-height:1.85;
+    padding:0 0 11px; text-align:justify;}
+  /* 副刊（趣闻/笑话）用楷体：报纸副刊的传统做法，也把软内容和硬新闻分开 */
+  .duo .body{font-family:var(--kai); font-size:13.5px; line-height:1.95;}
+  .body a{color:var(--link);}
+  /* 首字下沉只给“本期两个重点”：头条 + 特刊。
+     每条都加的话，28 条里有 28 个下沉，三栏窄栏里一个 2.9em 的汉字要吃掉三行。 */
+  details.item.dropcap[open] .body::first-letter,
+  .special-body > p:first-of-type::first-letter{
+    font-family:var(--serif); font-size:2.9em; font-weight:700; float:left;
+    line-height:.86; padding:2px 7px 0 0; color:var(--ink);}
+  details.special.pending .special-body > p:first-of-type::first-letter{
+    font-size:inherit; float:none; padding:0; font-weight:inherit;}
+  .tag-fiction{display:inline-block; font-family:var(--sans); font-size:9.5px;
+    letter-spacing:.1em; border:1px solid currentColor; color:var(--lo);
+    padding:0 5px; margin-left:7px; vertical-align:2px; white-space:nowrap;}
+  .empty{font-size:11.5px; color:var(--ink-muted); padding:10px 0; font-style:italic;}
+
+  /* ── 通栏板块 ── */
+  .band{padding:16px 26px 18px; border-top:1px solid var(--rule);}
+  .band .sechead{margin-bottom:4px;}
+  .band .items{column-gap:26px;}
+  @media (min-width:641px){
+    .band .items{columns:2; column-rule:1px solid var(--rule-hair);}
+    .band details.item{break-inside:avoid;}
+  }
+
+  /* ── 特刊 ── */
+  details.special{border-top:3px solid var(--red); background:var(--sp-tint);}
+  details.special.pending{border-top:1px solid var(--rule); background:none;}
+  details.special > summary{list-style:none; cursor:pointer; padding:12px 26px;
+    display:flex; align-items:center; gap:10px;}
+  details.special > summary::-webkit-details-marker{display:none;}
+  .kicker{font-size:9.5px; letter-spacing:.2em; padding:2px 9px; flex-shrink:0;
+    background:var(--red); color:var(--paper); font-weight:600; border:1px solid var(--red);}
+  details.special.pending .kicker{background:none; border-color:var(--rule); color:var(--ink-muted); font-weight:400;}
+  .special-title{font-family:var(--serif); font-size:16px; font-weight:700; flex:1;
+    color:var(--red); letter-spacing:.02em;}
+  details.special.pending .special-title{color:var(--ink-soft); font-size:15px;}
+  .special-body{font-family:var(--kai); padding:0 26px 20px; font-size:14.5px;
+    line-height:2.05; color:var(--ink);}
+  .special-body h4{font-family:var(--serif); font-size:14px; margin:18px 0 6px;
+    padding-bottom:4px; border-bottom:1px solid var(--rule-hair);}
+  .special-body h4:first-child{margin-top:0;}
+  .pending-note{margin:0; color:var(--ink-muted);}
+  .special-body p{margin:0 0 10px;}
+  .special-body a{color:var(--link);}
+
+  /* ── 趣闻 / 笑话 ── */
+  .duo{display:grid; grid-template-columns:1.25fr 1fr; border-top:1px solid var(--rule);}
+  .duo .col{border-right:1px solid var(--rule-hair);}
+  .duo .col:last-child{border-right:none;}
+
+  /* ── 报尾 ── */
+  .colophon{border-top:3px double var(--rule-heavy); padding:20px 26px 22px; text-align:center;}
+  .poem{max-width:540px; margin:0 auto;}
+  .poem-head{font-family:var(--serif); margin-bottom:11px;}
+  .poem-title{font-size:16.5px; font-weight:700; letter-spacing:.08em;}
+  .poem-title::before{content:"【";} .poem-title::after{content:"】";}
+  .poem-by{font-size:12px; color:var(--ink-muted); margin-left:8px; letter-spacing:.08em;}
+  .poem-lines{font-family:var(--kai); font-size:16px; line-height:2.15; letter-spacing:.06em;}
+  .poem-note{font-family:var(--kai); font-size:13px; color:var(--ink-soft);
+    line-height:1.95; margin:14px 0 0; text-align:justify;
+    padding-top:12px; border-top:1px solid var(--rule-hair);}
+  .quote{font-family:var(--kai); font-size:15px; font-style:normal;
+    color:var(--ink-soft); margin:0; line-height:1.8;}
+  .imprint{font-size:10px; letter-spacing:.18em; color:var(--ink-muted);
+    margin:14px 0 0; text-transform:uppercase;}
+
+  /* ── 响应式 ── */
+  @media (max-width:640px){
+    body{padding:0;}
+    .paper{border:none; box-shadow:none;}
+    .masthead{padding:18px 16px 0;}
+    .folio{flex-direction:column; align-items:center; gap:3px; font-size:10px;}
+    .subtitle{font-size:10.5px; letter-spacing:.2em; text-indent:.2em;}
+    .mast-line{gap:9px;}
+    .mast-rule{min-width:8px;}
+    .mast-en{font-size:8.5px; letter-spacing:.28em; text-indent:.28em;}
+    .holiday-bar{flex-direction:column;}
+    .hol{border-right:none; border-bottom:1px solid var(--rule-hair);
+      justify-content:center; padding:6px 12px;}
+    .hol:last-child{border-bottom:none;}
+    .indexbar{padding:8px 12px; gap:1px;}
+    .indexbar .lbl{width:100%; margin:0 0 4px;}
+    .tools{margin-left:0; width:100%; margin-top:6px;}
+    .cols,.duo{grid-template-columns:1fr;}
+    .col{border-right:none; border-bottom:1px solid var(--rule); padding:14px 16px 16px;}
+    .cols .col:last-child,.duo .col:last-child{border-bottom:none;}
+    .band{padding:14px 16px 16px;}
+    details.special > summary,.special-body{padding-left:16px; padding-right:16px;}
+    .colophon{padding:18px 16px 20px;}
+    .body{text-align:left;}
+  }
+
+  /* ── 打印 ── */
+  @media print{
+    body{background:#fff; padding:0;}
+    .paper{max-width:none; border:none; box-shadow:none;}
+    .indexbar,#progress,.chev{display:none !important;}
+    details.item > summary{cursor:default;}
+    .body{display:block !important;}
+    a{color:inherit; text-decoration:none;}
+    .body a[href]::after{content:" (" attr(href) ")"; font-size:9px; color:#666;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none !important;} }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<div class="paper">
+  <header class="masthead">
+    <div class="folio">
+      <span>总第 <b id="issue-no">--</b> 期</span>
+      <span id="date-line"></span>
+      <span>今日 <b id="ban-count">1</b> 版</span>
+    </div>
+    <div class="mast-line">
+      <span class="mast-rule"></span>
+      <h1 class="wordmark">世界新闻摘要</h1>
+      <span class="mast-rule"></span>
+    </div>
+    <p class="mast-en">WORLD NEWS DIGEST</p>
+    <p class="subtitle">环球要闻 · 每日一览</p>
+    <div class="rule-double"></div>
+  </header>
+
+  <div class="holiday-bar" id="holiday-bar" hidden></div>
+
+  <nav class="indexbar">
+    <span class="lbl">本期索引</span>
+    <button class="jump" data-target="sec-china" hidden>中国</button>
+    <button class="jump" data-target="sec-us_ca" hidden>美加</button>
+    <button class="jump" data-target="sec-global" hidden>全球</button>
+    <button class="jump" data-target="economy-section" hidden>经济</button>
+    <button class="jump" data-target="special-section" hidden>特刊</button>
+    <button class="jump" data-target="sec-local" hidden>趣闻</button>
+    <button class="jump" data-target="sec-jokes" hidden>笑话</button>
+    <span class="tools">
+      <button class="tool" id="toggle-all">展开全部</button>
+      <button class="tool" id="toggle-theme">夜间</button>
+      <button class="tool" id="do-print">打印</button>
+    </span>
+  </nav>
+
+  <main>
+    <div class="cols" id="cols-section"></div>
+    <section class="band" id="economy-section" hidden></section>
+    <details class="special" id="special-section" hidden>
+      <summary>
+        <span class="kicker" id="special-kicker">特刊</span>
+        <span class="special-title" id="special-title"></span>
+        <span class="chev"></span>
+      </summary>
+      <div class="special-body" id="special-body"></div>
+    </details>
+    <div class="duo">
+      <div class="col" id="sec-local" style="--accent:var(--lo)">
+        <div class="sechead">本地趣闻<span class="en">LOCAL</span></div>
+        <div id="local-fun-section"></div>
+      </div>
+      <div class="col" id="sec-jokes" style="--accent:var(--jk)">
+        <div class="sechead">今日一笑<span class="en">LAUGH</span></div>
+        <div id="jokes-section"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="poem" id="poem-block" hidden>
+      <div class="poem-head">
+        <span class="poem-title" id="poem-title"></span><span class="poem-by" id="poem-by"></span>
+      </div>
+      <div class="poem-lines" id="poem-lines"></div>
+      <p class="poem-note" id="poem-note"></p>
+    </div>
+    <p class="quote" id="quote-line"></p>
+    <p class="imprint">世界新闻摘要 · 每日出版</p>
+  </footer>
+</div>
+
+<script id="brief-data" type="application/json">
+{
+  "date": "2026-12-26",
+  "weekday": "星期六",
+  "lunar": "冬至后五日",
+  "sections": {
+    "china": [
+      {
+        "title": "安徽铜陵一炼钢厂转炉喷爆，致4人死亡",
+        "summary": "据新浪报道，12月25日，铜陵市一家特钢公司炼钢厂转炉发生喷爆，当地应急管理部门称造成4人死亡，已启动应急预案，更多信息将陆续通报。",
+        "url": "https://news.sina.com.cn/c/2026-12-26/doc-inkfmuaa6631073.shtml"
+      },
+      {
+        "title": "四川泸州泸县发生4.5级地震，震源深度10千米",
+        "summary": "据新浪报道，泸县12月26日发生4.5级地震。截至报道，页面未给出人员伤亡信息，详情以官方通报为准。",
+        "url": "https://news.sina.com.cn/c/2026-12-26/doc-inkfnesf6416990.shtml"
+      },
+      {
+        "title": "山西新绛化工厂爆炸后续：运城市委书记回应",
+        "summary": "据网易报道，新绛县化工厂爆炸已致5人失联，运城市委书记就事故公开表态，救援与原因调查仍在进行。",
+        "url": "https://www.163.com/news/article/LF3D7QN10001899O.html"
+      },
+      {
+        "title": "北京地铁22号线今日开通",
+        "summary": "据新浪报道，北京地铁22号线12月26日开通试运营，报道介绍了线路长度与站点情况。",
+        "url": "https://news.sina.com.cn/c/2026-12-26/doc-inkfmcek6777866.shtml"
+      },
+      {
+        "title": "台湾岛以东海域交通执法和救助演练结束",
+        "summary": "据新浪报道，台湾岛以东海域的交通执法和救助演练已结束，报道未展开更多细节。",
+        "url": "https://news.sina.com.cn/o/2026-12-26/doc-inkfmyki6512112.shtml"
+      },
+      {
+        "title": "各地全力应对寒潮，多点发力保安全保民生",
+        "summary": "据网易专题，寒潮影响下各地从出行安全、供暖保供等方面部署应对措施。",
+        "url": "http://news.163.com/special/hanchaofali/"
+      }
+    ],
+    "us_ca": [
+      {
+        "title": "美军舰现身古巴海岸，特朗普称将在“未来几周”内决定是否动武",
+        "summary": "据半岛电视台，经路透核实的视频显示一艘美海军舰艇出现在古巴海岸约7.5英里处。美国此前切断对古巴燃料供应，特朗普称将在“未来几周”内决定是否需要军事行动，古巴政府表示将抵制任何改变其制度的企图。",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+      },
+      {
+        "title": "参议员要求国防部长赫格塞思就伊朗战争出庭作证",
+        "summary": "据CNBC，一名参议院民主党人要求国防部长赫格塞思就伊朗战争向国会作证。",
+        "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
+      },
+      {
+        "title": "年度国防授权法案六十多年来首次未能通过",
+        "summary": "据CNBC，国会未能通过年度国防授权法案（NDAA），这是逾60年来首次。",
+        "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
+      },
+      {
+        "title": "SpaceX星舰试飞首次同时回收助推器和飞船",
+        "summary": "据CNBC，SpaceX在最新一次星舰试飞后，首次同时成功回收了助推器与飞船。",
+        "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+      },
+      {
+        "title": "勇士队母公司部分股权拟以约110亿美元估值出售",
+        "summary": "据CNBC，金州勇士队母公司的一部分股权正以约110亿美元的估值转让。",
+        "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html"
+      }
+    ],
+    "global": [
+      {
+        "title": "伊拉克加强巴格达安保，亲伊朗武装警告民众远离美使馆",
+        "summary": "据半岛电视台，真主党旅（Kataib Hezbollah）警告巴格达美国使馆附近居民撤离，伊拉克当局随即加强全市安保。",
+        "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+      },
+      {
+        "title": "以色列袭击加沙，至少4名巴勒斯坦人死亡",
+        "summary": "据半岛电视台，以军袭击造成至少4人死亡，一名女孩受伤。",
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl"
+      },
+      {
+        "title": "孟加拉国被推翻的总理哈西娜扬言周一回国，抗议转为流血",
+        "summary": "据半岛电视台，哈西娜表示将返回孟加拉国，支持与反对者的示威出现死伤，政府已加强边境和安保戒备。",
+        "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+      },
+      {
+        "title": "刚果（金）埃博拉死亡人数超过7000人",
+        "summary": "据半岛电视台，刚果（金）埃博拉疫情累计死亡已超7000人。",
+        "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+      },
+      {
+        "title": "李在明宣布韩国启动核潜艇建造程序",
+        "summary": "据新浪财经，李在明12月26日表示详细设计将由预算支持，称美方已同意韩国将核材料用于潜艇，双方正就从美国进口浓缩铀燃料谈判。",
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmyis0351652.shtml"
+      },
+      {
+        "title": "普京签署总统令征兵28.6万人",
+        "summary": "据新浪报道，普京签署征兵令，征召28.6万人，文章分析其释放的信号。",
+        "url": "https://news.sina.com.cn/w/2026-12-26/doc-inkfnkxz5778892.shtml"
+      },
+      {
+        "title": "乍得称56名士兵在博科圣地袭击中丧生",
+        "summary": "据半岛电视台，乍得政府称博科圣地袭击造成56名士兵死亡。",
+        "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+      }
+    ],
+    "economy": [
+      {
+        "title": "美国11月PCE同比3.8%，核心PCE创三年新高",
+        "summary": "据CNBC，11月PCE同比3.8%（预期3.7%），10月上修至3.9%；核心PCE 3.4%，为三年高位，10年期美债收益率升破5.02%。美联储本月加息25个基点并暗示2027年至少再加息两次。影响：高利率将持续压制成长股估值，债券回报吸引力上升，房贷与企业融资成本难降。",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      },
+      {
+        "title": "美股圣诞前夜缩短交易日收涨：道指涨0.86%至50539.15",
+        "summary": "据CNBC，12月24日标普500涨0.71%至7430.93，纳指涨0.63%至25187.15；25日休市。下周聚焦年末“圣诞行情”能否兑现，但通胀数据偏强制约上行空间。",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "英伟达2026年投资超700亿美元，被称“AI央行”",
+        "summary": "据CNBC，英伟达今年投资至少700亿美元，主要投向OpenAI、Anthropic、CoreWeave等AI企业，分析认为2027年其出手将更谨慎，同时面临调查和标普信用下调。影响：AI产业链估值与英伟达的资本输血高度绑定，需留意循环融资风险。",
+        "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+      },
+      {
+        "title": "A股12月25日缩量收跌，创业板指跌超2%",
+        "summary": "据新浪财经收评，沪指跌0.72%报3557.74点，深成指跌1.60%，两市下跌个股超4700只，成交额创年内新低；12月26日多家媒体称证监会、央行等密集表态稳市。影响：政策底清晰但风险偏好低，短线仍看成交量与情绪修复。",
+        "url": "https://finance.sina.cn/stock/dpps/2026-12-25/detail-inkfirci6543458.d.html"
+      },
+      {
+        "title": "英国推迟Rosebank油田批准决定至新年",
+        "summary": "据CNBC，英国政府将这一最大未开发油田的批准决定推迟，工党内部分歧，特朗普曾施压英国扩大北海钻探。影响：北海能源政策不确定性延续，油气股与英国能源安全议题受关注。",
+        "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
+      }
+    ],
+    "local_fun": [
+      {
+        "title": "【陕西镇巴】四架无人机抬棺上山，3分钟费用1.6万元",
+        "summary": "据新浪报道，大雪封路、山路结冰，当地用四架无人机把灵柩吊运上山，飞行近3分钟，费用至少1.6万元。镇巴县宣传部门称该地允许土葬、飞手资质无违规，路线事先试飞并警戒。“最后一程”也要讲究科技含量。",
+        "url": "https://news.sina.com.cn/c/2026-12-26/doc-inkfmyki6510505.shtml"
+      },
+      {
+        "title": "【内地】高速上新能源车开着智驾狂奔，目击者称主副驾都没人",
+        "summary": "据网易视频，网传一辆新能源车在高速上开启智驾飞驰，目击者称驾驶位和副驾都看不到人。真假与细节未经官方核实，姑且当作“智驾已升级为无人驾驶”的段子。",
+        "url": "https://www.163.com/v/video/VOE542AHO.html"
+      },
+      {
+        "title": "【温哥华】浣熊连夜潜入圣诞市集，吃光展位上的姜饼屋",
+        "summary": "据本刊虚构：浣熊连续三晚拆解展位姜饼屋，现场只留下整齐的糖霜脚印。市集称将“加强安保”，浣熊代表暂未回应。",
+        "fictional": true
+      }
+    ],
+    "jokes": [
+      {
+        "title": "圣诞后遗症",
+        "summary": "朋友问：圣诞节过完，你最大的收获是什么？我说：体重。他说：那不是收获，是“礼物自带的利息”。",
+        "fictional": true
+      },
+      {
+        "title": "年终总结",
+        "summary": "老板：今年你有什么成长？员工：我学会了在会议上点头的同时刷手机。老板：这叫多线程。",
+        "fictional": true
+      }
+    ]
+  },
+  "poem": {
+    "title": "将进酒（节选）",
+    "author": "李白",
+    "dynasty": "唐",
+    "lines": [
+      "君不见黄河之水天上来，奔流到海不复回。",
+      "君不见高堂明镜悲白发，朝如青丝暮成雪。",
+      "人生得意须尽欢，莫使金樽空对月。",
+      "天生我材必有用，千金散尽还复来。"
+    ],
+    "note": "《将进酒》是汉乐府旧题，约作于天宝年间。李白已被赐金放还，仕途失意，与友人岑勋、元丹丘在嵩山宴饮，借酒抒怀。全诗以黄河奔流起笔，把时间不可逆的悲慨写得气势磅礴；继而笔锋一转，“天生我材必有用”是自信，“千金散尽还复来”是豪迈，狂放底下藏着怀才不遇的苦闷。诗中长短句错落、夸张与对比并用，读来如江河倾泻，一气呵成。选它放在年末，是因为它既承认光阴无情，又拒绝被光阴压垮：一年将尽，盘点得失之余，不妨也学一点李白的底气——失去的可以再来，值得珍惜的是眼前这杯酒和身边的人。相比此前几日的恬淡与沉郁，此篇正好换一种热烈的调子。"
+  },
+  "special": {
+    "title": "深度分析",
+    "html": "<p><b>覆盖区间：</b>12 月 23 日之后到今天（12 月 26 日）。<b>选题：</b>乌克兰谈判为什么“一直在谈、始终谈不成”——战场、冬天、西方政治日程三条时钟如何互相拉扯。（此前深度分析写过美国通胀、中国经济、美中停火、加拿大情报、黎巴嫩，本期换题。）</p>\n<p><b>信源与局限：</b>读到全文的是 Al Jazeera 三篇（12 月 10 日 AFP/Anadolu/路透综合稿；11 月 14 日 Leonid Ragozin 评论；11 月 11 日 Anton Shekhovtsov 评论）、Kyiv Independent 12 月 22 日一篇、Moscow Times 俄语版 12 月 20 日一篇。Al Jazeera 11 月 16 日一篇没能打开，未采用；路透、美联社、BBC、卫报在本环境不可用。两篇评论是作者观点，不是事实陈述；Moscow Times 转述的 Bloomberg 消息与 ISW 数字，我只读到转述，未核对原文。圣诞期间 12 月 23 日之后我没有检索到新的重大进展，所以本文以截至 12 月 22 日的材料为准。</p>\n\n<h4>一、背景故事：谈判是怎么走到今天的</h4>\n<p><b>春夏：战场一度对基辅有利，谈判却冻结。</b>据 Kyiv Independent，美国斡旋的谈判自 2 月起冻结：乌美团队没能满足俄方的领土要求——俄方要乌克兰放弃仍控制的顿巴斯地区，并拒绝设立非军事区。同文引 DeepState 称，5 月乌克兰收复的土地多于俄罗斯占领的，为 2023 年以来首次；6 月泽连斯基下令保安局发动“40 天影响行动”，乌方远程无人机打击了向克里米亚供油的大量油轮；但到 8 月期限届满，战争照旧，基辅陷入内部政治纷争。</p>\n<p><b>9 月：华盛顿重启。</b>Witkoff 与 Kushner 9 月 5 日访莫斯科、次日访基辅。乌方谈判人员对 Kyiv Independent 说，普京没听到什么新东西，也没让步；主要成果只是说服他恢复谈判。随后俄方加强了对基辅的无人机袭击。</p>\n<p><b>11 月：阿布扎比三方会谈。</b>会谈 11 月 10 日开始，俄方代表团团长是梅金斯基（Medinsky）。据 Kyiv Independent，这轮除了一次换俘外没有进展，俄方随后开始轰炸第聂伯河上的桥梁，乌方以部分炸毁克里米亚大桥回应。乌谈判代表 Arakhamia 说这是他 2022 年以来参加过的最艰难的谈判之一，俄方带着“非常严格的指示”（Ragozin 文引述）。最后一轮美国斡旋的俄乌会谈就是 11 月 10–11 日这一轮，目前没有新的日期和地点（Moscow Times）。</p>\n<p><b>12 月：公开的互相指责。</b>12 月 10 日，乌方首席谈判代表 Umerov 称乌、美、欧、北约官员在每周视频会议上“就谈判进程的未来立场达成一致”，Kushner 也说团队在“密切推进”，但“仍有重大挑战”。同一天，Rubio 批评泽连斯基“忘恩负义”（因泽连斯基对 Politico 说他不认为美国希望乌克兰赢），并说：“We should all operate under the assumption that a war that's gone on for almost five years is not on the verge of a resolution.”（Al Jazeera）12 月 14 日，普京通过视频向在迈阿密举行的 G20 说，和平协议需要确认“乌克兰宪法法院的合法性”，并质疑泽连斯基的合法性；12 月 15 日特朗普说：“I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal.” 泽连斯基 12 月 16 日回应说这表明特朗普“站在（普京）一边”（Kyiv Independent）。12 月 20 日，Rubio 对福克斯新闻说，双方“对结束战争所需条件仍有距离”（Moscow Times 俄语转述）。</p>\n<p><b>各方诉求，按各自的公开表述：</b>俄方要求“真正中立、非军事化的乌克兰”（Ragozin 概括），并要求乌军撤出顿涅茨克州其余部分；GRU 负责人 Kostyukov 12 月 20 日说，乌方提出“完全不可接受的要求”——保留北约议题、允许北约部队进入乌克兰、军队规模过大——并说结束谈判的前景“在雾中”（Moscow Times）。外交部发言人 Zakharova 12 月 10 日说，俄方愿意把立场写入“具有法律约束力的文件”，并要求划定更宽的欧洲安全框架，限制北约在东欧的活动。乌方与欧洲则把安全保障称为任何持久解决方案的“关键要素”（爱丽舍宫，Al Jazeera）。美方谈判者提出过一份为期 50 年的北约—俄罗斯互不侵犯协议（Kyiv Independent）。</p>\n\n<h4>二、底层逻辑：为什么谈得久、谈不成</h4>\n<ul>\n<li><p><b>领土是硬核，其余都是外围。</b>Kushner 自己说领土问题最难（Ragozin 转述）。俄方要顿涅茨克全境，乌方的公开立场是不撤；这不是措辞问题，而是“谁先让”的问题。Ragozin 把基辅的处境概括为在不利位置上入局；而 Kyiv Independent 的叙事是春季战场曾对基辅有利，却没换来俄方让步（据其引述，乌方攻势“没有让莫斯科的和平条件移动一寸”，此句出自 Ragozin 评论）。两种读法的共同点：战场形势变化没有传导到谈判桌上。</p></li>\n<li><p><b>莫斯科认为时间站在自己这边，而且有日程表。</b>Moscow Times 转述 Bloomberg 称，克里姆林宫附近消息人士说，普京至少到 2027 年 6 月前不打算谈结束战争，因为他认为到那时军队将占领全部顿巴斯。（这是转述的匿名消息，我没有核对 Bloomberg 原文。）Kyiv Independent 引一名乌方官员：“只要还是冬天，（普京）显然什么都不会同意。”</p></li>\n<li><p><b>但“时间站在俄方”并不是定论。</b>Moscow Times 转述 ISW：2026 年初以来俄方实际净占领仅 83.2 平方公里，而普京 12 月 10 日说的是 8100 平方公里；顿巴斯推进速度从每天 8.27 平方公里降至 0.54。同文引西方情报评估称俄方伤亡持续超过新兵补充，11 月伤亡约 7 万人（转述数字，未核实）。也就是说，莫斯科押注的是政治耐心，而不是战场优势。</p></li>\n<li><p><b>莫斯科押注西方的政治日程。</b>Shekhovtsov 评论指出，法国 2027 年上半年大选，国民联盟的勒庞说过法国“不能再提供财政援助”；Arakhamia 12 月 18 日说莫斯科希望勒庞成为“伟大的欧尔班”来阻止援助，并说乌克兰超过 80% 的需求依赖伙伴（Kyiv Independent）。这是作者与乌方官员的判断，不是已发生的事实。Shekhovtsov 还认为，美国军火库在对伊朗战争中消耗，限制了对乌补充防空装备——这是“物资问题而非政治问题”。</p></li>\n<li><p><b>华盛顿的角色摇摆。</b>Kyiv Independent 的论点是特朗普的推动让普京有更多理由继续打，因为“没有来自特朗普的压力”（议员 Merezhko 语：只有受到压力，普京才会认真对待谈判）。这是该报和乌方官员的立场；美方的说法是双方仍有距离。我的判断：美国同时对两边施压、又不对任何一边施加足够代价，是“谈判不死也不成”的结构性原因之一。</p></li>\n<li><p><b>类似案例（编者判断，非报道内容）：</b>朝鲜战争 1951 年 7 月开始停战谈判，一直谈到 1953 年 7 月，期间战斗持续，主要卡在战俘遣返和分界线问题——“边打边谈”的先例；但那次的最终停火是在前线大体固化之后才达成。这个类比只说明谈判与战斗并行不稀奇，不说明本次会怎么结束。</p></li>\n<li><p><b>主流叙事里容易被忽视的前提：</b>“双方都需要停火”并不对称——乌克兰的冬季电力和供暖压力（Ragozin 警告可能出现“全国性人道灾难”）是眼前的，而俄方的压力主要体现在兵员与财政的慢变量上。谁更急，决定谁先让步，而急的一方未必是在战场上更弱的一方。</p></li>\n</ul>\n\n<h4>三、结论与判断</h4>\n<p><b>最可能的走向（编者判断）：</b>春季前不太可能有全面协议；更可能是围绕能源设施、战俘、局部人道通道（如 Ragozin 与 Shekhovtsov 都提到的奥列什基撤离那类地方性安排）的小协议，作为“谈判仍在继续”的证据。理由是：核心分歧（顿涅茨克、中立与北约部队、合法性）在 12 月的公开表述里没有一项松动，而各方的下一个政治时点（俄方所说的 2027 年 6 月、法国大选）都在春夏之后。</p>\n<p><b>值得盯的信号：</b>（1）是否定出新一轮三方会谈的日期与地点——目前没有；（2）俄方是否继续把“乌克兰合法性”写进条件，这等于为不签字预留理由；（3）ISW 类的推进速度数据能否继续低位，决定“时间站在俄方”的叙事是否站得住；（4）欧洲是否真的获准参与谈判——Ragozin 称 Witkoff 11 月 12 日说普京同意欧方代表参加下一轮，但俄方没有确认；（5）美方对双方施压的方向是否变化。</p>\n<p><b>对普通读者：</b>别把“有会谈”当成“要结束”，也别把“没突破”当成“没变化”。短期内更现实的影响是欧洲防务开支、能源市场和对乌援助的政治争论——这些由各国自己的选举日程驱动，而不是由谈判结果驱动。</p>\n\n<h4>四、发散</h4>\n<ul>\n<li><p><b>乌克兰的冬天：</b>能源与供暖被打击后的人道与财政账。关键问题：发电机与修复成本谁出？Ragozin 提到成本由乌克兰和西方纳税人承担，具体数字本期没有取到。</p></li>\n<li><p><b>卡里宁格勒与北约“试探”：</b>Kyiv Independent 提到北约发言人称俄方曾递交非正式文件，威胁若北约孤立加里宁格勒就打击“决策中心”，另有情报来源称俄方可能“最早明年”试探北约。关键问题：这是真实计划，还是谈判桌外的施压？</p></li>\n<li><p><b>法国 2027 与欧洲援助的政治风险：</b>如果援助由选举而非战场决定，欧洲该不该提前把援助“锁定”？关键问题：法国在欧盟对乌双边援助中只排第五（Shekhovtsov 语），政治影响与实际资金为何不对称？</p></li>\n<li><p><b>信息战与“伪造通话记录”：</b>Kyiv Independent 称 12 月初俄方官员散布了一份伪造的马克龙—Burnham 通话记录，普京在 12 月 10 日年度问答中提及。关键问题：这类材料如何被用来为对欧强硬措辞提供口实。</p></li>\n</ul>\n\n<h4>参考资料</h4>\n<ul>\n<li><a href=\"https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia\" target=\"_blank\">Al Jazeera：Ukraine, US and Europe weigh peace talks with Russia（12 月 10 日）</a></li>\n<li><a href=\"https://www.aljazeera.com/opinions/2026/11/14/ukraine-is-running-out-of-options-and-russia-knows-it\" target=\"_blank\">Al Jazeera 评论（Leonid Ragozin）：Ukraine is running out of options, and Russia knows it（11 月 14 日）</a></li>\n<li><a href=\"https://www.aljazeera.com/opinions/2026/11/11/putin-is-not-ready-to-make-peace-in-abu-dhabi\" target=\"_blank\">Al Jazeera 评论（Anton Shekhovtsov）：Putin is not ready to make peace in Abu Dhabi（11 月 11 日）</a></li>\n<li><a href=\"https://kyivindependent.com/how-trumps-ukraine-peace-push-gave-russia-more-room-to-wage-war/\" target=\"_blank\">Kyiv Independent：Trump's peace push is giving Putin more reasons to keep fighting（12 月 22 日）</a></li>\n<li><a href=\"https://ru.themoscowtimes.com/2026/12/20/perspektivy-v-tumane-glava-gru-zayavil-chto-ukraina-na-peregovorah-s-rossiey-a814693\" target=\"_blank\">Moscow Times 俄语版：GRU 负责人称谈判前景“在雾中”（12 月 20 日）</a></li>\n</ul>\n",
+    "status": "ready"
+  },
+  "holidays": [
+    {
+      "region": "cn",
+      "label": "中国",
+      "name": "元旦",
+      "date": "2027-01-01",
+      "days": 6
+    },
+    {
+      "region": "ca",
+      "label": "加拿大",
+      "name": "Boxing Day",
+      "date": "2026-12-26",
+      "days": 0,
+      "scope": "ON"
+    },
+    {
+      "region": "us",
+      "label": "美国",
+      "name": "New Year's Day",
+      "date": "2027-01-01",
+      "days": 6,
+      "scope": "Federal"
+    }
+  ],
+  "issue_no": 124
+}
+</script>
+<script>
+(function(){
+  var raw = document.getElementById('brief-data').textContent.trim();
+  var data;
+  try { data = JSON.parse(raw); }
+  catch(e){ document.querySelector('main').innerHTML =
+    '<p class="empty" style="padding:40px 26px;text-align:center;">数据加载失败</p>'; return; }
+
+  function esc(s){
+    var d = document.createElement('div');
+    d.textContent = (s === undefined || s === null) ? '' : String(s);
+    return d.innerHTML;
+  }
+
+  function item(it, i, opts){
+    opts = opts || {};
+    var open = (opts.firstOpen && i === 0) ? ' open' : '';
+    var lead = (opts.dropcap && i === 0) ? ' dropcap' : '';
+    var title = it.url
+      ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a>'
+      : esc(it.title);
+    var tag = it.fictional ? '<span class="tag-fiction">虚构</span>' : '';
+    var src = it.url
+      ? ' <a href="' + esc(it.url) + '" target="_blank" rel="noopener">原文 &rsaquo;</a>' : '';
+    return '<details class="item' + lead + '"' + open + '>' +
+      '<summary><span class="hl">' + title + tag + '</span><i class="chev"></i></summary>' +
+      '<div class="body">' + esc(it.summary || '') + src + '</div></details>';
+  }
+
+  function list(arr, opts){
+    if(!arr || !arr.length) return '<div class="empty">今日暂无</div>';
+    return arr.map(function(it, i){ return item(it, i, opts); }).join('');
+  }
+
+  var sec = data.sections || {}, ban = 0;
+
+  // 三栏
+  var defs = [
+    {k:'china',  zh:'中国热点', en:'CHINA',  v:'--cn'},
+    {k:'us_ca',  zh:'美加热点', en:'US · CA', v:'--us'},
+    {k:'global', zh:'全球热点', en:'WORLD',  v:'--gl'}
+  ];
+  document.getElementById('cols-section').innerHTML = defs.map(function(c){
+    var arr = sec[c.k] || [];
+    if(arr.length) ban++;
+    return '<div class="col" id="sec-' + c.k + '" style="--accent:var(' + c.v + ')">' +
+      '<div class="sechead">' + c.zh + '<span class="en">' + c.en + '</span></div>' +
+      list(arr, {firstOpen:true, dropcap:c.k === 'china'}) + '</div>';
+  }).join('');
+
+  // 经济
+  var econ = sec.economy || [];
+  if(econ.length){
+    ban++;
+    var el = document.getElementById('economy-section');
+    el.hidden = false;
+    el.style.setProperty('--accent', 'var(--ec)');
+    el.innerHTML = '<div class="sechead">经济 · 市场<span class="en">MARKETS</span></div>' +
+      '<div class="items">' + list(econ, {firstOpen:true}) + '</div>';
+  }
+
+  // 特刊：status 为 "pending" 时只挂占位，正文等特刊任务跑完由 merge_special.py 补进来
+  var spd = data.special;
+  var spPending = !!(spd && spd.status === 'pending');
+  var spReady   = !!(spd && spd.html && !spPending);
+  if(spPending || spReady){
+    var sp = document.getElementById('special-section');
+    sp.hidden = false;
+    sp.classList.toggle('pending', spPending);
+    sp.open = spReady;                    // 占位没正文可读，默认收起
+    document.getElementById('special-kicker').textContent = spPending ? '筹备中' : '特刊';
+    document.getElementById('special-title').textContent = spd.title || '今日特刊';
+    document.getElementById('special-body').innerHTML = spReady
+      ? spd.html
+      : '<p class="pending-note">本期特刊仍在筹备中，稍后会更新到本页。</p>';
+    if(spReady) ban++;                    // 占位不计入版数
+  }
+
+  // 趣闻 / 笑话
+  var fun = sec.local_fun || [], jokes = sec.jokes || [];
+  if(fun.length) ban++;
+  if(jokes.length) ban++;
+  document.getElementById('local-fun-section').innerHTML = list(fun, {firstOpen:true});
+  document.getElementById('jokes-section').innerHTML = list(jokes, {});
+
+  // 假期带：数据由 special_helper.py 从 holidays.json 算好写进来
+  var hol = Array.isArray(data.holidays) ? data.holidays : [];
+  if(hol.length){
+    var hb = document.getElementById('holiday-bar');
+    hb.hidden = false;
+    hb.innerHTML = hol.map(function(h){
+      var md = h.date ? h.date.slice(5).replace('-', '/') : '';
+      var when = h.days === 0 ? '就是今天'
+               : h.days === 1 ? '明天'
+               : '还有 ' + h.days + ' 天';
+      return '<span class="hol hol-' + esc(h.region || '') + '"><b>' + esc(h.label) + '</b>' +
+        '<span class="hol-name">' + esc(h.name) + '</span>' +
+        (h.scope ? '<span class="hol-scope">' + esc(h.scope) + '</span>' : '') +
+        '<i>' + esc(md) + '</i><em>' + when + '</em></span>';
+    }).join('');
+  }
+
+  // 报头信息
+  document.getElementById('date-line').textContent =
+    (data.date || '') + (data.weekday ? ' · ' + data.weekday : '') + (data.lunar ? ' · ' + data.lunar : '');
+  document.getElementById('issue-no').textContent = data.issue_no != null ? data.issue_no : '--';
+  document.getElementById('ban-count').textContent = ban || 1;
+  // 报尾：诗词赏析。没有 poem 时退回旧的 quote 字段，老数据不会开天窗
+  var poem = data.poem;
+  if(poem && (poem.title || poem.lines)){
+    document.getElementById('poem-block').hidden = false;
+    document.getElementById('poem-title').textContent = poem.title || '';
+    document.getElementById('poem-by').textContent =
+      [poem.dynasty, poem.author].filter(Boolean).join(' · ');
+    var pl = Array.isArray(poem.lines) ? poem.lines : (poem.lines ? [poem.lines] : []);
+    document.getElementById('poem-lines').innerHTML = pl.map(esc).join('<br>');
+    var noteEl = document.getElementById('poem-note');
+    noteEl.textContent = poem.note || '';
+    if(!poem.note) noteEl.hidden = true;
+  } else {
+    document.getElementById('quote-line').textContent = data.quote ? ('“' + data.quote + '”') : '';
+  }
+
+  // 索引：只显示真有内容的板块
+  [['sec-china',(sec.china||[]).length],['sec-us_ca',(sec.us_ca||[]).length],
+   ['sec-global',(sec.global||[]).length],['economy-section',econ.length],
+   ['special-section',(spPending||spReady)?1:0],
+   ['sec-local',fun.length],['sec-jokes',jokes.length]].forEach(function(p){
+    var btn = document.querySelector('.jump[data-target="' + p[0] + '"]');
+    if(btn && p[1]) btn.hidden = false;
+  });
+  document.querySelectorAll('.jump').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var t = document.getElementById(btn.dataset.target);
+      if(t) t.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  // 展开 / 收起全部
+  var allBtn = document.getElementById('toggle-all');
+  allBtn.addEventListener('click', function(){
+    var items = document.querySelectorAll('details.item');
+    var expand = allBtn.textContent === '展开全部';
+    items.forEach(function(d){ d.open = expand; });
+    allBtn.textContent = expand ? '收起全部' : '展开全部';
+  });
+
+  // 日间 / 夜间：记住选择，读不到就跟随系统
+  var root = document.documentElement, themeBtn = document.getElementById('toggle-theme');
+  function paint(){
+    var night = root.dataset.theme
+      ? root.dataset.theme === 'night'
+      : matchMedia('(prefers-color-scheme:dark)').matches;
+    themeBtn.textContent = night ? '日间' : '夜间';
+  }
+  try{ var saved = localStorage.getItem('xxhh-theme'); if(saved) root.dataset.theme = saved; }catch(e){}
+  paint();
+  themeBtn.addEventListener('click', function(){
+    var night = root.dataset.theme
+      ? root.dataset.theme === 'night'
+      : matchMedia('(prefers-color-scheme:dark)').matches;
+    root.dataset.theme = night ? 'day' : 'night';
+    try{ localStorage.setItem('xxhh-theme', root.dataset.theme); }catch(e){}
+    paint();
+  });
+
+  document.getElementById('do-print').addEventListener('click', function(){ window.print(); });
+
+  // 阅读进度
+  var bar = document.getElementById('progress');
+  var navEl = document.querySelector('.indexbar');
+  function tick(){
+    var h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%';
+    if(navEl) navEl.classList.toggle('stuck', navEl.getBoundingClientRect().top <= 0.5);
+  }
+  addEventListener('scroll', tick, {passive:true});
+  addEventListener('resize', tick);
+  tick();
+})();
+</script>
+
+<!-- 访客统计 · GoatCounter 像素：不加载任何第三方 JS -->
+<img src="https://jrstdio.goatcounter.com/count?p=/briefs/daily_brief_20261226.html"
+     alt="" width="1" height="1" aria-hidden="true"
+     style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
+</body>
+</html>
