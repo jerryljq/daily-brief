@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-27",
+  "weekday": "星期日",
+  "lunar": "冬至后六日",
+  "sections": {
+    "china": [
+      {
+        "title": "江西省委原常委任珠峰被查，上月刚卸任副省长",
+        "summary": "据新浪报道，任珠峰涉嫌严重违纪违法，正接受中央纪委国家监委审查调查。11月11日江西省人大常委会接受其辞去副省长职务；2024年1月新余佳乐苑小区火灾致39人死亡，时任分管安全生产的他曾因失管失察被给予党内警告处分。",
+        "url": "https://news.sina.com.cn/c/2026-12-27/doc-inkfquex5051983.shtml"
+      },
+      {
+        "title": "央视曝光多地白酒企业直排酿造废水，村民“臭到不敢开窗”",
+        "summary": "据新浪转央视《财经调查》，重庆酉阳、四川开江和泸州、湖南平江等地多家酒企直排未处理废水，污染沟渠农田；开江一家酒厂排污管整改承诺一年仍未修好，平江多数小酒厂无排污许可证。",
+        "url": "https://news.sina.com.cn/s/2026-12-27/doc-inkfquex5068042.shtml"
+      },
+      {
+        "title": "官方拟出台强制性国标：动力电池碰撞后60分钟“不起火”",
+        "summary": "据网易报道，相关强制性国家标准拟出台，要求动力电池碰撞后一小时内不起火；页面未提供更多细节，以官方文本为准。",
+        "url": "https://www.163.com/dy/article/LF6A6UT70514BE2Q.html"
+      },
+      {
+        "title": "国家发改委一个月开三次座谈会，释放什么信号",
+        "summary": "据新浪报道，发改委一个月内连开三次座谈会，文章解读其对明年经济工作的政策信号。",
+        "url": "https://news.sina.com.cn/c/2026-12-27/doc-inkfqirf5815403.shtml"
+      },
+      {
+        "title": "个税APP更名，个人税费征管服务加强",
+        "summary": "据新浪报道，个税APP更名，报道称是个人税费征管服务进一步加强的体现。",
+        "url": "https://news.sina.com.cn/c/2026-12-27/doc-inkfqchy6005165.shtml"
+      },
+      {
+        "title": "上海警方通报“16岁女生持刀伤人”",
+        "summary": "据新浪报道，上海警方就网传“16岁女生持刀伤人”一事发布通报，详情以警方通报为准。",
+        "url": "https://news.sina.com.cn/zx/2026-12-27/doc-inkfquex5108847.shtml"
+      }
+    ],
+    "us_ca": [
+      {
+        "title": "特朗普酝酿对古巴动武？美国多名议员发声反对",
+        "summary": "据新浪，美方被报道正酝酿对古巴动武，美国南方司令部证实在古巴附近海域有海上及两栖训练。两党多名议员称古巴不构成迫在眉睫的威胁、国会也未授权，参议员兰德·保罗问“能不能别再挑起一场新战争”；特朗普被问是否要换政权时答“走着瞧”。",
+        "url": "https://news.sina.com.cn/w/2026-12-27/doc-inkfqcif5292860.shtml"
+      },
+      {
+        "title": "美军舰现身古巴海岸，华尔街日报称特朗普在权衡多种施压选项",
+        "summary": "据CNBC，乘客视频显示美舰USS Hershel “Woody” Williams平安夜在古巴海岸附近，南方司令部未解释用途。《华尔街日报》称特朗普在考虑迫使古巴政治变革的选项，包括击杀或抓捕高层、攻击军事设施；十余架空军加油机本周五、六降落佛州，国防部未说明。参议员卡西迪称无紧迫威胁就应经国会批准。",
+        "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+      },
+      {
+        "title": "中国“山寨车”之争：比亚迪在伦敦与捷豹路虎打Defender外观官司",
+        "summary": "据CNBC，荷兰法院已临时禁止比亚迪混动SUV Ti 7在欧盟销售，比亚迪否认侵权并在伦敦法院挑战捷豹路虎对Defender设计的权利；奇瑞捷途7被称“廉价版揽胜”，近期位列英国畅销车型。",
+        "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+      },
+      {
+        "title": "美国11月PCE同比3.8%，核心3.4%双双高于预期",
+        "summary": "据CNBC，11月PCE同比3.8%（预期3.7%），核心PCE 3.4%为三年高位，10年期美债收益率升破5%。",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      },
+      {
+        "title": "美中贸易休战延长六个月至7月10日",
+        "summary": "据CNBC，美中同意将贸易休战延长六个月；与此同时特朗普表示将签署AI芯片出口管制法案，中方警告反制。",
+        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+      }
+    ],
+    "global": [
+      {
+        "title": "以色列称炸死真主党总参谋长，黎巴嫩贝卡谷地遭猛烈空袭",
+        "summary": "据半岛电视台，以军称12月26日在贝鲁特南郊Dohet al-Hoss的公寓楼打击中击杀真主党军事总参谋长Mohammad Ali Sharaf，真主党27日确认其死亡并宣布举行公众葬礼。这发生在3月冲突后脆弱的停火期间；以军随后空袭贝卡谷地，贝鲁特机场一度暂停航班。",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+      },
+      {
+        "title": "塞尔维亚在军工厂爆炸阴影下举行总统选举",
+        "summary": "据半岛电视台，逾640万选民投票，12月12日Prva Iskra炸药厂爆炸已致至少20人死亡。三名候选人中，学生阵线支持的化学教授Radomir Saicic被视为领跑者，执政的塞进步党既未推人也未表态支持；无人过半则15日内决选。",
+        "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+      },
+      {
+        "title": "成千上万人逃离苏丹加拉巴特，军队与RSF在埃塞俄比亚边境交火",
+        "summary": "据半岛电视台，苏丹军队与快速支援部队（RSF）在埃塞俄比亚边境附近交战，大批居民逃离加拉巴特。",
+        "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+      },
+      {
+        "title": "阿富汗外长称巴基斯坦要求“不可接受”",
+        "summary": "据半岛电视台，阿富汗外长拒绝巴基斯坦的要求，两国关系紧张，此前巴方曾空袭阿境内。",
+        "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable"
+      },
+      {
+        "title": "也门政府军对胡塞多省目标发动空袭",
+        "summary": "据半岛电视台，也门政府军对胡塞武装在多个省份的目标实施空袭。",
+        "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces"
+      },
+      {
+        "title": "欧盟重要会议几分钟吵散场，《工业加速器法案》谈判推迟到2027年",
+        "summary": "据新浪，欧盟常驻代表会议讨论拟向“欧洲制造”倾斜公共采购和补贴的《工业加速器法案》，目标是把制造业占比从约14%提高到2035年的20%；成员国对“欧洲制造”范围和碳减排目标争执不下，会议几分钟结束。",
+        "url": "https://news.sina.com.cn/w/2026-12-27/doc-inkfpwza6045392.shtml"
+      },
+      {
+        "title": "古巴批准本土研发的阿尔茨海默病药物",
+        "summary": "据半岛电视台，古巴批准一种本国研发的、用于轻中度阿尔茨海默病的药物。",
+        "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug"
+      }
+    ],
+    "economy": [
+      {
+        "title": "美股平安夜缩短交易日收涨：道指50,539.15，标普7,430.93，纳指25,187.15",
+        "summary": "据CNBC，12月24日（周四，下午1点收盘）道指涨0.86%、标普500涨0.71%、纳指涨0.63%，上涨股约400只对下跌约100只。美中休战延长和“圣诞行情”预期提振风险偏好；周五休市，下一个常规交易日为周一。影响：年末成交清淡会放大波动，标普收于40周均线上方被部分策略师视为偏多信号，但不宜据此追高。",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "美股焦点：网络安全股创新高，XPLR被Ares以每单位11美元收购后暴涨94%",
+        "summary": "据CNBC，网络安全ETF（CIBR、HACK、BUG）创盘中新高，Fortinet、思科、Palo Alto、Arista触及52周高点；英伟达收涨约0.4%；稀土矿商因休战消息盘后下跌，MP Materials跌约5.4%。影响：资金偏向“政策受益+防御性科技”，稀土概念则对中美关系更敏感。",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "高利率延续：10年期美债收益率约5%，核心PCE三年新高",
+        "summary": "据CNBC，11月核心PCE 3.4%，美联储本月加息25个基点并暗示2027年至少再加息两次。影响：长期成长股估值承压，债券吸引力上升，房贷与企业融资成本难降。",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      },
+      {
+        "title": "A股12月25日缩量收跌，沪指3557.74，创业板指跌超2%",
+        "summary": "据新浪，沪指跌0.72%，创业板指跌2.18%；与之相对，中国10年期国债收益率已跌至约1.5%的历史低位。影响：股债“冰火”并存，成长板块受风险偏好和芯片管制消息扰动。",
+        "url": "https://finance.sina.cn/stock/dpps/2026-12-25/detail-inkfirci6543458.d.html"
+      },
+      {
+        "title": "瑞士盈丰集团列出2027年十大“假如”：央行支付系统宕机一天、Tether脱锚",
+        "summary": "据CNBC，Syz Group列出十个假设情景，包括AI网络攻击使大型央行支付系统瘫痪一整天、黑客击穿Tether与美元挂钩、口服减肥药冲击包装食品需求、廉价人形机器人订单破10万、印度成为表现最佳的大型股市等。这是情景推演而非预测，但提醒投资者做好尾部风险对冲。",
+        "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+      }
+    ],
+    "local_fun": [
+      {
+        "title": "【上海】出租车新规落地一周：1公里多等20分钟，花59元",
+        "summary": "据网易报道，12月20日施行的《上海市出租汽车条例》对出租车总量调控，并禁止平台为无证车辆派单；虹桥枢纽晚间有乘客1公里多路程被加价到59元。交通部门称处于阵痛期，网约车在线车辆数较上周同期减少一成以上、低价特惠单降约60%，计划2027年春节前新增约1万辆运力。",
+        "url": "https://www.163.com/news/article/LF64I9US00019K82.html"
+      },
+      {
+        "title": "【中美】马斯克回忆中国室友：1995年一起开车横穿美国",
+        "summary": "据网易报道，马斯克12月25日转发中国好友任宇翔的采访视频，回忆在宾大求学时两人1995年开车从宾大横穿美国前往斯坦福；马斯克很快退学创业，任宇翔后来成为特斯拉上海超级工厂落地的关键人物之一。",
+        "url": "https://www.163.com/news/article/LF659CNK0001899O.html"
+      }
+    ],
+    "jokes": [
+      {
+        "title": "年终盘点",
+        "summary": "朋友问我今年理财收益如何。我说：美债5%，A股负收益，比特币腰斩。他说：那你还剩啥？我说：一颗经得起考验的“长期持有”的心——主要是因为卖不出去。",
+        "fictional": true
+      },
+      {
+        "title": "新年计划",
+        "summary": "每年12月27日，我都会郑重地写下新年计划。每年1月3日，我都会郑重地把它改名叫“三年规划”。",
+        "fictional": true
+      }
+    ]
+  },
+  "poem": {
+    "title": "赤壁赋（节选）",
+    "author": "苏轼",
+    "dynasty": "宋",
+    "lines": [
+      "寄蜉蝣于天地，渺沧海之一粟。哀吾生之须臾，羡长江之无穷。",
+      "盖将自其变者而观之，则天地曾不能以一瞬；自其不变者而观之，则物与我皆无尽也，而又何羡乎！",
+      "惟江上之清风，与山间之明月，耳得之而为声，目遇之而成色，取之无禁，用之不竭。"
+    ],
+    "note": "《赤壁赋》作于元丰五年（1082）七月，苏轼因“乌台诗案”被贬黄州已三年，与友人泛舟游于黄州城外的赤壁矶下。文章采用主客问答：客人吹箫，声音凄切，感叹曹操一世之雄如今安在、人生如蜉蝣般短暂；苏轼则以水与月作答——水日夜流逝而未曾真正流尽，月时圆时缺而终究不增不减，从“变”的角度看，天地一瞬都不能停留，从“不变”的角度看，万物与我都是无穷无尽，又何必羡慕长江？结尾点出清风明月“取之无禁，用之不竭”，是造物者赐予人的无尽宝藏。此赋把个人遭贬的失意化解于哲思，既有道家的齐物，也有儒家的自持，又以骈散结合、情景交融的笔法写尽秋夜江上之美，是宋代文赋的巅峰之作。放在年末重读，恰如一次心理上的“盘点”：这一年得失成败，都可放在更长的时间尺度下看，不必执着；真正属于自己的，是眼前一阵清风、一轮明月，和愿意与你同舟的人。相较前几日的热烈与豪放，今天换一份旷达而宁静的调子。"
+  },
+  "special": {
+    "title": "本周回顾与下周展望",
+    "html": "<p><b>覆盖区间：</b>12 月 20 日之后到今天（12 月 27 日）。本期不做新检索，只从本周已报道的条目里串线；展望部分的日期凡无法确认的，一律标明“待确认”。</p>\n<h4>本周主线</h4>\n<p><b>1. 芯片管制法案：从国会到“反制”。</b>12 月 21 日参议院一致通过收紧先进 AI 芯片出口管制的法案（<a href=\"https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html\">CNBC</a>），次日众议院以 331 比 0 通过并送交总统（<a href=\"https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html\">CNBC</a>）。23 日商务部称该法泛化“国家安全”、将坚决反制（<a href=\"https://finance.sina.com.cn/wm/2026-12-23/doc-inkfamzm1193577.shtml\">新浪</a>）；25 日特朗普表示将签署，中方警告反制（<a href=\"https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill\">半岛</a>）。与此同时，美中把贸易休战延长六个月至 7 月 10 日（<a href=\"https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html\">CNBC</a>）。一手收紧、一手延期，是这周最值得记住的结构：科技封锁与关税休战被分开处理。</p>\n<p><b>2. 高利率与“股债冰火”。</b>美国 11 月 PCE 同比 3.8%、核心 3.4%，均高于预期（<a href=\"https://www.cnbc.com/2026/12/23/pce-inflation-november.html\">CNBC</a>）；10 年期美债收益率升破 5%，而中国 10 年期国债收益率跌至约 1.5% 的历史低位（<a href=\"https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html\">CNBC</a>）。美股在平安夜缩短交易日仍收涨，道指涨 0.86% 至 50,539.15（<a href=\"https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html\">CNBC</a>），A股则在 25 日缩量收跌、创业板指跌超 2%（<a href=\"https://finance.sina.cn/stock/dpps/2026-12-25/detail-inkfirci6543458.d.html\">新浪</a>）。两边利率方向相反，是明年资产配置要面对的核心背景。</p>\n<p><b>3. 中东战事外溢与古巴阴影。</b>霍尔木兹海峡油轮接连遇袭（<a href=\"https://www.aljazeera.com/news/2026/12/23/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response\">半岛</a>），特朗普 23 日称对伊朗“暂无立即行动计划”（<a href=\"https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html\">CNBC</a>）；26 日以军在贝鲁特南郊炸死真主党总参谋长，黎巴嫩局势升温。另一头，美军舰现身古巴海岸，特朗普称将在“未来几周”内决定是否动武（<a href=\"https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow\">半岛</a>）。本周国防授权法案六十多年来首次未能通过（<a href=\"https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html\">CNBC</a>），国会对动武的约束力因此更值得观察。</p>\n<p><b>4. 俄乌：节日停火“有名无实”。</b>三段各 48 小时的停火从 12 月 24 日起生效（<a href=\"https://news.sina.com.cn/w/2026-12-24/doc-inkffwuc6965398.shtml\">新浪</a>），但双方都称对方有数千次违规（<a href=\"https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations\">半岛</a>）；26 日普京又签署征兵 28.6 万人的总统令（<a href=\"https://news.sina.com.cn/w/2026-12-26/doc-inkfnkxz5778892.shtml\">新浪</a>）。纸面停火与继续动员并行。</p>\n<h4>被低估的一条</h4>\n<p><b>塞尔维亚炸药厂爆炸与今天的总统选举。</b>12 月 21 日初报至少 16 人死亡、美方情报被指向俄方（<a href=\"https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed\">半岛</a>），22 日升至 20 人、俄方否认（<a href=\"https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement\">半岛</a>）。当时看只是一起工业事故加地缘猜测，但今天塞尔维亚正在投票，学生阵线支持的候选人被看作领跑者（<a href=\"https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts\">半岛</a>）。事故调查结论如何落地，可能直接影响选后政治。</p>\n<h4>下周展望</h4>\n<p><b>已确认的节点：</b></p>\n<ul>\n<li><b>12 月 28 日（周一）：</b>孟加拉前总理哈西娜扬言回国，亲她的阵营已宣布 48 小时封锁，此前冲突已致至少 26 人死亡（<a href=\"https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return\">半岛</a>）。</li>\n<li><b>塞尔维亚：</b>若今天无人过半，前两名将在 15 日内进行第二轮（<a href=\"https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts\">半岛</a>）。</li>\n<li><b>市场：</b>年末一周数据稀少，市场主要消化中东能源供应与贸易、芯片政策消息（<a href=\"https://tradingeconomics.com/articles/12242026175241.htm\">Trading Economics</a>）。具体的初请失业金、芝加哥 PMI 等发布日期未能确认，待确认。</li>\n</ul>\n<p><b>本周悬念：</b>特朗普是否正式签署芯片法案、中方反制的具体形式；古巴“未来几周”的决定；中东停火与霍尔木兹航运；美债 5% 之上的收益率能否稳住。元旦假期前后的美股休市安排，请以交易所公告为准。</p>\n",
+    "status": "ready"
+  },
+  "holidays": [
+    {
+      "region": "cn",
+      "label": "中国",
+      "name": "元旦",
+      "date": "2027-01-01",
+      "days": 5
+    },
+    {
+      "region": "ca",
+      "label": "加拿大",
+      "name": "New Year's Day",
+      "date": "2027-01-01",
+      "days": 5,
+      "scope": "BC · ON"
+    },
+    {
+      "region": "us",
+      "label": "美国",
+      "name": "New Year's Day",
+      "date": "2027-01-01",
+      "days": 5,
+      "scope": "Federal"
+    }
+  ],
+  "issue_no": 125
+}
