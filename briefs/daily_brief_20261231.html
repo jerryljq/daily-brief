@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>世界新闻摘要</title>
+<style>
+  :root{
+    --paper:#FBF9F4; --paper-edge:#F1EEE5; --ink:#20201D; --ink-soft:#55534C;
+    --ink-muted:#8C8A80; --rule:#D8D4C8; --rule-hair:#E8E5DB; --rule-heavy:#20201D;
+    --link:#1B4F8A; --mark:#FBF0C4; --red:#A81C16;
+    --hol-cn:#8F6200; --hol-ca:#B32820; --hol-us:#17539B;
+    --sp-tint:rgba(168,28,22,.045);
+    --cn:#9B2C24; --us:#1B4F8A; --gl:#1F6B54; --ec:#8A5A12; --lo:#8C3A63; --jk:#4A4590;
+    --shadow:0 1px 2px rgba(28,26,20,.05), 0 12px 32px -12px rgba(28,26,20,.18);
+    /* 报头：魏碑打头，退到隶书类，再退到宋体。Android 基本没有书法体，兜到 serif */
+    --display:"Weibei SC","STWeibeiSC","Baoli SC","STBaoliSC","STLiti","华文隶书",
+      "LiSu","隶书","Songti SC","SimSun",serif;
+    /* 楷体：只用在引文、特刊、副刊——报纸的惯例位置。整篇正文用楷体在屏幕上会发灰 */
+    --kai:"Kaiti SC","STKaiti","KaiTi","楷体","BiauKai","TW-Kai","Songti SC","SimSun",serif;
+    /* 标题：宋体，与楷体正文形成对比 */
+    --serif:"Songti SC","SimSun",Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+  }
+  :root[data-theme="night"]{
+    --paper:#191917; --paper-edge:#121211; --ink:#E9E6DD; --ink-soft:#B0ADA3;
+    --ink-muted:#7C7A72; --rule:#37362F; --rule-hair:#2A2925; --rule-heavy:#6E6B61;
+    --link:#7FB3E8; --mark:#3D3617; --red:#E4695C;
+      --hol-cn:#E0B341; --hol-ca:#E8887C; --hol-us:#7FB3E8;
+      --sp-tint:rgba(228,105,92,.075);
+    --cn:#E07268; --us:#7FB3E8; --gl:#5FC49F; --ec:#D9A340; --lo:#DE8AB4; --jk:#A29CE8;
+    --shadow:0 0 0 1px rgba(255,255,255,.04);
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="day"]){
+      --paper:#191917; --paper-edge:#121211; --ink:#E9E6DD; --ink-soft:#B0ADA3;
+      --ink-muted:#7C7A72; --rule:#37362F; --rule-hair:#2A2925; --rule-heavy:#6E6B61;
+      --link:#7FB3E8; --mark:#3D3617; --red:#E4695C;
+      --hol-cn:#E0B341; --hol-ca:#E8887C; --hol-us:#7FB3E8;
+      --sp-tint:rgba(228,105,92,.075);
+      --cn:#E07268; --us:#7FB3E8; --gl:#5FC49F; --ec:#D9A340; --lo:#DE8AB4; --jk:#A29CE8;
+      --shadow:0 0 0 1px rgba(255,255,255,.04);
+    }
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:var(--paper-edge); color:var(--ink);
+    font-family:var(--sans); line-height:1.6;
+    display:flex; justify-content:center; padding:28px 14px 56px;
+  }
+
+  /* ── 阅读进度：贴在窗口顶端的一条细线 ── */
+  #progress{position:fixed; top:0; left:0; height:2px; width:0;
+    background:var(--ink); opacity:.55; z-index:50; transition:width .1s linear;}
+
+  .paper{width:100%; max-width:760px; background:var(--paper);
+    box-shadow:var(--shadow); border:1px solid var(--rule);}
+
+  /* ── 报头 ── */
+  .masthead{padding:20px 26px 0; text-align:center;}
+  .folio{display:flex; justify-content:space-between; align-items:baseline;
+    font-size:10.5px; letter-spacing:.14em; color:var(--ink-muted);
+    font-variant-numeric:tabular-nums;
+    padding-bottom:11px; margin-bottom:17px; border-bottom:1px solid var(--rule-hair);}
+  .folio span{white-space:nowrap;}
+  .folio b{color:var(--ink-soft); font-weight:600;}
+  /* 报名两侧引出细红线，中文报头的老做法 */
+  .mast-line{display:flex; align-items:center; gap:clamp(10px,4vw,28px);}
+  .mast-rule{flex:1 1 0; min-width:14px; height:1px; background:var(--red); opacity:.45;}
+  .wordmark{font-family:var(--display); font-size:clamp(30px,9vw,54px); font-weight:700;
+    letter-spacing:.14em; margin:0; line-height:1.2; text-indent:.14em;
+    color:var(--red); white-space:nowrap;}
+  .mast-en{font-family:var(--sans); font-size:9.5px; letter-spacing:.4em;
+    color:var(--red); opacity:.7; margin:11px 0 0; text-indent:.4em;}
+  .subtitle{font-family:var(--serif); font-size:11.5px; letter-spacing:.3em;
+    color:var(--ink-soft); margin:8px 0 0; text-indent:.3em;}
+  .rule-double{margin:17px 0 0; border-top:3px solid var(--red);}
+  .rule-double::after{content:""; display:block; margin-top:2px;
+    border-top:1px solid var(--rule-heavy);}
+
+  /* ── 假期带 ── */
+  .holiday-bar{display:flex; flex-wrap:wrap; justify-content:center;
+    border-bottom:1px solid var(--rule); font-size:10.5px; letter-spacing:.06em;
+    color:var(--ink-muted);}
+  .hol{display:flex; align-items:baseline; gap:6px; padding:7px 15px;
+    border-right:1px solid var(--rule-hair);}
+  .hol:last-child{border-right:none;}
+  .hol-cn{--hol:var(--hol-cn);}
+  .hol-ca{--hol:var(--hol-ca);}
+  .hol-us{--hol:var(--hol-us);}
+  .hol b{color:var(--hol,var(--ink-soft)); font-weight:600; letter-spacing:.1em;}
+  .hol-name{color:var(--hol,inherit);}
+  .hol i{font-style:normal; font-variant-numeric:tabular-nums; color:var(--ink-soft);}
+  .hol em{font-style:normal; opacity:.72;}
+  .hol-scope{border:1px solid currentColor; color:var(--hol,var(--ink-muted)); opacity:.72;
+    padding:0 4px; font-size:9px; letter-spacing:.04em;}
+
+  /* ── 索引条 ── */
+  .indexbar{display:flex; flex-wrap:wrap; align-items:center; gap:2px;
+    padding:9px 26px; border-bottom:1px solid var(--rule); font-size:11px;
+    position:sticky; top:0; z-index:40; background:var(--paper);}
+  .indexbar.stuck{box-shadow:0 6px 14px -10px rgba(0,0,0,.45);}
+  .indexbar.stuck .lbl{display:none;}
+  .indexbar .lbl{font-family:var(--serif); letter-spacing:.2em;
+    color:var(--ink-muted); margin-right:8px;}
+  .jump{background:none; border:0; padding:3px 7px; cursor:pointer;
+    font:inherit; color:var(--ink-soft); border-bottom:2px solid transparent;}
+  .jump:hover{color:var(--ink); border-bottom-color:currentColor;}
+  .jump[hidden]{display:none;}
+  .tools{margin-left:auto; display:flex; gap:2px;}
+  .tool{background:none; border:1px solid var(--rule); padding:3px 9px;
+    cursor:pointer; font:inherit; font-size:10.5px; color:var(--ink-soft);}
+  .tool:hover{border-color:var(--ink-muted); color:var(--ink);}
+
+  /* ── 三栏 ── */
+  .cols{display:grid; grid-template-columns:repeat(3,1fr);}
+  .col{padding:16px 18px 18px; border-right:1px solid var(--rule-hair);}
+  .col:last-child{border-right:none;}
+  .sechead{font-family:var(--serif); font-size:16px; font-weight:700;
+    letter-spacing:.08em; color:var(--accent,var(--ink));
+    padding-bottom:7px; margin-bottom:2px;
+    border-bottom:2px solid currentColor;}
+  .sechead .en{font-family:var(--sans); font-size:9px; letter-spacing:.2em;
+    color:var(--ink-muted); display:block; margin-top:3px; font-weight:400;}
+
+  /* ── 条目 ── */
+  details.item{border-bottom:1px solid var(--rule-hair);}
+  details.item:last-child{border-bottom:none;}
+  details.item > summary{list-style:none; cursor:pointer; padding:9px 0 8px;
+    display:flex; gap:8px; align-items:flex-start;}
+  details.item > summary::-webkit-details-marker{display:none;}
+  details.item > summary:focus-visible{outline:2px solid var(--link); outline-offset:2px;}
+  .hl{font-family:var(--serif); font-size:14px; font-weight:600; line-height:1.45;
+    flex:1; letter-spacing:.01em;}
+  .hl a{color:inherit; text-decoration:none;}
+  .hl a:hover{text-decoration:underline; text-underline-offset:2px;}
+  .chev{flex-shrink:0; width:9px; height:9px; margin-top:6px; border-right:1.5px solid var(--ink-muted);
+    border-bottom:1.5px solid var(--ink-muted); transform:rotate(45deg);
+    transition:transform .2s ease;}
+  details.item[open] > summary .chev{transform:rotate(-135deg);}
+  .body{font-family:var(--serif); font-size:12.5px; color:var(--ink-soft); line-height:1.85;
+    padding:0 0 11px; text-align:justify;}
+  /* 副刊（趣闻/笑话）用楷体：报纸副刊的传统做法，也把软内容和硬新闻分开 */
+  .duo .body{font-family:var(--kai); font-size:13.5px; line-height:1.95;}
+  .body a{color:var(--link);}
+  /* 首字下沉只给“本期两个重点”：头条 + 特刊。
+     每条都加的话，28 条里有 28 个下沉，三栏窄栏里一个 2.9em 的汉字要吃掉三行。 */
+  details.item.dropcap[open] .body::first-letter,
+  .special-body > p:first-of-type::first-letter{
+    font-family:var(--serif); font-size:2.9em; font-weight:700; float:left;
+    line-height:.86; padding:2px 7px 0 0; color:var(--ink);}
+  details.special.pending .special-body > p:first-of-type::first-letter{
+    font-size:inherit; float:none; padding:0; font-weight:inherit;}
+  .tag-fiction{display:inline-block; font-family:var(--sans); font-size:9.5px;
+    letter-spacing:.1em; border:1px solid currentColor; color:var(--lo);
+    padding:0 5px; margin-left:7px; vertical-align:2px; white-space:nowrap;}
+  .empty{font-size:11.5px; color:var(--ink-muted); padding:10px 0; font-style:italic;}
+
+  /* ── 通栏板块 ── */
+  .band{padding:16px 26px 18px; border-top:1px solid var(--rule);}
+  .band .sechead{margin-bottom:4px;}
+  .band .items{column-gap:26px;}
+  @media (min-width:641px){
+    .band .items{columns:2; column-rule:1px solid var(--rule-hair);}
+    .band details.item{break-inside:avoid;}
+  }
+
+  /* ── 特刊 ── */
+  details.special{border-top:3px solid var(--red); background:var(--sp-tint);}
+  details.special.pending{border-top:1px solid var(--rule); background:none;}
+  details.special > summary{list-style:none; cursor:pointer; padding:12px 26px;
+    display:flex; align-items:center; gap:10px;}
+  details.special > summary::-webkit-details-marker{display:none;}
+  .kicker{font-size:9.5px; letter-spacing:.2em; padding:2px 9px; flex-shrink:0;
+    background:var(--red); color:var(--paper); font-weight:600; border:1px solid var(--red);}
+  details.special.pending .kicker{background:none; border-color:var(--rule); color:var(--ink-muted); font-weight:400;}
+  .special-title{font-family:var(--serif); font-size:16px; font-weight:700; flex:1;
+    color:var(--red); letter-spacing:.02em;}
+  details.special.pending .special-title{color:var(--ink-soft); font-size:15px;}
+  .special-body{font-family:var(--kai); padding:0 26px 20px; font-size:14.5px;
+    line-height:2.05; color:var(--ink);}
+  .special-body h4{font-family:var(--serif); font-size:14px; margin:18px 0 6px;
+    padding-bottom:4px; border-bottom:1px solid var(--rule-hair);}
+  .special-body h4:first-child{margin-top:0;}
+  .pending-note{margin:0; color:var(--ink-muted);}
+  .special-body p{margin:0 0 10px;}
+  .special-body a{color:var(--link);}
+
+  /* ── 趣闻 / 笑话 ── */
+  .duo{display:grid; grid-template-columns:1.25fr 1fr; border-top:1px solid var(--rule);}
+  .duo .col{border-right:1px solid var(--rule-hair);}
+  .duo .col:last-child{border-right:none;}
+
+  /* ── 报尾 ── */
+  .colophon{border-top:3px double var(--rule-heavy); padding:20px 26px 22px; text-align:center;}
+  .poem{max-width:540px; margin:0 auto;}
+  .poem-head{font-family:var(--serif); margin-bottom:11px;}
+  .poem-title{font-size:16.5px; font-weight:700; letter-spacing:.08em;}
+  .poem-title::before{content:"【";} .poem-title::after{content:"】";}
+  .poem-by{font-size:12px; color:var(--ink-muted); margin-left:8px; letter-spacing:.08em;}
+  .poem-lines{font-family:var(--kai); font-size:16px; line-height:2.15; letter-spacing:.06em;}
+  .poem-note{font-family:var(--kai); font-size:13px; color:var(--ink-soft);
+    line-height:1.95; margin:14px 0 0; text-align:justify;
+    padding-top:12px; border-top:1px solid var(--rule-hair);}
+  .quote{font-family:var(--kai); font-size:15px; font-style:normal;
+    color:var(--ink-soft); margin:0; line-height:1.8;}
+  .imprint{font-size:10px; letter-spacing:.18em; color:var(--ink-muted);
+    margin:14px 0 0; text-transform:uppercase;}
+
+  /* ── 响应式 ── */
+  @media (max-width:640px){
+    body{padding:0;}
+    .paper{border:none; box-shadow:none;}
+    .masthead{padding:18px 16px 0;}
+    .folio{flex-direction:column; align-items:center; gap:3px; font-size:10px;}
+    .subtitle{font-size:10.5px; letter-spacing:.2em; text-indent:.2em;}
+    .mast-line{gap:9px;}
+    .mast-rule{min-width:8px;}
+    .mast-en{font-size:8.5px; letter-spacing:.28em; text-indent:.28em;}
+    .holiday-bar{flex-direction:column;}
+    .hol{border-right:none; border-bottom:1px solid var(--rule-hair);
+      justify-content:center; padding:6px 12px;}
+    .hol:last-child{border-bottom:none;}
+    .indexbar{padding:8px 12px; gap:1px;}
+    .indexbar .lbl{width:100%; margin:0 0 4px;}
+    .tools{margin-left:0; width:100%; margin-top:6px;}
+    .cols,.duo{grid-template-columns:1fr;}
+    .col{border-right:none; border-bottom:1px solid var(--rule); padding:14px 16px 16px;}
+    .cols .col:last-child,.duo .col:last-child{border-bottom:none;}
+    .band{padding:14px 16px 16px;}
+    details.special > summary,.special-body{padding-left:16px; padding-right:16px;}
+    .colophon{padding:18px 16px 20px;}
+    .body{text-align:left;}
+  }
+
+  /* ── 打印 ── */
+  @media print{
+    body{background:#fff; padding:0;}
+    .paper{max-width:none; border:none; box-shadow:none;}
+    .indexbar,#progress,.chev{display:none !important;}
+    details.item > summary{cursor:default;}
+    .body{display:block !important;}
+    a{color:inherit; text-decoration:none;}
+    .body a[href]::after{content:" (" attr(href) ")"; font-size:9px; color:#666;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none !important;} }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<div class="paper">
+  <header class="masthead">
+    <div class="folio">
+      <span>总第 <b id="issue-no">--</b> 期</span>
+      <span id="date-line"></span>
+      <span>今日 <b id="ban-count">1</b> 版</span>
+    </div>
+    <div class="mast-line">
+      <span class="mast-rule"></span>
+      <h1 class="wordmark">世界新闻摘要</h1>
+      <span class="mast-rule"></span>
+    </div>
+    <p class="mast-en">WORLD NEWS DIGEST</p>
+    <p class="subtitle">环球要闻 · 每日一览</p>
+    <div class="rule-double"></div>
+  </header>
+
+  <div class="holiday-bar" id="holiday-bar" hidden></div>
+
+  <nav class="indexbar">
+    <span class="lbl">本期索引</span>
+    <button class="jump" data-target="sec-china" hidden>中国</button>
+    <button class="jump" data-target="sec-us_ca" hidden>美加</button>
+    <button class="jump" data-target="sec-global" hidden>全球</button>
+    <button class="jump" data-target="economy-section" hidden>经济</button>
+    <button class="jump" data-target="special-section" hidden>特刊</button>
+    <button class="jump" data-target="sec-local" hidden>趣闻</button>
+    <button class="jump" data-target="sec-jokes" hidden>笑话</button>
+    <span class="tools">
+      <button class="tool" id="toggle-all">展开全部</button>
+      <button class="tool" id="toggle-theme">夜间</button>
+      <button class="tool" id="do-print">打印</button>
+    </span>
+  </nav>
+
+  <main>
+    <div class="cols" id="cols-section"></div>
+    <section class="band" id="economy-section" hidden></section>
+    <details class="special" id="special-section" hidden>
+      <summary>
+        <span class="kicker" id="special-kicker">特刊</span>
+        <span class="special-title" id="special-title"></span>
+        <span class="chev"></span>
+      </summary>
+      <div class="special-body" id="special-body"></div>
+    </details>
+    <div class="duo">
+      <div class="col" id="sec-local" style="--accent:var(--lo)">
+        <div class="sechead">本地趣闻<span class="en">LOCAL</span></div>
+        <div id="local-fun-section"></div>
+      </div>
+      <div class="col" id="sec-jokes" style="--accent:var(--jk)">
+        <div class="sechead">今日一笑<span class="en">LAUGH</span></div>
+        <div id="jokes-section"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="poem" id="poem-block" hidden>
+      <div class="poem-head">
+        <span class="poem-title" id="poem-title"></span><span class="poem-by" id="poem-by"></span>
+      </div>
+      <div class="poem-lines" id="poem-lines"></div>
+      <p class="poem-note" id="poem-note"></p>
+    </div>
+    <p class="quote" id="quote-line"></p>
+    <p class="imprint">世界新闻摘要 · 每日出版</p>
+  </footer>
+</div>
+
+<script id="brief-data" type="application/json">
+{
+  "date": "2026-12-31",
+  "weekday": "星期四",
+  "lunar": "冬月廿二",
+  "sections": {
+    "china": [
+      {
+        "title": "习近平发表二〇二七年新年贺词",
+        "summary": "据网易转载央视报道，贺词回顾2026年经济保持韧性、科技与人工智能快速发展、民生持续改善，并关注灾区群众安置重建；展望2027年，将召开党的二十一大，迎来人民军队建军百年。",
+        "url": "https://www.163.com/news/article/LFGHLJS8000189FH.html"
+      },
+      {
+        "title": "2027年全国两会日期公布：政协3月4日、人大3月5日开幕",
+        "summary": "据央视新闻客户端经网易发布，十四届全国人大五次会议定于2027年3月5日在北京召开；全国政协十四届五次会议建议3月4日召开。",
+        "url": "https://www.163.com/news/article/LFG3G30S000189PS.html"
+      },
+      {
+        "title": "国常会：积极稳妥推进新就业群体参加社会保险",
+        "summary": "李强主持国务院常务会议，指出新就业群体规模不断扩大，要深入实施就业优先战略，积极稳妥推进其参加社会保险，并及时优化社会领域政策，更好保障劳动者权益。",
+        "url": "https://www.163.com/news/article/LFGIORO20001899O.html"
+      },
+      {
+        "title": "青岛港全年货物吞吐量首次突破8亿吨",
+        "summary": "据央视视频报道，青岛港2026年货物吞吐量首次突破8亿吨。",
+        "url": "https://tv.cctv.com/2026/12/31/VIDEBpoD91rpIsMopexhZNBA261231.shtml"
+      },
+      {
+        "title": "以旧换新、贷款贴息，2027年如何实施？",
+        "summary": "央视网就2027年消费品以旧换新、贷款贴息等政策如何落地发布了报道（此处仅据标题，细节请见原文）。",
+        "url": "https://news.cctv.com/2026/12/31/ARTImTiBG7UPtp8v0Nj8r42Z261231.shtml"
+      }
+    ],
+    "us_ca": [
+      {
+        "title": "美国打击古巴引发国会分裂：民主党称“未经授权”，共和党内也有质疑",
+        "summary": "据半岛电视台，12月28日美军打击古巴后，民主党人批评总统未征求国会意见，有议员呼吁通过战争权力决议并切断后续资金；古巴裔和南佛州共和党人力挺，也有共和党人如南希·梅斯质问“为什么是现在”。1月3日新一届国会开幕，部分民主党人已提到弹劾。",
+        "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba"
+      },
+      {
+        "title": "宣布对古巴动手时，副总统万斯为何缺席？",
+        "summary": "据半岛电视台，特朗普在海湖庄园发表讲话时，身旁是国务卿鲁比奥与国防部长赫格塞思，万斯缺席；其发言人称他支持打击行动。分析人士认为这与他对军事干预的怀疑及鲁比奥在拉美政策上的主导地位有关，部分MAGA支持者要求他表态。",
+        "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes"
+      },
+      {
+        "title": "报道称特朗普正考虑对伊朗发动新一轮大规模打击",
+        "summary": "据CNBC援引《纽约时报》，白宫正认真考虑新一轮对伊朗的重大打击，尚未作出最终决定。对伊战事已持续约10个月，结束战事的努力陷入停滞；伊朗外长阿拉格齐称伊朗不会在威胁下屈服。",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      },
+      {
+        "title": "五角大楼报告：中国演练在台海冲突中阻止美军介入",
+        "summary": "据CNBC，五角大楼年度《中国军力报告》称，中国2025年演练了封锁台湾港口等科目，目标是到2027年8月具备以“可接受代价”赢得涉台冲突的能力；但3月一份美国情报评估称目前没有2027年入侵台湾的计划。特朗普曾称一项约140亿美元的对台军售方案是“谈判筹码”。",
+        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+      }
+    ],
+    "global": [
+      {
+        "title": "霍尔木兹海峡水雷致更多油轮起火，伊朗警告美国攻击将危及整个地区",
+        "summary": "据半岛电视台直播报道，更多油轮在霍尔木兹海峡触雷起火；伊朗外长阿拉格齐警告，美国任何攻击都将威胁整个地区。",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+      },
+      {
+        "title": "印控克什米尔雪崩：至少65人死亡",
+        "summary": "据半岛电视台，班迪波拉县一偏远村庄遭雪崩袭击，官方称至少65人死亡，仍有人被埋；当地遭遇数十年来最大降雪，天气恶劣使遗体搜寻困难，印度军队和空军直升机参与救援，此前已有1000多名滞留游客和居民从索纳马尔格被转移。",
+        "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+      },
+      {
+        "title": "土耳其称S-400已运离，期待重返F-35计划",
+        "summary": "据半岛电视台，土耳其国防部称俄制S-400系统自12月24日起开始转运出境，目的地未公开；土方期待美国解除制裁，重返F-35计划、购买战机并恢复本国企业参与生产。",
+        "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s"
+      },
+      {
+        "title": "苏丹：半岛电视台摄影师在无人机袭击中遇难",
+        "summary": "据半岛电视台，摄影师Eltayib Hassan在苏丹东部一家酒店遭无人机袭击时身亡；苏丹军方消息人士称，该报道组可能是被刻意瞄准，袭击者被指为快速支援部队（RSF）。",
+        "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+      },
+      {
+        "title": "“我只想它结束”：美军打击后的哈瓦那",
+        "summary": "半岛电视台长篇特写，记录哈瓦那居民在美军打击之后的感受与日常。",
+        "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana"
+      }
+    ],
+    "economy": [
+      {
+        "title": "美股年内最后一个交易日走低：标普500四连跌，年内涨幅缩至不足7%",
+        "summary": "据CNBC盘中报道（东部时间周四10点左右）：标普500跌约0.4%，纳指跌约0.5%，道指跌约262点；年内标普涨约6.6%、纳指约5.8%、道指逾3%。AI交易可持续性的担忧与利率上行拖累科技股，标普500周三出现“死亡交叉”。个股方面：房屋建筑商ETF（ITB）跌至2023年11月以来低位；联合航空、美国航空因油价上涨跌逾2%；Xcel Energy因与某超大规模云厂商签20年供电协议涨逾2%。（以上为盘中数据，非收盘价；本报未取得中国A股、加拿大TSX的当日数据。）",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "特朗普对精炼铜加征15%关税，铜价飙升、Freeport涨逾13%",
+        "summary": "据CNBC，自1月1日起对精炼铜进口（阴极铜、线材等）征15%关税，一年后升至30%；美国铜期货一度涨约11%至每磅6.097美元，Freeport-McMoRan盘后涨约13%。美国2025年精炼铜消费约57%依赖进口，ING预计关税将扩大美铜对伦铜的溢价。对投资者：利好美国本土铜矿，下游制造业成本上升。",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+      },
+      {
+        "title": "油价大涨约6%，十年期美债收益率升至5.18%",
+        "summary": "据CNBC，在对伊朗新打击的报道推动下，布伦特约89.3美元、WTI约80.9美元，2026年布伦特累计涨约47%。十年期美债收益率升逾12个基点至约5.18%，2年期约4.93%、30年期约5.57%；美联储12月会议纪要强化了市场对2027年进一步加息的预期。影响：高利率与高油价双压，对成长股估值、房地产与航空等油价敏感板块偏不利，能源与铜相关股受益。",
+        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+      }
+    ],
+    "local_fun": [
+      {
+        "title": "【多伦多】浣熊闯进Ossington唱片店“圣诞采购”",
+        "summary": "据IBTimes报道，12月9日一只浣熊溜进多伦多Ossington大道独立唱片店Rotate This，店员把它温和请出，视频引来网友调侃它是在“圣诞购物”。",
+        "url": "https://www.ibtimes.co.uk/toronto-raccoon-record-store-christmas-shopping-1838820"
+      },
+      {
+        "title": "【多伦多】地铁员工替浣熊按住电梯门",
+        "summary": "据报道，12月10日清晨7点多，TTC埃格林顿站一名员工发现站台上闲逛的浣熊，并为它按住电梯门，小乘客考虑了一下，居然真的走了进去。",
+        "url": "https://a-z-animals.com/articles/a-toronto-subway-employee-held-the-elevator-for-a-raccoon-then-the-little-passenger-stepped-right-inside/"
+      },
+      {
+        "title": "【多伦多】浣熊的另一面：生病浣熊求助电话同比涨72%",
+        "summary": "据CP24，9月1日至12月6日多伦多311收到3887宗关于病浣熊的来电，较去年同期增72%；官方称犬瘟热是可能原因，提醒市民保持距离、发现异常行为拨打311。",
+        "url": "https://cp24.com/local/toronto/2026/12/09/sick-raccoon-calls-are-up-72-per-cent-in-toronto-this-fall-says-the-city"
+      }
+    ],
+    "jokes": [
+      {
+        "title": "跨年清单",
+        "summary": "去年的今天我立下十个新年目标。今年清点了一下：成功完成了一个——把“立新年目标”坚持了十二个月。",
+        "fictional": true
+      },
+      {
+        "title": "倒数",
+        "summary": "朋友问我跨年倒数怎么过。我说：10、9、8……数到一半发现自己睡着了，醒来已经是明年了，效果一样。",
+        "fictional": true
+      }
+    ]
+  },
+  "poem": {
+    "title": "元日",
+    "author": "王安石",
+    "dynasty": "宋",
+    "lines": [
+      "爆竹声中一岁除，春风送暖入屠苏。",
+      "千门万户曈曈日，总把新桃换旧符。"
+    ],
+    "note": "这首七绝写于北宋王安石任宰相、推行变法之初，约在熙宁年间，写的是春节除旧迎新的情景。前两句写声音与暖意：爆竹声里旧岁过去，春风把暖意送进屠苏酒（古人元日饮屠苏酒以辟邪）。后两句转到视觉：初升的朝阳照亮千家万户，人们忙着把旧桃符换成新桃符（桃符是春联的前身）。表面是民俗风景，实则暗含一层寓意：“总把新桃换旧符”，正是诗人推行新法、革故鼎新的心志——旧的要去，新的当来。全诗节奏明快，用“除”“送”“换”三个动词写出时间流转与更新，没有一丝秋思或感伤。今天是2026年的最后一天，读这首诗，既是和旧年作别，也是一份对新年的期待：不必执着于已经过去的，把新桃挂上去就好。"
+  },
+  "special": {
+    "title": "本周末去哪儿",
+    "html": "<p><b>覆盖区间：</b>12月24日之后到今天（12月31日）。本期为元旦假期周末：1月1日（周五）至1月3日（周日）。以下信息均取自检索到的页面；页面没写明的时间或地点，我就没写，出门前请点链接确认。旧金山湾区本期没能取到可靠信息，整组省略。</p>\n\n<h4>温哥华</h4>\n<ul>\n<li><b>新年北极熊泳（Polar Bear Swim）</b>——1月1日。每年元旦的传统，下水前先看页面确认集合地点和时间。<a href=\"https://miss604.com/2026/12/vancouver-polar-bear-swim-on-new-years-day-2027/\" target=\"_blank\">Miss604 活动页</a>（本地媒体，页面未给出具体时间）。</li>\n<li><b>Deep Cove 企鹅跳水（Penguin Plunge）</b>——1月1日，北温哥华。想看热闹也可以去岸边围观。<a href=\"https://penguinplunge.ca/\" target=\"_blank\">官网</a>（时间请以官网为准）。</li>\n<li><b>公主主题音乐会 The Princess Proms Concert</b>——1月3日（周日）。适合带孩子。<a href=\"https://vancouvercivictheatres.com/events/the-princess-proms-concert-jan-3-2027/\" target=\"_blank\">温哥华市政剧院官方页面</a>（演出时间以售票页为准）。</li>\n</ul>\n\n<h4>西雅图</h4>\n<ul>\n<li><b>Resolution Run 5K 与北极熊跳水</b>——1月1日上午10:30开跑，11:30有免费儿童跑；Magnuson Park Boat Launch。5公里跑或走，终点前可选择跳进华盛顿湖，赛后有辣椒汤和热饮。报名费：12月31日前45美元，比赛当天50美元。<a href=\"https://clubnorthwest.org/resorun\" target=\"_blank\">主办方</a>｜<a href=\"https://runsignup.com/cnwresolutionrun\" target=\"_blank\">报名</a>。</li>\n<li><b>Matthews Beach 北极熊跳水</b>——1月1日，儿童场11:45，正式场中午12:00，免费；Matthews Beach Park。岸上可以围观。<a href=\"https://seattlenotes.com/seattle-polar-bear-plunge-2027/\" target=\"_blank\">活动信息</a>。</li>\n<li><b>音乐剧《美女与野兽》巡演</b>——演至1月3日（周日），Paramount Theatre，场次请查官网。新舞美、新服装，适合全家。<a href=\"https://www.stgpresents.org/events/beauty-and-the-beast/\" target=\"_blank\">官方页面</a>。</li>\n<li>另：1月1日是华盛顿州 Discover Pass 免费日，州立公园停车无需此通行证（其他许可，如 Sno-Park，仍可能需要）。<a href=\"https://discoverpass.wa.gov/about-pass/free-ways-visit/free-parking-days\" target=\"_blank\">官方说明</a>。</li>\n</ul>\n\n<h4>纽约</h4>\n<ul>\n<li><b>Radio City 圣诞盛典（Rockettes）</b>——1月1日13:00、16:00、19:00；1月2日、3日11:00、14:00、17:00、20:00；Radio City Music Hall。家庭向假日演出。<a href=\"https://www.newyork.co.uk/events/what-to-do-in-new-york-in-january-2027/\" target=\"_blank\">场次列表</a>（第三方旅游站，请以场馆官网为准）。</li>\n<li><b>阿尔文·艾利美国舞蹈剧院（Alvin Ailey）</b>——1月2日14:00与19:30，1月3日14:00。<a href=\"https://www.newyork.co.uk/events/what-to-do-in-new-york-in-january-2027/\" target=\"_blank\">场次列表</a>（该页未写场馆，出票前请核实）。</li>\n<li><b>大都会歌剧院《魔笛》</b>——1月2日12:00与18:00。<a href=\"https://www.newyork.co.uk/events/what-to-do-in-new-york-in-january-2027/\" target=\"_blank\">场次列表</a>（该页未写场馆，请到大都会歌剧院官网确认）。</li>\n</ul>\n\n<h4>洛杉矶</h4>\n<ul>\n<li><b>第138届玫瑰花车游行（Rose Parade）</b>——1月1日（周五）上午8:00，帕萨迪纳。路线自 Green St. 与 Orange Grove Blvd. 起，转东沿 Colorado Blvd.，在 Villa St. 结束。路边观看免费，看台票82至133美元；Colorado Blvd. 12月31日晚10点封路，次日下午2点前恢复。<a href=\"https://www.visitpasadena.com/events/annual-events/rose-parade-guide/\" target=\"_blank\">帕萨迪纳官方指南</a>｜<a href=\"https://tournamentofroses.com/events/rose-parade/\" target=\"_blank\">玫瑰花车协会</a>。</li>\n<li><b>第113届玫瑰碗大学橄榄球赛（Rose Bowl Game）</b>——1月1日，Rose Bowl Stadium（1001 S. Rose Bowl Dr., Pasadena）。开球时间我没取到，请查官网。<a href=\"https://rosebowlgame.com/sports/2021/10/4/the-rose-bowl-game.aspx\" target=\"_blank\">官网</a>。</li>\n</ul>\n\n<h4>北京</h4>\n<ul>\n<li><b>北京京剧院「迎新年·经典京剧剧目展演」</b>——长安大戏院。1月1日19:30《穆桂英挂帅》；1月2日14:00《赵氏孤儿》、19:30《周瑜》；1月3日14:00《锁麟囊》、19:30《珠帘寨》。想在假期里听一场老戏，这是整周末最集中的选择。<a href=\"https://news.bjd.com.cn/2026/12/22/12076569.shtml\" target=\"_blank\">京报网元旦打卡指南</a>。</li>\n<li><b>歌剧《冷月无声》2027北京新年音乐会</b>——1月2日19:30，人民大会堂·万人大礼堂，指挥范焘。<a href=\"https://news.bjd.com.cn/2026/12/22/12076569.shtml\" target=\"_blank\">京报网元旦打卡指南</a>。</li>\n<li><b>慕田峪长城元旦观日出</b>——1月1日，日出观赏时段5:00至8:00，景区8:00至17:30正常开放；渤海镇慕田峪村，咨询电话010-61626022。<a href=\"https://news.bjd.com.cn/2026/12/22/12076569.shtml\" target=\"_blank\">京报网元旦打卡指南</a>。</li>\n</ul>\n\n<h4>上海</h4>\n<ul>\n<li><b>谭盾《太空·贝多芬》2027新年音乐会（世界首演）</b>——1月1日晚，海心剧院。具体时间与票价页面未写，请以剧院官方渠道为准。<a href=\"https://www.yicai.com/news/103503997.html\" target=\"_blank\">第一财经报道</a>。</li>\n<li><b>滴水湖迎新嘉年华暨第11届滴水湖迎新跑</b>——1月1日，临港滴水湖，据报道最多4000名跑者参加。<a href=\"https://news.ifeng.com/c/8z9Cut4WWKu\" target=\"_blank\">凤凰网报道</a>（页面未给出具体时间，报名与集合信息请看主办方通知）。</li>\n</ul>\n",
+    "status": "ready"
+  },
+  "holidays": [
+    {
+      "region": "cn",
+      "label": "中国",
+      "name": "元旦",
+      "date": "2027-01-01",
+      "days": 1
+    },
+    {
+      "region": "ca",
+      "label": "加拿大",
+      "name": "New Year's Day",
+      "date": "2027-01-01",
+      "days": 1,
+      "scope": "BC · ON"
+    },
+    {
+      "region": "us",
+      "label": "美国",
+      "name": "New Year's Day",
+      "date": "2027-01-01",
+      "days": 1,
+      "scope": "Federal"
+    }
+  ],
+  "issue_no": 128
+}
+</script>
+<script>
+(function(){
+  var raw = document.getElementById('brief-data').textContent.trim();
+  var data;
+  try { data = JSON.parse(raw); }
+  catch(e){ document.querySelector('main').innerHTML =
+    '<p class="empty" style="padding:40px 26px;text-align:center;">数据加载失败</p>'; return; }
+
+  function esc(s){
+    var d = document.createElement('div');
+    d.textContent = (s === undefined || s === null) ? '' : String(s);
+    return d.innerHTML;
+  }
+
+  function item(it, i, opts){
+    opts = opts || {};
+    var open = (opts.firstOpen && i === 0) ? ' open' : '';
+    var lead = (opts.dropcap && i === 0) ? ' dropcap' : '';
+    var title = it.url
+      ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a>'
+      : esc(it.title);
+    var tag = it.fictional ? '<span class="tag-fiction">虚构</span>' : '';
+    var src = it.url
+      ? ' <a href="' + esc(it.url) + '" target="_blank" rel="noopener">原文 &rsaquo;</a>' : '';
+    return '<details class="item' + lead + '"' + open + '>' +
+      '<summary><span class="hl">' + title + tag + '</span><i class="chev"></i></summary>' +
+      '<div class="body">' + esc(it.summary || '') + src + '</div></details>';
+  }
+
+  function list(arr, opts){
+    if(!arr || !arr.length) return '<div class="empty">今日暂无</div>';
+    return arr.map(function(it, i){ return item(it, i, opts); }).join('');
+  }
+
+  var sec = data.sections || {}, ban = 0;
+
+  // 三栏
+  var defs = [
+    {k:'china',  zh:'中国热点', en:'CHINA',  v:'--cn'},
+    {k:'us_ca',  zh:'美加热点', en:'US · CA', v:'--us'},
+    {k:'global', zh:'全球热点', en:'WORLD',  v:'--gl'}
+  ];
+  document.getElementById('cols-section').innerHTML = defs.map(function(c){
+    var arr = sec[c.k] || [];
+    if(arr.length) ban++;
+    return '<div class="col" id="sec-' + c.k + '" style="--accent:var(' + c.v + ')">' +
+      '<div class="sechead">' + c.zh + '<span class="en">' + c.en + '</span></div>' +
+      list(arr, {firstOpen:true, dropcap:c.k === 'china'}) + '</div>';
+  }).join('');
+
+  // 经济
+  var econ = sec.economy || [];
+  if(econ.length){
+    ban++;
+    var el = document.getElementById('economy-section');
+    el.hidden = false;
+    el.style.setProperty('--accent', 'var(--ec)');
+    el.innerHTML = '<div class="sechead">经济 · 市场<span class="en">MARKETS</span></div>' +
+      '<div class="items">' + list(econ, {firstOpen:true}) + '</div>';
+  }
+
+  // 特刊：status 为 "pending" 时只挂占位，正文等特刊任务跑完由 merge_special.py 补进来
+  var spd = data.special;
+  var spPending = !!(spd && spd.status === 'pending');
+  var spReady   = !!(spd && spd.html && !spPending);
+  if(spPending || spReady){
+    var sp = document.getElementById('special-section');
+    sp.hidden = false;
+    sp.classList.toggle('pending', spPending);
+    sp.open = spReady;                    // 占位没正文可读，默认收起
+    document.getElementById('special-kicker').textContent = spPending ? '筹备中' : '特刊';
+    document.getElementById('special-title').textContent = spd.title || '今日特刊';
+    document.getElementById('special-body').innerHTML = spReady
+      ? spd.html
+      : '<p class="pending-note">本期特刊仍在筹备中，稍后会更新到本页。</p>';
+    if(spReady) ban++;                    // 占位不计入版数
+  }
+
+  // 趣闻 / 笑话
+  var fun = sec.local_fun || [], jokes = sec.jokes || [];
+  if(fun.length) ban++;
+  if(jokes.length) ban++;
+  document.getElementById('local-fun-section').innerHTML = list(fun, {firstOpen:true});
+  document.getElementById('jokes-section').innerHTML = list(jokes, {});
+
+  // 假期带：数据由 special_helper.py 从 holidays.json 算好写进来
+  var hol = Array.isArray(data.holidays) ? data.holidays : [];
+  if(hol.length){
+    var hb = document.getElementById('holiday-bar');
+    hb.hidden = false;
+    hb.innerHTML = hol.map(function(h){
+      var md = h.date ? h.date.slice(5).replace('-', '/') : '';
+      var when = h.days === 0 ? '就是今天'
+               : h.days === 1 ? '明天'
+               : '还有 ' + h.days + ' 天';
+      return '<span class="hol hol-' + esc(h.region || '') + '"><b>' + esc(h.label) + '</b>' +
+        '<span class="hol-name">' + esc(h.name) + '</span>' +
+        (h.scope ? '<span class="hol-scope">' + esc(h.scope) + '</span>' : '') +
+        '<i>' + esc(md) + '</i><em>' + when + '</em></span>';
+    }).join('');
+  }
+
+  // 报头信息
+  document.getElementById('date-line').textContent =
+    (data.date || '') + (data.weekday ? ' · ' + data.weekday : '') + (data.lunar ? ' · ' + data.lunar : '');
+  document.getElementById('issue-no').textContent = data.issue_no != null ? data.issue_no : '--';
+  document.getElementById('ban-count').textContent = ban || 1;
+  // 报尾：诗词赏析。没有 poem 时退回旧的 quote 字段，老数据不会开天窗
+  var poem = data.poem;
+  if(poem && (poem.title || poem.lines)){
+    document.getElementById('poem-block').hidden = false;
+    document.getElementById('poem-title').textContent = poem.title || '';
+    document.getElementById('poem-by').textContent =
+      [poem.dynasty, poem.author].filter(Boolean).join(' · ');
+    var pl = Array.isArray(poem.lines) ? poem.lines : (poem.lines ? [poem.lines] : []);
+    document.getElementById('poem-lines').innerHTML = pl.map(esc).join('<br>');
+    var noteEl = document.getElementById('poem-note');
+    noteEl.textContent = poem.note || '';
+    if(!poem.note) noteEl.hidden = true;
+  } else {
+    document.getElementById('quote-line').textContent = data.quote ? ('“' + data.quote + '”') : '';
+  }
+
+  // 索引：只显示真有内容的板块
+  [['sec-china',(sec.china||[]).length],['sec-us_ca',(sec.us_ca||[]).length],
+   ['sec-global',(sec.global||[]).length],['economy-section',econ.length],
+   ['special-section',(spPending||spReady)?1:0],
+   ['sec-local',fun.length],['sec-jokes',jokes.length]].forEach(function(p){
+    var btn = document.querySelector('.jump[data-target="' + p[0] + '"]');
+    if(btn && p[1]) btn.hidden = false;
+  });
+  document.querySelectorAll('.jump').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var t = document.getElementById(btn.dataset.target);
+      if(t) t.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  // 展开 / 收起全部
+  var allBtn = document.getElementById('toggle-all');
+  allBtn.addEventListener('click', function(){
+    var items = document.querySelectorAll('details.item');
+    var expand = allBtn.textContent === '展开全部';
+    items.forEach(function(d){ d.open = expand; });
+    allBtn.textContent = expand ? '收起全部' : '展开全部';
+  });
+
+  // 日间 / 夜间：记住选择，读不到就跟随系统
+  var root = document.documentElement, themeBtn = document.getElementById('toggle-theme');
+  function paint(){
+    var night = root.dataset.theme
+      ? root.dataset.theme === 'night'
+      : matchMedia('(prefers-color-scheme:dark)').matches;
+    themeBtn.textContent = night ? '日间' : '夜间';
+  }
+  try{ var saved = localStorage.getItem('xxhh-theme'); if(saved) root.dataset.theme = saved; }catch(e){}
+  paint();
+  themeBtn.addEventListener('click', function(){
+    var night = root.dataset.theme
+      ? root.dataset.theme === 'night'
+      : matchMedia('(prefers-color-scheme:dark)').matches;
+    root.dataset.theme = night ? 'day' : 'night';
+    try{ localStorage.setItem('xxhh-theme', root.dataset.theme); }catch(e){}
+    paint();
+  });
+
+  document.getElementById('do-print').addEventListener('click', function(){ window.print(); });
+
+  // 阅读进度
+  var bar = document.getElementById('progress');
+  var navEl = document.querySelector('.indexbar');
+  function tick(){
+    var h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%';
+    if(navEl) navEl.classList.toggle('stuck', navEl.getBoundingClientRect().top <= 0.5);
+  }
+  addEventListener('scroll', tick, {passive:true});
+  addEventListener('resize', tick);
+  tick();
+})();
+</script>
+
+<!-- 访客统计 · GoatCounter 像素：不加载任何第三方 JS -->
+<img src="https://jrstdio.goatcounter.com/count?p=/briefs/daily_brief_20261231.html"
+     alt="" width="1" height="1" aria-hidden="true"
+     style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
+</body>
+</html>
